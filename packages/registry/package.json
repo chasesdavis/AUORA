@@ -1,0 +1,14 @@
+{
+  "name": "@auora/registry",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist/*.js", "dist/*.d.ts", "components", "sections", "templates", "motion", "mobile", "backgrounds", "agent-kits", "generated"],
+  "scripts": { "build": "tsc -b && tsc -p tsconfig.flagships.json --pretty false && node dist/build.js", "typecheck": "tsc -b --pretty false && tsc -p tsconfig.flagships.json --pretty false", "test": "vitest run" },
+  "peerDependencies": { "react": "^18.3.0 || ^19.0.0" },
+  "devDependencies": { "@types/react": "^19.2.0", "react": "19.2.4", "typescript": "^5.9.3", "vitest": "^4.1.0" }
+}

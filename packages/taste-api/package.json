@@ -1,0 +1,45 @@
+{
+  "name": "@auora/taste-api",
+  "version": "0.1.0",
+  "description": "Typed service and Fetch router for AUORA design artifacts, compilation, and evaluation.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./catalog-node": {
+      "types": "./dist/catalog-v2.d.ts",
+      "import": "./dist/catalog-v2.js"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@auora/catalog-contracts": "workspace:*",
+    "@auora/release-engine": "workspace:*",
+    "@auora/sdk": "workspace:*",
+    "@auora/registry": "workspace:*",
+    "@auora/taste-compiler": "workspace:*",
+    "@auora/taste-core": "workspace:*",
+    "@auora/taste-evals": "workspace:*",
+    "@auora/taste-planner": "workspace:*",
+    "zod": "^4.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

@@ -1,0 +1,91 @@
+.auora-quiet-grid {
+  --grid-line: color-mix(in srgb, currentColor 9%, transparent);
+  position: relative;
+  isolation: isolate;
+  background-color: var(--auora-field, #0b0b0b);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center;
+}
+
+.auora-quiet-grid::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--auora-field, #0b0b0b) 0 18%, transparent 34% 76%, var(--auora-field, #0b0b0b) 96%);
+}
+
+.auora-dot-field {
+  --dot-color: color-mix(in srgb, currentColor 18%, transparent);
+  position: relative;
+  isolation: isolate;
+  background-color: var(--auora-field, #f7f7f5);
+  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+.auora-dot-field::after {
+  content: "";
+  position: absolute;
+  inset: 12% 14%;
+  z-index: -1;
+  background: var(--auora-field, #f7f7f5);
+  filter: blur(28px);
+}
+
+.auora-horizon-lines {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--auora-field, #0a0a0a);
+}
+
+.auora-horizon-lines::before {
+  content: "";
+  position: absolute;
+  inset: 55% -10% -30%;
+  z-index: -1;
+  background: repeating-radial-gradient(ellipse at 50% 120%, transparent 0 22px, color-mix(in srgb, currentColor 14%, transparent) 23px 24px);
+  transform: perspective(420px) rotateX(58deg) scale(1.35);
+  transform-origin: bottom;
+}
+
+.auora-paper-noise {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--auora-field, #f3f0e8);
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(24, 20, 14, .035) 0 1px, transparent 1.4px),
+    radial-gradient(circle at 77% 62%, rgba(24, 20, 14, .025) 0 1px, transparent 1.3px);
+  background-size: 7px 7px, 11px 11px;
+}
+
+.auora-paper-noise::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: .45;
+  background: linear-gradient(115deg, transparent 0 35%, rgba(255, 255, 255, .35) 52%, transparent 68%);
+  background-size: 220% 100%;
+  animation: auora-paper-light 14s ease-in-out infinite alternate;
+}
+
+@keyframes auora-paper-light {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auora-paper-noise::after { animation: none; background-position: 50% 0; }
+}
+
+@media (forced-colors: active) {
+  .auora-quiet-grid,
+  .auora-dot-field,
+  .auora-horizon-lines,
+  .auora-paper-noise { background-image: none; }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "@auora/cli",
+  "version": "0.1.0",
+  "description": "The supported AUORA Design CI command interface for exact-source install, rendered checks, explainable drift, and guarded repair.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "auora": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "assets/project-skill.md"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false && tsc -p test/tsconfig.json --pretty false",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@auora/catalog-contracts": "workspace:*",
+    "@auora/design-ci": "workspace:*",
+    "@auora/release-engine": "workspace:*",
+    "playwright": "^1.61.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

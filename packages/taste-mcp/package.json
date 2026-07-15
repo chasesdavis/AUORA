@@ -1,0 +1,42 @@
+{
+  "name": "@auora/taste-mcp",
+  "version": "0.1.0",
+  "description": "Local Model Context Protocol server for AUORA artifacts, compilation, and evaluation.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "auora-mcp": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@auora/catalog-contracts": "workspace:*",
+    "@auora/catalog-index": "workspace:*",
+    "@auora/sdk": "workspace:*",
+    "@auora/taste-api": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

@@ -1,0 +1,2629 @@
+{
+  "schemaVersion": 1,
+  "name": "auora",
+  "license": "MIT",
+  "items": [
+    {
+      "slug": "signal-table",
+      "title": "Signal Table",
+      "description": "A dense evidence table with sortable signals, compact trends, and resilient row states.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Data display"
+      ],
+      "docsPath": "/product/signal-table",
+      "sourcePath": "packages/registry/components/signal-table.tsx",
+      "accessibilityNotes": [
+        "Uses a native table, caption, row headers, and a named sort control.",
+        "Trend values have a text alternative and status never relies on color alone."
+      ],
+      "stateNotes": [
+        "Supports active, watch, and paused row states plus ascending and descending order."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/signal-table.tsx",
+            "target": "components/auora/signal-table.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "brief-prism",
+      "title": "Brief Prism",
+      "description": "A compact inspector that turns Brief, Intent, Artifact, and Evidence into one navigable decision surface.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Decision UI",
+        "Tabs"
+      ],
+      "docsPath": "/product/brief-prism",
+      "sourcePath": "packages/registry/components/brief-prism.tsx",
+      "accessibilityNotes": [
+        "Implements arrow-key tab navigation with associated tab panels.",
+        "Stage status is written in text and focus remains visible."
+      ],
+      "stateNotes": [
+        "Supports complete, current, and queued stages with a controlled initial stage."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/brief-prism.tsx",
+            "target": "components/auora/brief-prism.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "evidence-pulse",
+      "title": "Evidence Pulse",
+      "description": "A release-confidence readout that pairs a measured score with the exact evidence still required.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Status",
+        "Release evidence"
+      ],
+      "docsPath": "/product/evidence-pulse",
+      "sourcePath": "packages/registry/components/evidence-pulse.tsx",
+      "accessibilityNotes": [
+        "Uses a native progress element and a labeled evidence checklist.",
+        "Ready, missing, and blocked states include visible text labels."
+      ],
+      "stateNotes": [
+        "Represents ready, missing, and blocked evidence without hiding incomplete records."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/evidence-pulse.tsx",
+            "target": "components/auora/evidence-pulse.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "editorial-proof",
+      "title": "Editorial Proof",
+      "description": "An evidence section that moves from human context to a measurable result without card-grid rhythm.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Responsive",
+        "Editorial"
+      ],
+      "docsPath": "/product/editorial-proof",
+      "sourcePath": "packages/registry/components/editorial-proof.tsx",
+      "accessibilityNotes": [
+        "Uses a labeled section, definition list, descriptive link, and semantic heading order.",
+        "The layout preserves reading order when its columns collapse."
+      ],
+      "stateNotes": [
+        "Static evidence state remains usable without JavaScript or motion."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/editorial-proof.tsx",
+            "target": "components/auora/editorial-proof.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "decision-ledger",
+      "title": "Decision Ledger",
+      "description": "A ruled narrative section that binds each design decision to its reason, consequence, and evidence status.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Decision history",
+        "Responsive"
+      ],
+      "docsPath": "/product/decision-ledger",
+      "sourcePath": "packages/registry/sections/decision-ledger.tsx",
+      "accessibilityNotes": [
+        "Renders ledger entries as an ordered list with plain-language status.",
+        "Decorative sequence marks are hidden from assistive technology."
+      ],
+      "stateNotes": [
+        "Supports accepted, testing, and reconsider states for every decision."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/decision-ledger.tsx",
+            "target": "components/auora/decision-ledger.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "handoff-runway",
+      "title": "Handoff Runway",
+      "description": "A section-level release runway that makes Brief → Intent → Artifact → Evidence progress explicit.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Workflow",
+        "Release status"
+      ],
+      "docsPath": "/product/handoff-runway",
+      "sourcePath": "packages/registry/sections/handoff-runway.tsx",
+      "accessibilityNotes": [
+        "Uses an ordered list and exposes the current step with aria-current.",
+        "Status labels remain readable when the horizontal runway wraps."
+      ],
+      "stateNotes": [
+        "Each stage can be complete, current, or queued; one recovery note may remain visible."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/handoff-runway.tsx",
+            "target": "components/auora/handoff-runway.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "release-observatory",
+      "title": "Release Observatory",
+      "description": "A complete application shell for reviewing an artifact beside its brief, constraints, and evidence trail.",
+      "family": "Templates",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Application shell",
+        "Evaluation"
+      ],
+      "docsPath": "/product/release-observatory",
+      "sourcePath": "packages/registry/templates/release-observatory.tsx",
+      "accessibilityNotes": [
+        "Provides named navigation, main, complementary, and status regions.",
+        "Dense evidence lists collapse into semantic document order at narrow widths."
+      ],
+      "stateNotes": [
+        "Includes ready, attention, and not-run evidence states without inventing missing scores."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "templates/release-observatory.tsx",
+            "target": "components/auora/release-observatory.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "field-notes-brief",
+      "title": "Field Notes Brief",
+      "description": "A research-project template that turns observations into a bounded brief and a traceable release plan.",
+      "family": "Templates",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Research",
+        "Project brief"
+      ],
+      "docsPath": "/product/field-notes-brief",
+      "sourcePath": "packages/registry/templates/field-notes-brief.tsx",
+      "accessibilityNotes": [
+        "Uses a logical heading tree and descriptive source links.",
+        "The source register remains a list rather than a visually encoded diagram."
+      ],
+      "stateNotes": [
+        "Supports captured, unresolved, and verified source entries plus a documented next action."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "templates/field-notes-brief.tsx",
+            "target": "components/auora/field-notes-brief.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "pocket-evidence-flow",
+      "title": "Pocket Evidence Flow",
+      "description": "A compact mobile capture flow that preserves a local observation through review, sync failure, and recovery.",
+      "family": "Mobile",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Mobile flow",
+        "Offline recovery"
+      ],
+      "docsPath": "/product/pocket-evidence-flow",
+      "sourcePath": "packages/registry/mobile/pocket-evidence-flow.tsx",
+      "accessibilityNotes": [
+        "Keeps a visible heading and status message on every screen.",
+        "Back and primary actions are named buttons with forty-four-pixel minimum targets."
+      ],
+      "stateNotes": [
+        "Implements capture, review, syncing, failure, and recovered states while retaining the draft."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "mobile/pocket-evidence-flow.tsx",
+            "target": "components/auora/pocket-evidence-flow.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "handoff-compass",
+      "title": "Handoff Compass",
+      "description": "A mobile handoff sequence that asks for one decision at a time and keeps unresolved constraints in view.",
+      "family": "Mobile",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Mobile flow",
+        "Handoff"
+      ],
+      "docsPath": "/product/handoff-compass",
+      "sourcePath": "packages/registry/mobile/handoff-compass.tsx",
+      "accessibilityNotes": [
+        "Uses a named progress indicator and a fieldset for each decision.",
+        "Validation is announced in a live status region and focus is never moved unexpectedly."
+      ],
+      "stateNotes": [
+        "Supports deciding, validation error, saved, and final handoff states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "mobile/handoff-compass.tsx",
+            "target": "components/auora/handoff-compass.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "signal-weave",
+      "title": "Signal Weave",
+      "description": "A content-safe CSS atmosphere where measured signal bands cross a quiet editorial field.",
+      "family": "Backgrounds",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "CSS",
+        "Background",
+        "Reduced motion"
+      ],
+      "docsPath": "/product/signal-weave",
+      "sourcePath": "packages/registry/backgrounds/signal-weave.css",
+      "accessibilityNotes": [
+        "Leaves the center-left reading zone quiet and never carries semantic information.",
+        "Stops all atmospheric movement under prefers-reduced-motion."
+      ],
+      "stateNotes": [
+        "Provides still, animated, and high-contrast class variants."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "backgrounds/signal-weave.css",
+            "target": "styles/auora/signal-weave.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "evidence-topography",
+      "title": "Evidence Topography",
+      "description": "A CSS contour field that concentrates detail at the edges and reserves a stable proof-reading zone.",
+      "family": "Backgrounds",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "CSS",
+        "Background",
+        "Content safe"
+      ],
+      "docsPath": "/product/evidence-topography",
+      "sourcePath": "packages/registry/backgrounds/evidence-topography.css",
+      "accessibilityNotes": [
+        "Maintains a predictable low-detail content zone and supports forced-colors fallback.",
+        "Animation is optional and disabled for reduced motion."
+      ],
+      "stateNotes": [
+        "Provides light, dark, animated, and reduced-motion behavior."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "backgrounds/evidence-topography.css",
+            "target": "styles/auora/evidence-topography.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "brief-to-evidence-agent",
+      "title": "Brief to Evidence Agent",
+      "description": "A machine-readable agent workflow that converts a bounded brief into an artifact and an honest evidence ledger.",
+      "family": "Agent kits",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "JSON",
+        "Agent workflow",
+        "Evidence"
+      ],
+      "docsPath": "/product/brief-to-evidence-agent",
+      "sourcePath": "packages/registry/agent-kits/brief-to-evidence-agent.json",
+      "accessibilityNotes": [
+        "Requires generated interfaces to name semantic structure, keyboard behavior, and reduced motion."
+      ],
+      "stateNotes": [
+        "Models draft, evaluated, blocked, and ready handoff states without overstating verification."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "agent-kits/brief-to-evidence-agent.json",
+            "target": "agents/auora/brief-to-evidence-agent.json",
+            "fileType": "registry:file",
+            "mediaType": "application/json"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "artifact-review-agent",
+      "title": "Artifact Review Agent",
+      "description": "A machine-readable review loop that diagnoses one weak axis, requests repair, and records unresolved evidence.",
+      "family": "Agent kits",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "JSON",
+        "Agent workflow",
+        "Quality review"
+      ],
+      "docsPath": "/product/artifact-review-agent",
+      "sourcePath": "packages/registry/agent-kits/artifact-review-agent.json",
+      "accessibilityNotes": [
+        "Treats accessibility and input resilience as hard gates rather than optional score bonuses."
+      ],
+      "stateNotes": [
+        "Models inspect, diagnose, repair, verify, and blocked review states with a three-pass limit."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "agent-kits/artifact-review-agent.json",
+            "target": "agents/auora/artifact-review-agent.json",
+            "fileType": "registry:file",
+            "mediaType": "application/json"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "action-button",
+      "title": "Action button",
+      "description": "A direct action control with busy, disabled, hover, and focus behavior that does not shift its label.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Actions",
+        "Forms"
+      ],
+      "docsPath": "/product/action-button",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Announces working state in text and keeps disabled behavior native.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports default, hover, focus-visible, busy, and disabled states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "command-menu",
+      "title": "Command menu",
+      "description": "A keyboard-first command surface for searching actions and navigating product workflows.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Navigation",
+        "Keyboard"
+      ],
+      "docsPath": "/product/command-menu",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Uses a named dialog, labeled search field, buttons, and written keyboard guidance.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports query, active item, empty result, selection, and dismissal states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "data-table",
+      "title": "Data table",
+      "description": "A resilient tabular surface with a caption, row headers, horizontal overflow, and stable hover feedback.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Data display",
+        "Table"
+      ],
+      "docsPath": "/product/data-table",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Uses native table semantics, a caption, column headers, and row headers.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports populated, empty, hover, and narrow overflow behavior."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "confirm-dialog",
+      "title": "Confirm dialog",
+      "description": "A focused confirmation surface that preserves context and exposes a clear cancel path.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Overlay",
+        "Dialog"
+      ],
+      "docsPath": "/product/confirm-dialog",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Uses dialog naming and description relationships with native buttons.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports open, cancel, confirm, and closed states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "event-timeline",
+      "title": "Event timeline",
+      "description": "A chronological activity list that remains readable without relying on its connecting line.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Data display",
+        "Timeline"
+      ],
+      "docsPath": "/product/event-timeline",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Renders events as an ordered list with real time elements and decorative markers hidden.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports dense and sparse histories with a stable document order."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "file-drop",
+      "title": "File drop",
+      "description": "A file-input surface with a complete selected state and a native keyboard-accessible control.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Forms",
+        "Upload"
+      ],
+      "docsPath": "/product/file-drop",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Keeps a native file input and a visible label instead of simulating upload with a div.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports idle, focus, selected, and ready-to-upload states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "navigation-rail",
+      "title": "Navigation rail",
+      "description": "A compact vertical navigation model with explicit current-page state and flexible icon slots.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Navigation",
+        "Layout"
+      ],
+      "docsPath": "/product/navigation-rail",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Uses a named navigation region and aria-current for the active destination.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports default, hover, focus-visible, and current-page states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "empty-state",
+      "title": "Empty state",
+      "description": "A quiet recovery surface that explains what is missing and leaves room for one next action.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Feedback",
+        "Empty"
+      ],
+      "docsPath": "/product/empty-state",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Uses a labeled section and does not make its decorative mark part of the message.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports informational, filtered-empty, and actionable variants."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "notice-stack",
+      "title": "Notice stack",
+      "description": "A dismissible status stack with plain-language tone and compact secondary detail.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Feedback",
+        "Notifications"
+      ],
+      "docsPath": "/product/notice-stack",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Uses status regions and descriptive dismiss labels; tone never relies on color alone.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports neutral, success, warning, error, and dismissed states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "field-group",
+      "title": "Field group",
+      "description": "A semantic form group that keeps its label, help, validation, and input content together.",
+      "family": "Components",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Forms",
+        "Validation"
+      ],
+      "docsPath": "/product/field-group",
+      "sourcePath": "packages/registry/components/foundation.tsx",
+      "accessibilityNotes": [
+        "Uses fieldset and legend semantics with alert behavior for validation failures.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports help, error, valid, disabled, and nested-control states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/foundation.tsx",
+            "target": "components/auora/foundation.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "product-hero",
+      "title": "Product hero",
+      "description": "A split-tempo product opening that pairs one clear promise with a large implementation-ready preview.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Hero",
+        "Product"
+      ],
+      "docsPath": "/product/product-hero",
+      "sourcePath": "packages/registry/sections/launch-sections.tsx",
+      "accessibilityNotes": [
+        "Keeps one heading, direct actions, and a reading order that survives column collapse.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports single or dual actions and preview content of variable height."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/launch-sections.tsx",
+            "target": "components/auora/launch-sections.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "feature-rail",
+      "title": "Feature rail",
+      "description": "A ruled capability sequence that connects every product claim to an observable proof point.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Features",
+        "Evidence"
+      ],
+      "docsPath": "/product/feature-rail",
+      "sourcePath": "packages/registry/sections/launch-sections.tsx",
+      "accessibilityNotes": [
+        "Uses an ordered list and keeps the proof adjacent in the semantic sequence.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports short and long lists without changing its reading model."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/launch-sections.tsx",
+            "target": "components/auora/launch-sections.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "testimonial-statement",
+      "title": "Testimonial statement",
+      "description": "A single high-emphasis quotation with restrained attribution and optional supporting context.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Testimonial",
+        "Editorial"
+      ],
+      "docsPath": "/product/testimonial-statement",
+      "sourcePath": "packages/registry/sections/launch-sections.tsx",
+      "accessibilityNotes": [
+        "Uses figure, blockquote, and figcaption elements with plain attribution.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Static content remains complete without motion or client JavaScript."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/launch-sections.tsx",
+            "target": "components/auora/launch-sections.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "faq-list",
+      "title": "FAQ list",
+      "description": "A native disclosure section for answering objections without introducing a custom accordion runtime.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "FAQ",
+        "Disclosure"
+      ],
+      "docsPath": "/product/faq-list",
+      "sourcePath": "packages/registry/sections/launch-sections.tsx",
+      "accessibilityNotes": [
+        "Uses native details and summary elements with visible keyboard focus.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports open, closed, focus, and long-answer states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/launch-sections.tsx",
+            "target": "components/auora/launch-sections.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "integration-band",
+      "title": "Integration band",
+      "description": "A compact compatibility section that explains what each integration contributes instead of showing logos alone.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Integrations",
+        "Compatibility"
+      ],
+      "docsPath": "/product/integration-band",
+      "sourcePath": "packages/registry/sections/launch-sections.tsx",
+      "accessibilityNotes": [
+        "Uses a heading and descriptive list so brand marks are never the only content.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports two to eight integrations across narrow and wide layouts."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/launch-sections.tsx",
+            "target": "components/auora/launch-sections.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "closing-action",
+      "title": "Closing action",
+      "description": "A decisive final section with one outcome, one action, and space for a practical qualification.",
+      "family": "Sections",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "CTA",
+        "Conversion"
+      ],
+      "docsPath": "/product/closing-action",
+      "sourcePath": "packages/registry/sections/launch-sections.tsx",
+      "accessibilityNotes": [
+        "Keeps the section heading, description, action, and qualification in document order.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports link or button actions and optional completion notes."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "sections/launch-sections.tsx",
+            "target": "components/auora/launch-sections.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "developer-product",
+      "title": "Developer product",
+      "description": "A complete developer-tool landing template with product preview, code proof, resources, and contribution path.",
+      "family": "Templates",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Developer tool",
+        "Landing page"
+      ],
+      "docsPath": "/product/developer-product",
+      "sourcePath": "packages/registry/templates/product-templates.tsx",
+      "accessibilityNotes": [
+        "Uses named navigation, main content, headings, links, and a logical mobile collapse.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports variable preview, code, navigation, and resource content."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "templates/product-templates.tsx",
+            "target": "components/auora/product-templates.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "documentation-portal",
+      "title": "Documentation portal",
+      "description": "A three-column documentation template with search, chapter navigation, readable content, and page outline.",
+      "family": "Templates",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Documentation",
+        "Content"
+      ],
+      "docsPath": "/product/documentation-portal",
+      "sourcePath": "packages/registry/templates/product-templates.tsx",
+      "accessibilityNotes": [
+        "Uses named documentation navigation, skip destination, and semantic article content.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports active chapter, search, long content, and responsive sidebar collapse."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "templates/product-templates.tsx",
+            "target": "components/auora/product-templates.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "product-launch",
+      "title": "Product launch",
+      "description": "A complete launch template with a focused first viewport, proof, media, and varied narrative sections.",
+      "family": "Templates",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Marketing",
+        "Launch"
+      ],
+      "docsPath": "/product/product-launch",
+      "sourcePath": "packages/registry/templates/product-templates.tsx",
+      "accessibilityNotes": [
+        "Keeps narrative and media in a stable reading order with one primary action.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports flexible proof and narrative sections without repeated card grids."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "templates/product-templates.tsx",
+            "target": "components/auora/product-templates.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "presence",
+      "title": "Presence",
+      "description": "A compact show-and-hide transition that preserves semantic content and disables movement for reduced motion.",
+      "family": "Motion",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Motion",
+        "State"
+      ],
+      "docsPath": "/product/presence",
+      "sourcePath": "packages/registry/motion/motion-primitives.tsx",
+      "accessibilityNotes": [
+        "Marks hidden content unavailable while keeping the transition purely presentational.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports entering, present, exiting, hidden, and reduced-motion states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "motion/motion-primitives.tsx",
+            "target": "components/auora/motion-primitives.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "text-reveal",
+      "title": "Text reveal",
+      "description": "A staggered text entrance with an intact accessible label and a static reduced-motion result.",
+      "family": "Motion",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Motion",
+        "Typography"
+      ],
+      "docsPath": "/product/text-reveal",
+      "sourcePath": "packages/registry/motion/motion-primitives.tsx",
+      "accessibilityNotes": [
+        "Exposes one complete accessible label while hiding animated characters from assistive technology.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports initial, revealed, delayed, and reduced-motion states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "motion/motion-primitives.tsx",
+            "target": "components/auora/motion-primitives.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "scroll-progress",
+      "title": "Scroll progress",
+      "description": "A document progress indicator driven by passive scroll and resize events.",
+      "family": "Motion",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Motion",
+        "Scroll"
+      ],
+      "docsPath": "/product/scroll-progress",
+      "sourcePath": "packages/registry/motion/motion-primitives.tsx",
+      "accessibilityNotes": [
+        "Uses progressbar semantics with current, minimum, and maximum values.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports top, intermediate, complete, resize, and zero-scroll states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "motion/motion-primitives.tsx",
+            "target": "components/auora/motion-primitives.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "number-ticker",
+      "title": "Number ticker",
+      "description": "A requestAnimationFrame number transition with a stable accessible final value.",
+      "family": "Motion",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Motion",
+        "Data"
+      ],
+      "docsPath": "/product/number-ticker",
+      "sourcePath": "packages/registry/motion/motion-primitives.tsx",
+      "accessibilityNotes": [
+        "Labels the animated value with its final formatted result.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports increasing, decreasing, formatter, interruption, and reduced-motion states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "motion/motion-primitives.tsx",
+            "target": "components/auora/motion-primitives.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "stagger-list",
+      "title": "Stagger list",
+      "description": "An intersection-driven list entrance that reveals existing semantic list items without changing their order.",
+      "family": "Motion",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Motion",
+        "List"
+      ],
+      "docsPath": "/product/stagger-list",
+      "sourcePath": "packages/registry/motion/motion-primitives.tsx",
+      "accessibilityNotes": [
+        "Keeps a native list in the document and limits animation to presentation.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports before-view, entering, visible, disconnected, and reduced-motion states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "motion/motion-primitives.tsx",
+            "target": "components/auora/motion-primitives.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "focus-spotlight",
+      "title": "Focus spotlight",
+      "description": "A restrained pointer-responsive light field for emphasizing one bounded interactive specimen.",
+      "family": "Motion",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Motion",
+        "Pointer"
+      ],
+      "docsPath": "/product/focus-spotlight",
+      "sourcePath": "packages/registry/motion/motion-primitives.tsx",
+      "accessibilityNotes": [
+        "Does not carry content or change keyboard behavior; children remain fully semantic.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports pointer response, static keyboard use, and no-information-loss fallback."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "motion/motion-primitives.tsx",
+            "target": "components/auora/motion-primitives.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "onboarding-flow",
+      "title": "Onboarding flow",
+      "description": "A three-step mobile setup flow that explains each decision and exposes progress without trapping the user.",
+      "family": "Mobile",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Mobile flow",
+        "Onboarding"
+      ],
+      "docsPath": "/product/onboarding-flow",
+      "sourcePath": "packages/registry/mobile/mobile-flows.tsx",
+      "accessibilityNotes": [
+        "Uses a named section, real progress text, headings, and forty-four-pixel actions.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports first, intermediate, back, complete, and reduced-motion states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "mobile/mobile-flows.tsx",
+            "target": "components/auora/mobile-flows.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "mobile-library-search",
+      "title": "Mobile library search",
+      "description": "A touch-first artifact search flow with filtering, selection, and a complete empty result.",
+      "family": "Mobile",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "React",
+        "Mobile flow",
+        "Search"
+      ],
+      "docsPath": "/product/mobile-library-search",
+      "sourcePath": "packages/registry/mobile/mobile-flows.tsx",
+      "accessibilityNotes": [
+        "Uses a labeled search input, real buttons, pressed state, and semantic results list.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports query, result, selection, filtered-empty, and cleared states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "mobile/mobile-flows.tsx",
+            "target": "components/auora/mobile-flows.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "offline-queue-flow",
+      "title": "Offline queue flow",
+      "description": "A mobile recovery flow that keeps local changes visible through retry, failure, and success.",
+      "family": "Mobile",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "React",
+        "Mobile flow",
+        "Offline"
+      ],
+      "docsPath": "/product/offline-queue-flow",
+      "sourcePath": "packages/registry/mobile/mobile-flows.tsx",
+      "accessibilityNotes": [
+        "Announces sync state changes and never removes queued context on failure.",
+        "Uses visible focus and preserves a semantic reading order at narrow widths."
+      ],
+      "stateNotes": [
+        "Supports offline, syncing, retry error, preserved queue, and complete states."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "mobile/mobile-flows.tsx",
+            "target": "components/auora/mobile-flows.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "quiet-grid",
+      "title": "Quiet grid",
+      "description": "A low-contrast CSS grid with a protected central reading field and edge fade.",
+      "family": "Backgrounds",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "CSS",
+        "Background",
+        "Grid"
+      ],
+      "docsPath": "/product/quiet-grid",
+      "sourcePath": "packages/registry/backgrounds/foundation-fields.css",
+      "accessibilityNotes": [
+        "Keeps detail outside the primary reading zone and carries no semantic information."
+      ],
+      "stateNotes": [
+        "Supports custom field color, forced colors, and static rendering."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "backgrounds/foundation-fields.css",
+            "target": "styles/auora/foundation-fields.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "dot-field",
+      "title": "Dot field",
+      "description": "A restrained dot texture with a soft low-detail content zone in the middle of the canvas.",
+      "family": "Backgrounds",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "CSS",
+        "Background",
+        "Texture"
+      ],
+      "docsPath": "/product/dot-field",
+      "sourcePath": "packages/registry/backgrounds/foundation-fields.css",
+      "accessibilityNotes": [
+        "Preserves a quiet content region and removes texture under forced-colors mode."
+      ],
+      "stateNotes": [
+        "Supports light and dark field colors without motion."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "backgrounds/foundation-fields.css",
+            "target": "styles/auora/foundation-fields.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "horizon-lines",
+      "title": "Horizon lines",
+      "description": "A perspective line field that reserves the upper canvas for readable content.",
+      "family": "Backgrounds",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "CSS",
+        "Background",
+        "Perspective"
+      ],
+      "docsPath": "/product/horizon-lines",
+      "sourcePath": "packages/registry/backgrounds/foundation-fields.css",
+      "accessibilityNotes": [
+        "Confines detail below the content horizon and removes it in forced-colors mode."
+      ],
+      "stateNotes": [
+        "Uses a static treatment with configurable field color."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "backgrounds/foundation-fields.css",
+            "target": "styles/auora/foundation-fields.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "paper-noise",
+      "title": "Paper noise",
+      "description": "A quiet paper-like CSS texture with a slow light pass and complete reduced-motion fallback.",
+      "family": "Backgrounds",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "CSS",
+        "Background",
+        "Material"
+      ],
+      "docsPath": "/product/paper-noise",
+      "sourcePath": "packages/registry/backgrounds/foundation-fields.css",
+      "accessibilityNotes": [
+        "Keeps contrast predictable and stops the light pass for reduced motion."
+      ],
+      "stateNotes": [
+        "Supports animated, reduced-motion, and forced-colors behavior."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "backgrounds/foundation-fields.css",
+            "target": "styles/auora/foundation-fields.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "variant-critic-agent",
+      "title": "Variant critic agent",
+      "description": "A machine-readable pairwise review workflow that preserves evidence across multiple design dimensions.",
+      "family": "Agent kits",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "JSON",
+        "Agent workflow",
+        "Comparison"
+      ],
+      "docsPath": "/product/variant-critic-agent",
+      "sourcePath": "packages/registry/agent-kits/variant-critic-agent.json",
+      "accessibilityNotes": [
+        "Treats accessibility and rendered evidence as hard gates in every comparison."
+      ],
+      "stateNotes": [
+        "Models validate, inspect, compare, recommend, and blocked states."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "agent-kits/variant-critic-agent.json",
+            "target": "agents/auora/variant-critic-agent.json",
+            "fileType": "registry:file",
+            "mediaType": "application/json"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "interface-repair-agent",
+      "title": "Interface repair agent",
+      "description": "A focused repair workflow that changes one design axis and verifies every affected contract.",
+      "family": "Agent kits",
+      "version": "1.0.0",
+      "license": "MIT",
+      "maturity": "lab",
+      "tags": [
+        "JSON",
+        "Agent workflow",
+        "Repair"
+      ],
+      "docsPath": "/product/interface-repair-agent",
+      "sourcePath": "packages/registry/agent-kits/interface-repair-agent.json",
+      "accessibilityNotes": [
+        "Requires keyboard, responsive, and regression evidence before a repair can pass."
+      ],
+      "stateNotes": [
+        "Models scope, repair, verification, record, and unresolved states."
+      ],
+      "delivery": {
+        "kind": "direct",
+        "files": [
+          {
+            "source": "agent-kits/interface-repair-agent.json",
+            "target": "agents/auora/interface-repair-agent.json",
+            "fileType": "registry:file",
+            "mediaType": "application/json"
+          }
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "state-morph-action",
+      "title": "State Morph Action",
+      "description": "A spatially stable action that makes progress, outcome, and recovery legible without decorative spectacle.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Actions",
+        "Progress"
+      ],
+      "docsPath": "/product/state-morph-action",
+      "sourcePath": "packages/registry/components/flagship/state-morph-action.tsx",
+      "accessibilityNotes": [
+        "Preserves a stable accessible label, exposes busy state, and uses native button behavior.",
+        "A text receipt announces the outcome without relying on perimeter motion."
+      ],
+      "stateNotes": [
+        "Idle, busy determinate, success, warning, error, disabled, and reduced-motion states.",
+        "Progress remains bounded from zero to one hundred and the control does not shift surrounding layout."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/state-morph-action.tsx",
+            "target": "components/auora/state-morph-action.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "StateMorphAction",
+      "usage": "import { StateMorphAction } from \"@/components/auora/state-morph-action\";\n\nexport function Example() {\n  return <StateMorphAction status=\"busy\" progress={64}>Prepare release</StateMorphAction>;\n}",
+      "anatomy": {
+        "root": "StateMorphAction",
+        "parts": [
+          "Action root",
+          "State label",
+          "Optional icon",
+          "Perimeter progress",
+          "Outcome receipt"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "validation-relay",
+      "title": "Validation Relay",
+      "description": "A field contract that keeps local, dependent, remote, and recovery checks in one understandable sequence.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Forms",
+        "Validation"
+      ],
+      "docsPath": "/product/validation-relay",
+      "sourcePath": "packages/registry/components/flagship/validation-relay.tsx",
+      "accessibilityNotes": [
+        "Uses a native labeled input with described error text and a written validation sequence.",
+        "Checking, passed, waiting, and failed states never depend on color alone."
+      ],
+      "stateNotes": [
+        "Empty, focused, local invalid, dependency blocked, checking, valid, conflict, offline, and disabled states.",
+        "Validation announcements remain adjacent to the field that owns them."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/validation-relay.tsx",
+            "target": "components/auora/validation-relay.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "ValidationRelay",
+      "usage": "import { ValidationRelay } from \"@/components/auora/validation-relay\";\n\nconst stages = [{ id: \"format\", label: \"Format\", state: \"passed\" as const }];\nexport function Example() {\n  return <ValidationRelay label=\"Workspace handle\" stages={stages} />;\n}",
+      "anatomy": {
+        "root": "ValidationRelay",
+        "parts": [
+          "Label",
+          "Native input",
+          "Relay stages",
+          "State marker",
+          "Recovery message"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "decision-dialog",
+      "title": "Decision Dialog",
+      "description": "A consequence-first confirmation surface that preserves context, supports failure, and returns focus safely.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Dialog",
+        "Consequence"
+      ],
+      "docsPath": "/product/decision-dialog",
+      "sourcePath": "packages/registry/components/flagship/decision-dialog.tsx",
+      "accessibilityNotes": [
+        "Uses the native modal dialog top layer, labeled title and description, Escape handling, and trigger focus restoration.",
+        "High-consequence dismissal requires an explicit action; async failures remain in the dialog."
+      ],
+      "stateNotes": [
+        "Closed, open, low-to-high consequence, pending, failed, completed, canceled, and reduced-motion states.",
+        "Controlled and uncontrolled open state share the same interaction contract."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/decision-dialog.tsx",
+            "target": "components/auora/decision-dialog.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "DecisionDialog",
+      "usage": "import { DecisionDialog } from \"@/components/auora/decision-dialog\";\n\nexport function Example() {\n  return <DecisionDialog trigger=\"Archive release\" title=\"Archive this release?\" description=\"The public URL will stop resolving.\" consequences={[{ label: \"Recovery\", value: \"Available for 30 days\" }]} />;\n}",
+      "anatomy": {
+        "root": "DecisionDialog",
+        "parts": [
+          "Trigger",
+          "Modal surface",
+          "Consequence signal",
+          "Impact ledger",
+          "Cancel action",
+          "Confirm action",
+          "Failure receipt"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "intent-command",
+      "title": "Intent Command",
+      "description": "A keyboard-first command surface that explains why each action is available, recommended, or blocked.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Command",
+        "Keyboard"
+      ],
+      "docsPath": "/product/intent-command",
+      "sourcePath": "packages/registry/components/flagship/intent-command.tsx",
+      "accessibilityNotes": [
+        "Implements dialog, combobox, listbox, active-descendant, Arrow, Home, End, Enter, Escape, and focus-return behavior.",
+        "Unavailable results remain discoverable and include a written reason."
+      ],
+      "stateNotes": [
+        "Closed, querying, grouped, active, empty, unavailable, selected, and reduced-motion states.",
+        "Command or Control K opens the same exact-source dialog shown in the preview."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/intent-command.tsx",
+            "target": "components/auora/intent-command.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "IntentCommand",
+      "usage": "import { IntentCommand } from \"@/components/auora/intent-command\";\n\nconst actions = [{ id: \"release\", label: \"Prepare release\", description: \"Run verified gates\" }];\nexport function Example() {\n  return <IntentCommand actions={actions} />;\n}",
+      "anatomy": {
+        "root": "IntentCommand",
+        "parts": [
+          "Trigger",
+          "Dialog",
+          "Search combobox",
+          "Reason line",
+          "Result groups",
+          "Active option",
+          "Shortcut"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "recovery-notice-queue",
+      "title": "Recovery Notice Queue",
+      "description": "A feedback queue that distinguishes transient confirmation, undo, retry, and durable work.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Feedback",
+        "Recovery"
+      ],
+      "docsPath": "/product/recovery-notice-queue",
+      "sourcePath": "packages/registry/components/flagship/recovery-notice-queue.tsx",
+      "accessibilityNotes": [
+        "Uses status for routine events and alert only for retryable failures.",
+        "Dismiss and recovery controls retain descriptive names and remain keyboard reachable."
+      ],
+      "stateNotes": [
+        "Queued, visible, grouped, undo, retry, durable, dismissed, and reduced-motion states.",
+        "Persistence is expressed through structure and language rather than position or color alone."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/recovery-notice-queue.tsx",
+            "target": "components/auora/recovery-notice-queue.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "RecoveryNoticeQueue",
+      "usage": "import { RecoveryNoticeQueue } from \"@/components/auora/recovery-notice-queue\";\n\nconst notices = [{ id: \"1\", title: \"Draft preserved\", detail: \"Retry when the connection returns.\", kind: \"retry\" as const }];\nexport function Example() { return <RecoveryNoticeQueue notices={notices} />; }",
+      "anatomy": {
+        "root": "RecoveryNoticeQueue",
+        "parts": [
+          "Queue",
+          "Persistence marker",
+          "Notice copy",
+          "Recovery action",
+          "Dismiss action",
+          "Time receipt"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "recovery-dropzone",
+      "title": "Recovery Dropzone",
+      "description": "A file queue that preserves validation, transfer, processing, failure, and recovery as distinct states.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Upload",
+        "Recovery"
+      ],
+      "docsPath": "/product/recovery-dropzone",
+      "sourcePath": "packages/registry/components/flagship/recovery-dropzone.tsx",
+      "accessibilityNotes": [
+        "Keeps a native file input and keyboard label while adding pointer drag-and-drop.",
+        "Every file retains a textual state, named progress value, and independent recovery actions."
+      ],
+      "stateNotes": [
+        "Idle, dragging, rejected, queued, uploading, paused, processing, failed, complete, retry, and remove states.",
+        "Type, size, and count validation are applied to the actual selected files."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/recovery-dropzone.tsx",
+            "target": "components/auora/recovery-dropzone.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "RecoveryDropzone",
+      "usage": "import { RecoveryDropzone } from \"@/components/auora/recovery-dropzone\";\n\nexport function Example() {\n  return <RecoveryDropzone onFilesAdded={(files) => console.log(files)} />;\n}",
+      "anatomy": {
+        "root": "RecoveryDropzone",
+        "parts": [
+          "Native file input",
+          "Drop target",
+          "File recovery record",
+          "Progress meter",
+          "Retry",
+          "Pause",
+          "Remove"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "evidence-table",
+      "title": "Evidence Table",
+      "description": "A dense record surface that keeps status, freshness, constraints, selection, and decisions inspectable.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Data",
+        "Selection"
+      ],
+      "docsPath": "/product/evidence-table",
+      "sourcePath": "packages/registry/components/flagship/evidence-table.tsx",
+      "accessibilityNotes": [
+        "Uses native table semantics, caption, row headers, aria-sort, labeled selection, and a named overflow region.",
+        "Status always includes visible text and filter-empty context is explicit."
+      ],
+      "stateNotes": [
+        "Populated, sorting, filtering, selected, no matches, stale, blocked, and narrow-overflow states.",
+        "Controlled or uncontrolled row selection remains stable while filtering."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/evidence-table.tsx",
+            "target": "components/auora/evidence-table.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "EvidenceTable",
+      "usage": "import { EvidenceTable } from \"@/components/auora/evidence-table\";\n\nconst records = [{ id: \"r1\", name: \"Contrast audit\", owner: \"Mina\", status: \"ready\" as const, freshness: \"Today\", unresolved: 0, decision: \"Approved\" }];\nexport function Example() { return <EvidenceTable records={records} />; }",
+      "anatomy": {
+        "root": "EvidenceTable",
+        "parts": [
+          "Filter toolbar",
+          "Scroll region",
+          "Caption",
+          "Sortable headers",
+          "Row selection",
+          "Evidence state",
+          "Empty filter result"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "adaptive-navigation-rail",
+      "title": "Adaptive Navigation Rail",
+      "description": "A context-preserving navigation rail with explicit current, compact, unavailable, and task states.",
+      "family": "Components",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Navigation",
+        "Responsive"
+      ],
+      "docsPath": "/product/adaptive-navigation-rail",
+      "sourcePath": "packages/registry/components/flagship/adaptive-navigation-rail.tsx",
+      "accessibilityNotes": [
+        "Uses a named navigation region, native links, aria-current, descriptive disabled reasons, and forty-four-pixel destinations.",
+        "Compact mode preserves link titles and the current destination marker."
+      ],
+      "stateNotes": [
+        "Expanded, compact, current, badge, unavailable, long-label, and reduced-motion states.",
+        "Current destination and compact preference support controlled and uncontrolled use."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:component",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/adaptive-navigation-rail.tsx",
+            "target": "components/auora/adaptive-navigation-rail.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "AdaptiveNavigationRail",
+      "usage": "import { AdaptiveNavigationRail } from \"@/components/auora/adaptive-navigation-rail\";\n\nconst destinations = [{ id: \"library\", label: \"Library\", href: \"/library\" }];\nexport function Example() { return <AdaptiveNavigationRail destinations={destinations} />; }",
+      "anatomy": {
+        "root": "AdaptiveNavigationRail",
+        "parts": [
+          "Brand",
+          "Collapse control",
+          "Destination groups",
+          "Destination",
+          "Current marker",
+          "Context detail",
+          "Badge"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "presence-ledger",
+      "title": "Presence Ledger",
+      "description": "An interruptible presence primitive whose mounted, entering, present, and exiting lifecycle is visible and auditable.",
+      "family": "Motion",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Motion",
+        "Lifecycle"
+      ],
+      "docsPath": "/product/presence-ledger",
+      "sourcePath": "packages/registry/components/flagship/presence-ledger.tsx",
+      "accessibilityNotes": [
+        "Unmounted content leaves the focus order and reduced motion resolves immediately to the semantic state.",
+        "Lifecycle output supplements rather than replaces the mounted content."
+      ],
+      "stateNotes": [
+        "Unmounted, mounting, entering, present, exiting, interrupted, and reduced-motion states.",
+        "Rapid direction changes clear prior timers before starting the next lifecycle."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/presence-ledger.tsx",
+            "target": "components/auora/presence-ledger.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "PresenceLedger",
+      "usage": "import { PresenceLedger } from \"@/components/auora/presence-ledger\";\n\nexport function Example({ open }: { open: boolean }) {\n  return <PresenceLedger present={open}><strong>Evidence attached</strong></PresenceLedger>;\n}",
+      "anatomy": {
+        "root": "PresenceLedger",
+        "parts": [
+          "Presence root",
+          "Mounted object",
+          "Lifecycle ledger",
+          "Phase event"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "narrative-progress-rail",
+      "title": "Narrative Progress Rail",
+      "description": "A chapter-aware reading rail that maps scroll position to claims, completed evidence, and what comes next.",
+      "family": "Motion",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Scroll",
+        "Narrative"
+      ],
+      "docsPath": "/product/narrative-progress-rail",
+      "sourcePath": "packages/registry/components/flagship/narrative-progress-rail.tsx",
+      "accessibilityNotes": [
+        "Uses real chapter anchors, a keyboard-scrollable content region, and named progress semantics.",
+        "Reduced motion disables smooth scrolling without removing chapter navigation."
+      ],
+      "stateNotes": [
+        "Before, active, completed, backtracking, resized, short-document, focus-jump, and reduced-motion states.",
+        "Resize observation keeps chapter progress synchronized with dynamic content."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/narrative-progress-rail.tsx",
+            "target": "components/auora/narrative-progress-rail.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "NarrativeProgressRail",
+      "usage": "import { NarrativeProgressRail } from \"@/components/auora/narrative-progress-rail\";\n\nconst chapters = [{ id: \"intent\", label: \"Intent\", title: \"Make recovery visible\", body: \"Keep incomplete work in context.\" }];\nexport function Example() { return <NarrativeProgressRail chapters={chapters} />; }",
+      "anatomy": {
+        "root": "NarrativeProgressRail",
+        "parts": [
+          "Chapter navigation",
+          "Progress track",
+          "Current claim",
+          "Scrollable narrative",
+          "Semantic chapter",
+          "Progressbar"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "focus-field",
+      "title": "Focus Field",
+      "description": "A bounded pointer field with a stable keyboard and touch fallback that never carries essential information.",
+      "family": "Backgrounds",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Pointer",
+        "Content safe"
+      ],
+      "docsPath": "/product/focus-field",
+      "sourcePath": "packages/registry/components/flagship/focus-field.tsx",
+      "accessibilityNotes": [
+        "The effect is presentational, keyboard focus receives a stable equivalent, and forced colors removes the field.",
+        "Pointer handlers preserve consumer callbacks and touch does not depend on hover."
+      ],
+      "stateNotes": [
+        "Pointer outside, pointer inside, focus-visible, touch, disabled, forced-colors, and reduced-motion states.",
+        "Radius and location are bounded to the specimen rather than the page cursor."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/focus-field.tsx",
+            "target": "components/auora/focus-field.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "FocusField",
+      "usage": "import { FocusField } from \"@/components/auora/focus-field\";\n\nexport function Example() { return <FocusField><h3>Evidence stays readable.</h3></FocusField>; }",
+      "anatomy": {
+        "root": "FocusField",
+        "parts": [
+          "Bounded field",
+          "Pointer coordinate",
+          "Content-safe layer",
+          "Keyboard fallback"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    },
+    {
+      "slug": "contrast-field",
+      "title": "Contrast Field",
+      "description": "A deterministic atmospheric field with a declared reading zone, energy budget, and static renderer tier.",
+      "family": "Backgrounds",
+      "version": "0.9.0",
+      "license": "MIT",
+      "maturity": "preview",
+      "tags": [
+        "Flagship",
+        "React",
+        "Background",
+        "Content safe"
+      ],
+      "docsPath": "/product/contrast-field",
+      "sourcePath": "packages/registry/components/flagship/contrast-field.tsx",
+      "accessibilityNotes": [
+        "A dark content-safe mask protects the selected reading zone and forced colors removes decoration.",
+        "Reduced motion and the CSS tier produce a complete static frame."
+      ],
+      "stateNotes": [
+        "Static or layered tier, low-to-high energy, left/center/right safe zones, reduced-motion, and forced-colors states.",
+        "The background does not carry semantic content and accepts real overlay content as children."
+      ],
+      "delivery": {
+        "kind": "shadcn",
+        "registryType": "registry:block",
+        "dependencies": [],
+        "files": [
+          {
+            "source": "components/flagship/contrast-field.tsx",
+            "target": "components/auora/contrast-field.tsx",
+            "fileType": "registry:component",
+            "mediaType": "text/typescript-jsx"
+          },
+          {
+            "source": "components/flagship/flagship.module.css",
+            "target": "components/auora/flagship.module.css",
+            "fileType": "registry:file",
+            "mediaType": "text/css",
+            "shared": true
+          }
+        ]
+      },
+      "exportName": "ContrastField",
+      "usage": "import { ContrastField } from \"@/components/auora/contrast-field\";\n\nexport function Example() { return <ContrastField energy=\"low\"><h3>Readable by contract.</h3></ContrastField>; }",
+      "anatomy": {
+        "root": "ContrastField",
+        "parts": [
+          "Base plane",
+          "Deterministic field",
+          "Content-safe mask",
+          "Energy control",
+          "Overlay content"
+        ]
+      },
+      "verification": {
+        "previewIdentity": "exact-source",
+        "install": "pending",
+        "accessibility": "pending",
+        "provenance": "pending-human-review",
+        "checks": [
+          "Dedicated preview entry",
+          "Non-colliding local target",
+          "Clean local extraction compile",
+          "Exact-source storefront fixture",
+          "Reduced-motion fallback",
+          "V2 release authorization pending"
+        ]
+      },
+      "installAvailable": false
+    }
+  ]
+}

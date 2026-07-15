@@ -1,0 +1,38 @@
+{
+  "name": "@auora/specimen-react",
+  "version": "0.1.0",
+  "description": "Exact-source specimen state, parity, and viewport primitives for AUORA V2.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false && tsc -p test/tsconfig.json --pretty false",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@auora/catalog-contracts": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^18.3.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "react": "19.2.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

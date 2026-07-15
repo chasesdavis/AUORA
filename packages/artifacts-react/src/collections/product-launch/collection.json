@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0",
+  "id": "product-launch",
+  "family": "collections",
+  "platform": "json",
+  "status": "candidate",
+  "publishable": false,
+  "providerNeutral": true,
+  "assetPolicy": "no-external-assets",
+  "thesis": "A quiet product argument advances through bounded evidence, makes recovery visible, and asks for commitment only after the mechanism is understood.",
+  "primaryAction": "Begin the product's primary workflow",
+  "techniqueFamilies": ["boundary-signal", "evidence-relay", "context-handoff", "recovery-memory"],
+  "slots": [
+    {
+      "id": "hero",
+      "semanticElement": "section",
+      "narrativeJob": "State one outcome and expose one primary action.",
+      "artifactCapabilities": ["opening-value", "protected-reading-zone", "stateful-primary-action"],
+      "motionRole": "orient",
+      "evidenceKinds": ["accessibility", "responsive", "reduced-motion", "performance", "originality-visual"]
+    },
+    {
+      "id": "proof",
+      "semanticElement": "section",
+      "narrativeJob": "Bind every promise to inspectable evidence.",
+      "artifactCapabilities": ["proof-results", "evidence-record"],
+      "motionRole": "explain",
+      "evidenceKinds": ["schema", "accessibility", "responsive", "originality-text", "provenance"]
+    },
+    {
+      "id": "mechanism",
+      "semanticElement": "section",
+      "narrativeJob": "Show the smallest credible sequence from input to outcome.",
+      "artifactCapabilities": ["mechanism-process", "context-handoff"],
+      "motionRole": "pace",
+      "evidenceKinds": ["interaction", "accessibility", "responsive", "reduced-motion", "performance"]
+    },
+    {
+      "id": "recovery",
+      "semanticElement": "aside",
+      "narrativeJob": "Name what remains safe during interruption and how work resumes.",
+      "artifactCapabilities": ["continuity-recovery", "recoverable-action"],
+      "motionRole": "respond",
+      "evidenceKinds": ["interaction", "accessibility", "reduced-motion", "unit", "security"]
+    },
+    {
+      "id": "cta",
+      "semanticElement": "section",
+      "narrativeJob": "Repeat the primary action after proof, mechanism, and recovery are complete.",
+      "artifactCapabilities": ["conversion-closure", "stateful-primary-action"],
+      "motionRole": "respond",
+      "evidenceKinds": ["interaction", "accessibility", "exact-source", "consumer-compile", "human-approval"]
+    }
+  ],
+  "responsiveOrder": {
+    "narrow": ["hero", "proof", "mechanism", "recovery", "cta"],
+    "medium": ["hero", "proof", "mechanism", "recovery", "cta"],
+    "wide": ["hero", "proof", "mechanism", "recovery", "cta"]
+  },
+  "presets": ["developer-tool", "ai-workspace", "mobile-product"],
+  "runtime": {
+    "path": "collection.ts",
+    "role": "typed composition adapter"
+  }
+}

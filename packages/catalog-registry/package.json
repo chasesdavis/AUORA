@@ -1,0 +1,35 @@
+{
+  "name": "@auora/catalog-registry",
+  "version": "0.1.0",
+  "description": "Deterministic verified-only publication bridge for AUORA V2 catalogs.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false && tsc -p test/tsconfig.json --pretty false",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@auora/catalog-contracts": "workspace:*",
+    "@auora/release-engine": "workspace:*",
+    "zod": "^4.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

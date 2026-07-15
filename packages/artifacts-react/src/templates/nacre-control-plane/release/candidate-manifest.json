@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": "2.0",
+  "ref": {
+    "namespace": "auora",
+    "slug": "nacre-control-plane",
+    "version": "1.0.0"
+  },
+  "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+  "createdAt": "2026-07-14T14:32:00.000Z",
+  "artifact": {
+    "schemaVersion": "2.0",
+    "ref": {
+      "namespace": "auora",
+      "slug": "nacre-control-plane",
+      "version": "1.0.0"
+    },
+    "family": "templates",
+    "kind": "design-ci-proof",
+    "platform": "react",
+    "title": "Nacre Control Plane",
+    "description": "A source-bound product template for inspecting consequential agent work and its human approval boundary.",
+    "tags": [
+      "approval",
+      "design-ci",
+      "evidence",
+      "exact-source"
+    ],
+    "designGraphId": "nacre-design",
+    "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+    "sourceFiles": [
+      {
+        "path": "docs/art-direction.md",
+        "digest": "sha256:9d842e2439771490d981e2d31ba2cbf42ab9db17c2a47e3d89a7f9323c716398",
+        "mediaType": "text/markdown",
+        "role": "docs"
+      },
+      {
+        "path": "docs/content-model.md",
+        "digest": "sha256:1fc5eb27811f799dc9d5dbc5556e8ee050c0e165fb7c6587baa67c9bbd1fe60b",
+        "mediaType": "text/markdown",
+        "role": "docs"
+      },
+      {
+        "path": "docs/proof-fixtures.md",
+        "digest": "sha256:7037b9f608e99809cdc3c77ce55266e324b0118f202c8952996495498fe0a3ce",
+        "mediaType": "text/markdown",
+        "role": "docs"
+      },
+      {
+        "path": "docs/README.md",
+        "digest": "sha256:27f9fedf6e1913e7d7e31e6afa6cd99c355b9cec8b8f804d8399b6b9fd4c5779",
+        "mediaType": "text/markdown",
+        "role": "docs"
+      },
+      {
+        "path": "docs/release-boundary.md",
+        "digest": "sha256:509a7bd089de737632dd4e7da79767a5e53e3f1b4a99d4045aacd6bc20a07309",
+        "mediaType": "text/markdown",
+        "role": "docs"
+      },
+      {
+        "path": "fixture.ts",
+        "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30",
+        "mediaType": "text/typescript",
+        "role": "fixture"
+      },
+      {
+        "path": "intent/approval-queue-proof.json",
+        "digest": "sha256:8717498f3810848c7f9d7ad6e1fdc5295030a33c0e3200b1d2436b53643fa397",
+        "mediaType": "application/json",
+        "role": "fixture"
+      },
+      {
+        "path": "intent/original-fixture.json",
+        "digest": "sha256:2924dd7482769f0eaae6f7712e1879935e15d6141ae548cacf1989fa57149781",
+        "mediaType": "application/json",
+        "role": "fixture"
+      },
+      {
+        "path": "intent/original-proof-snapshot.json",
+        "digest": "sha256:d9a8d72be41655ec3ab088b6cf393314d98f70c9f56b2a32c016c4886da25741",
+        "mediaType": "application/json",
+        "role": "fixture"
+      },
+      {
+        "path": "page.tsx",
+        "digest": "sha256:17aff7c95dbc124e35e25dac00b2376bc0b333ebf1b5cb3ffd75c6a1c6e3ea4f",
+        "mediaType": "text/typescript-jsx",
+        "role": "runtime"
+      },
+      {
+        "path": "parameters.ts",
+        "digest": "sha256:8f5ae760c0425e2224078facb091e7b904824e81661224f0f0549ba6ddf92b29",
+        "mediaType": "text/typescript",
+        "role": "runtime"
+      },
+      {
+        "path": "proof/drift/intentional-drift.test.tsx",
+        "digest": "sha256:9029284736f1e17689737c7deeb00ce093208c2202918ab594ac37300b542d1c",
+        "mediaType": "text/typescript-jsx",
+        "role": "test"
+      },
+      {
+        "path": "proof/original/reconstruct.test.ts",
+        "digest": "sha256:06f2b6053836d2f20be166d7dfef75395abaa86250e89fadfb738010406ee08f",
+        "mediaType": "text/typescript",
+        "role": "test"
+      },
+      {
+        "path": "proof/original/reconstruct.ts",
+        "digest": "sha256:92305c94fa8c76bb24aa73fb99cbc479c082e20cd02c9b63822712f0ec1f93c4",
+        "mediaType": "text/typescript",
+        "role": "test"
+      },
+      {
+        "path": "source.tsx",
+        "digest": "sha256:940846c7564b101cfea7d3eec8fbf9fdc0c10ea20776e8d76b28de3b0e0891bb",
+        "mediaType": "text/typescript-jsx",
+        "role": "entry"
+      },
+      {
+        "path": "styles.css",
+        "digest": "sha256:211f0ef494b6888167c144819878438a35579544d3247bbc962be26512b4b677",
+        "mediaType": "text/css",
+        "role": "style"
+      },
+      {
+        "path": "usage.ts",
+        "digest": "sha256:b248a94ee2cf820aa54341e25ecd2af92bf00ea466d529f0ee8e5cff9a744c08",
+        "mediaType": "text/typescript",
+        "role": "docs"
+      }
+    ],
+    "entryPath": "source.tsx",
+    "exportName": "NacreControlPlane",
+    "properties": [
+      {
+        "name": "content",
+        "kind": "slot",
+        "required": false,
+        "description": "Overrides deterministic Nacre content with the same semantic contract."
+      },
+      {
+        "name": "initialState",
+        "kind": "enum",
+        "required": false,
+        "description": "Selects the initial deterministic run state."
+      },
+      {
+        "name": "showStateControl",
+        "kind": "boolean",
+        "required": false,
+        "description": "Shows the sample-only state inspection control."
+      }
+    ],
+    "parameters": {
+      "schemaVersion": "2.0",
+      "controls": [
+        {
+          "id": "fixture",
+          "path": "fixtureId",
+          "label": "Nacre fixture",
+          "description": "Selects a deterministic content and state fixture for the complete template.",
+          "group": "Content",
+          "affects": [
+            "content",
+            "layout",
+            "state"
+          ],
+          "control": "fixture",
+          "defaultValue": "original",
+          "fixtures": [
+            {
+              "id": "original",
+              "label": "Original sample run",
+              "description": "Canonical approval-required evidence trace."
+            },
+            {
+              "id": "hostile-copy",
+              "label": "Hostile copy",
+              "description": "Long content and an unbroken run identifier."
+            },
+            {
+              "id": "offline-stale",
+              "label": "Offline cached",
+              "description": "Stale evidence with decisions disabled."
+            },
+            {
+              "id": "failed-retry",
+              "label": "Failed and retryable",
+              "description": "Failure remains attached before retry."
+            },
+            {
+              "id": "approved",
+              "label": "Approved",
+              "description": "Approval is distinct from completion."
+            }
+          ]
+        },
+        {
+          "id": "sample-state",
+          "path": "initialState",
+          "label": "Initial sample state",
+          "description": "Sets the deterministic initial run state shown in the specimen.",
+          "group": "State",
+          "affects": [
+            "state",
+            "content"
+          ],
+          "control": "enum",
+          "defaultValue": "awaiting-approval",
+          "options": [
+            {
+              "value": "preparing",
+              "label": "Preparing evidence"
+            },
+            {
+              "value": "active",
+              "label": "Active run"
+            },
+            {
+              "value": "paused",
+              "label": "Paused"
+            },
+            {
+              "value": "awaiting-approval",
+              "label": "Approval required"
+            },
+            {
+              "value": "approved",
+              "label": "Approved"
+            },
+            {
+              "value": "offline-cached",
+              "label": "Offline cached"
+            },
+            {
+              "value": "failed-retryable",
+              "label": "Failed, retry available"
+            },
+            {
+              "value": "retrying",
+              "label": "Retrying"
+            },
+            {
+              "value": "completed",
+              "label": "Completed"
+            }
+          ]
+        },
+        {
+          "id": "headline",
+          "path": "content.headline",
+          "label": "Hero headline",
+          "description": "Sets the primary product promise without changing the trace hierarchy.",
+          "group": "Content",
+          "affects": [
+            "content",
+            "layout"
+          ],
+          "control": "text",
+          "defaultValue": "Let the run move. Keep the decision human.",
+          "minLength": 12,
+          "maxLength": 150,
+          "usage": "content"
+        }
+      ],
+      "presets": [
+        {
+          "id": "canonical-proof",
+          "label": "Canonical proof",
+          "description": "The original Nacre content in its approval-required state.",
+          "values": {
+            "fixture": "original",
+            "sample-state": "awaiting-approval"
+          }
+        },
+        {
+          "id": "resilience-check",
+          "label": "Resilience check",
+          "description": "Hostile content with a retryable failure.",
+          "values": {
+            "fixture": "hostile-copy",
+            "sample-state": "failed-retryable"
+          }
+        },
+        {
+          "id": "offline-review",
+          "label": "Offline review",
+          "description": "Cached evidence with decision controls unavailable.",
+          "values": {
+            "fixture": "offline-stale",
+            "sample-state": "offline-cached"
+          }
+        }
+      ]
+    },
+    "fixtures": [
+      {
+        "id": "original",
+        "title": "Original",
+        "description": "Deterministic original Nacre source fixture.",
+        "path": "fixture.ts",
+        "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30"
+      },
+      {
+        "id": "hostile-copy",
+        "title": "Hostile Copy",
+        "description": "Deterministic hostile-copy Nacre source fixture.",
+        "path": "fixture.ts",
+        "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30"
+      },
+      {
+        "id": "offline-stale",
+        "title": "Offline Stale",
+        "description": "Deterministic offline-stale Nacre source fixture.",
+        "path": "fixture.ts",
+        "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30"
+      },
+      {
+        "id": "failed-retry",
+        "title": "Failed Retry",
+        "description": "Deterministic failed-retry Nacre source fixture.",
+        "path": "fixture.ts",
+        "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30"
+      },
+      {
+        "id": "approved",
+        "title": "Approved",
+        "description": "Deterministic approved Nacre source fixture.",
+        "path": "fixture.ts",
+        "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30"
+      }
+    ],
+    "supportedStates": [
+      "empty",
+      "preparing",
+      "active",
+      "paused",
+      "awaiting-approval",
+      "approval-submitting",
+      "approved",
+      "rejected",
+      "approval-expired",
+      "permission-denied",
+      "offline-cached",
+      "reconnecting",
+      "failed-retryable",
+      "retrying",
+      "failed-final",
+      "completed",
+      "canceled"
+    ],
+    "anatomy": {
+      "root": "NacreControlPlane",
+      "parts": [
+        "Navigation",
+        "Hero",
+        "Run specimen",
+        "Trace",
+        "Approval gate",
+        "Recovery",
+        "Provenance",
+        "Documentation"
+      ]
+    },
+    "preview": {
+      "exactSource": true,
+      "entryPath": "source.tsx",
+      "defaultFixtureId": "original"
+    }
+  },
+  "design": {
+    "schemaVersion": "2.0",
+    "id": "nacre-design",
+    "briefId": "nacre-brief",
+    "deterministicSeed": "nacre-sample-2026-07-14T14:32:00Z",
+    "intentPlanes": [
+      {
+        "id": "product",
+        "kind": "product",
+        "priority": 100,
+        "intent": "Keep consequential agent work inspectable until a human approves the named consequence.",
+        "rationale": "The product plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "The current request, trace, evidence, and consequence remain visible together."
+        ]
+      },
+      {
+        "id": "content",
+        "kind": "content",
+        "priority": 96,
+        "intent": "Use deterministic sample copy and name every fictional boundary explicitly.",
+        "rationale": "The content plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "Every count and approval remains inside the Sample environment disclosure."
+        ]
+      },
+      {
+        "id": "visual",
+        "kind": "visual",
+        "priority": 92,
+        "intent": "Use an offset evidence spine and opaque mineral surfaces without dashboard-card composition.",
+        "rationale": "The visual plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "Hero and live trace remain the two primary focal planes."
+        ]
+      },
+      {
+        "id": "interaction",
+        "kind": "interaction",
+        "priority": 94,
+        "intent": "Preserve keyboard access, explicit recovery, and consequence-aware approval states.",
+        "rationale": "The interaction plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "Every available action has a deterministic state and recovery result."
+        ]
+      },
+      {
+        "id": "accessibility",
+        "kind": "accessibility",
+        "priority": 98,
+        "intent": "Meet WCAG 2.2 AA with redundant status, focus visibility, and semantic ordered traces.",
+        "rationale": "The accessibility plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "Critical and serious automated violations remain zero."
+        ]
+      },
+      {
+        "id": "responsive",
+        "kind": "responsive",
+        "priority": 97,
+        "intent": "Retain one DOM and reading order from 320 through 1440 CSS pixels.",
+        "rationale": "The responsive plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "Canonical viewports have no page-level horizontal overflow."
+        ]
+      },
+      {
+        "id": "motion",
+        "kind": "motion",
+        "priority": 88,
+        "intent": "Use bounded motion only to explain state or causal position.",
+        "rationale": "The motion plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "Reduced motion replaces transitions immediately without information loss."
+        ]
+      },
+      {
+        "id": "performance",
+        "kind": "performance",
+        "priority": 84,
+        "intent": "Avoid external assets, continuous animation, and unnecessary offscreen work.",
+        "rationale": "The performance plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "The deterministic candidate uses local code and no external network."
+        ]
+      },
+      {
+        "id": "originality",
+        "kind": "originality",
+        "priority": 90,
+        "intent": "Express consequence control through Nacre-specific trace, material, and evidence decisions.",
+        "rationale": "The originality plane remains inspectable in the Nacre candidate and its proof evidence.",
+        "acceptance": [
+          "Originality review evaluates the complete candidate before release."
+        ]
+      }
+    ],
+    "composition": {
+      "nodes": [
+        {
+          "id": "root",
+          "role": "Nacre product page",
+          "order": 0,
+          "layout": {
+            "mode": "flow",
+            "container": "Complete source-bound page"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "nav",
+          "role": "nav product region",
+          "order": 1,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "hero",
+          "role": "hero product region",
+          "order": 2,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "run",
+          "role": "run product region",
+          "order": 3,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "method",
+          "role": "method product region",
+          "order": 4,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "review",
+          "role": "review product region",
+          "order": 5,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "recovery",
+          "role": "recovery product region",
+          "order": 6,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "provenance",
+          "role": "provenance product region",
+          "order": 7,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        },
+        {
+          "id": "documentation",
+          "role": "documentation product region",
+          "order": 8,
+          "parentId": "root",
+          "layout": {
+            "mode": "grid",
+            "container": "Bounded editorial region"
+          },
+          "responsiveBehavior": "Preserve semantic reading order and reflow without page-level horizontal overflow."
+        }
+      ],
+      "edges": [
+        {
+          "from": "root",
+          "to": "nav",
+          "relation": "contains"
+        },
+        {
+          "from": "root",
+          "to": "hero",
+          "relation": "contains"
+        },
+        {
+          "from": "root",
+          "to": "run",
+          "relation": "contains"
+        },
+        {
+          "from": "root",
+          "to": "method",
+          "relation": "contains"
+        },
+        {
+          "from": "root",
+          "to": "review",
+          "relation": "contains"
+        },
+        {
+          "from": "root",
+          "to": "recovery",
+          "relation": "contains"
+        },
+        {
+          "from": "root",
+          "to": "provenance",
+          "relation": "contains"
+        },
+        {
+          "from": "root",
+          "to": "documentation",
+          "relation": "contains"
+        }
+      ],
+      "readingOrder": [
+        "root",
+        "nav",
+        "hero",
+        "run",
+        "method",
+        "review",
+        "recovery",
+        "provenance",
+        "documentation"
+      ]
+    },
+    "behavior": {
+      "initialStateId": "awaiting-approval",
+      "states": [
+        {
+          "id": "awaiting-approval",
+          "kind": "default",
+          "description": "Evidence is ready and the consequence awaits a human decision.",
+          "retainedContext": [
+            "Run",
+            "Trace",
+            "Evidence"
+          ],
+          "availableActions": [
+            "Review approval"
+          ]
+        },
+        {
+          "id": "approved",
+          "kind": "success",
+          "description": "Permission is recorded but promotion has not completed.",
+          "retainedContext": [
+            "Run",
+            "Evidence",
+            "Approval"
+          ],
+          "availableActions": [
+            "Return to run"
+          ]
+        },
+        {
+          "id": "rejected",
+          "kind": "error",
+          "description": "Rejection remains attached to the exact consequence and evidence.",
+          "retainedContext": [
+            "Run",
+            "Evidence",
+            "Reason"
+          ],
+          "availableActions": [
+            "Return to run"
+          ]
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Cached evidence remains readable while decision actions are unavailable.",
+          "retainedContext": [
+            "Run",
+            "Cached evidence"
+          ],
+          "availableActions": [
+            "Wait for connection"
+          ]
+        },
+        {
+          "id": "completed",
+          "kind": "success",
+          "description": "The trace records terminal completion after the approved consequence.",
+          "retainedContext": [
+            "Complete trace",
+            "Evidence",
+            "Approval"
+          ],
+          "availableActions": [
+            "Inspect evidence"
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "id": "approve",
+          "from": "awaiting-approval",
+          "to": "approved",
+          "trigger": "Authorized human approves",
+          "effect": "Record permission without claiming completion.",
+          "reversible": false
+        },
+        {
+          "id": "reject",
+          "from": "awaiting-approval",
+          "to": "rejected",
+          "trigger": "Authorized human rejects",
+          "effect": "Record the decision and preserve evidence.",
+          "reversible": false
+        },
+        {
+          "id": "disconnect",
+          "from": "awaiting-approval",
+          "to": "offline",
+          "trigger": "Connection becomes unavailable",
+          "effect": "Keep cached context and disable consequence actions.",
+          "reversible": true
+        },
+        {
+          "id": "reconnect",
+          "from": "offline",
+          "to": "awaiting-approval",
+          "trigger": "Connection returns",
+          "effect": "Revalidate evidence before restoring decisions.",
+          "reversible": true
+        },
+        {
+          "id": "promote",
+          "from": "approved",
+          "to": "completed",
+          "trigger": "Approved sample consequence completes",
+          "effect": "Record the terminal trace result.",
+          "reversible": false
+        }
+      ]
+    },
+    "surface": {
+      "colors": [
+        {
+          "token": "ink-950",
+          "value": "#0B0E0D",
+          "role": "Canvas"
+        },
+        {
+          "token": "ink-850",
+          "value": "#171E1B",
+          "role": "Raised functional surface"
+        },
+        {
+          "token": "bone-100",
+          "value": "#F1EBDD",
+          "role": "Primary text and opened evidence"
+        },
+        {
+          "token": "verdigris",
+          "value": "#71C8AA",
+          "role": "Active trace and confirmed approval"
+        },
+        {
+          "token": "amber",
+          "value": "#E3B45F",
+          "role": "Awaiting attention and stale evidence"
+        },
+        {
+          "token": "coral",
+          "value": "#E8897E",
+          "role": "Failure and rejection"
+        }
+      ],
+      "typography": [
+        {
+          "token": "display",
+          "familyRole": "display",
+          "scale": "Editorial display scale with restrained line length"
+        },
+        {
+          "token": "body",
+          "familyRole": "body",
+          "scale": "Readable product and evidence text scale"
+        },
+        {
+          "token": "mono",
+          "familyRole": "mono",
+          "scale": "Compact identifiers and measured metadata"
+        }
+      ],
+      "spacing": [
+        {
+          "token": "space-1",
+          "valueRem": 0.5
+        },
+        {
+          "token": "space-2",
+          "valueRem": 1
+        },
+        {
+          "token": "space-4",
+          "valueRem": 2
+        }
+      ],
+      "radii": [
+        {
+          "token": "radius-1",
+          "valueRem": 0.25
+        }
+      ],
+      "material": "Opaque matte mineral surfaces with warm bone reserved for opened evidence and consequences",
+      "contrastRules": [
+        "Maintain WCAG AA text contrast and preserve forced-color distinctions."
+      ]
+    },
+    "accessibilityRequirements": [
+      "Keep every action keyboard operable with visible focus and semantic status redundancy."
+    ],
+    "responsiveRequirements": [
+      "Avoid page-level overflow at 320, 390, 768, 1024, and 1440 CSS pixels."
+    ],
+    "performanceRequirements": [
+      "Use local assets, no continuous animation, and no external network dependency."
+    ],
+    "originalityHooks": [
+      "The offset trace stops visibly at a human consequence gate.",
+      "Warm evidence leaves remain causally attached to their originating stage."
+    ],
+    "acceptanceCriteria": [
+      "The exact source compiles in a clean consumer.",
+      "Rendered evidence remains bound to the candidate source digest.",
+      "A human approves the complete visual and interaction result before signing."
+    ]
+  },
+  "prompt": {
+    "path": "docs/proof-fixtures.md",
+    "digest": "sha256:7037b9f608e99809cdc3c77ce55266e324b0118f202c8952996495498fe0a3ce",
+    "compilerVersion": "1.0.0"
+  },
+  "delivery": {
+    "schemaVersion": "2.0",
+    "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+    "files": [
+      {
+        "path": "fixture.ts",
+        "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30",
+        "bytes": 25984,
+        "mediaType": "text/typescript",
+        "role": "fixture"
+      },
+      {
+        "path": "intent/approval-queue-proof.json",
+        "digest": "sha256:8717498f3810848c7f9d7ad6e1fdc5295030a33c0e3200b1d2436b53643fa397",
+        "bytes": 2721,
+        "mediaType": "application/json",
+        "role": "fixture"
+      },
+      {
+        "path": "intent/original-fixture.json",
+        "digest": "sha256:2924dd7482769f0eaae6f7712e1879935e15d6141ae548cacf1989fa57149781",
+        "bytes": 848,
+        "mediaType": "application/json",
+        "role": "fixture"
+      },
+      {
+        "path": "page.tsx",
+        "digest": "sha256:17aff7c95dbc124e35e25dac00b2376bc0b333ebf1b5cb3ffd75c6a1c6e3ea4f",
+        "bytes": 263,
+        "mediaType": "text/typescript-jsx",
+        "role": "runtime"
+      },
+      {
+        "path": "parameters.ts",
+        "digest": "sha256:8f5ae760c0425e2224078facb091e7b904824e81661224f0f0549ba6ddf92b29",
+        "bytes": 3038,
+        "mediaType": "text/typescript",
+        "role": "runtime"
+      },
+      {
+        "path": "source.tsx",
+        "digest": "sha256:940846c7564b101cfea7d3eec8fbf9fdc0c10ea20776e8d76b28de3b0e0891bb",
+        "bytes": 43754,
+        "mediaType": "text/typescript-jsx",
+        "role": "entry"
+      },
+      {
+        "path": "styles.css",
+        "digest": "sha256:211f0ef494b6888167c144819878438a35579544d3247bbc962be26512b4b677",
+        "bytes": 47976,
+        "mediaType": "text/css",
+        "role": "style"
+      },
+      {
+        "path": "usage.ts",
+        "digest": "sha256:b248a94ee2cf820aa54341e25ecd2af92bf00ea466d529f0ee8e5cff9a744c08",
+        "bytes": 215,
+        "mediaType": "text/typescript",
+        "role": "runtime"
+      }
+    ],
+    "variants": [
+      {
+        "id": "next-app-source",
+        "kind": "source-copy",
+        "targetRoot": "app/auora/nacre-control-plane"
+      },
+      {
+        "id": "next-src-app-source",
+        "kind": "source-copy",
+        "targetRoot": "src/app/auora/nacre-control-plane"
+      }
+    ]
+  },
+  "compatibility": {
+    "runtime": "react",
+    "react": {
+      "supported": "^18.3.0 || ^19.0.0",
+      "tested": [
+        "19.2.4"
+      ]
+    },
+    "typescript": {
+      "supported": ">=5.7.0 <6.0.0",
+      "tested": [
+        "5.9.3"
+      ]
+    },
+    "next": {
+      "supported": ">=15.0.0 <17.0.0",
+      "tested": [
+        "16.2.10"
+      ]
+    },
+    "node": ">=22.0.0",
+    "browsers": [
+      {
+        "name": "chromium",
+        "minimumVersion": "120"
+      }
+    ],
+    "rendering": {
+      "ssr": "supported",
+      "hydration": "supported",
+      "clientBoundary": true
+    },
+    "styling": "css",
+    "requiredPackages": [],
+    "requiredCapabilities": [
+      "css"
+    ]
+  },
+  "evidence": {
+    "schemaVersion": "2.0",
+    "id": "nacre-candidate-evidence",
+    "artifactRef": {
+      "namespace": "auora",
+      "slug": "nacre-control-plane",
+      "version": "1.0.0"
+    },
+    "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+    "createdAt": "2026-07-14T14:32:00.000Z",
+    "complete": false,
+    "items": [
+      {
+        "id": "schema-validation",
+        "kind": "schema",
+        "artifactRef": {
+          "namespace": "auora",
+          "slug": "nacre-control-plane",
+          "version": "1.0.0"
+        },
+        "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+        "evidenceDigest": "sha256:e69f62a7473684a7934b6f3d9ea60ee1edecca97956ebed6f940ade1bffcc9e4",
+        "outcome": "passed",
+        "summary": "The generated candidate contracts passed strict schema validation.",
+        "producedAt": "2026-07-14T14:32:00.000Z",
+        "producer": {
+          "name": "@auora/release-engine",
+          "version": "0.1.0"
+        },
+        "environment": {
+          "mode": "deterministic-generator"
+        }
+      },
+      {
+        "id": "exact-source-bundle",
+        "kind": "exact-source",
+        "artifactRef": {
+          "namespace": "auora",
+          "slug": "nacre-control-plane",
+          "version": "1.0.0"
+        },
+        "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+        "evidenceDigest": "sha256:b0e12c00214616d6804c4482d659bce12fb99ebf493a744b4cf578a75cdebb12",
+        "outcome": "passed",
+        "summary": "Every declared candidate source digest was derived from canonical repository bytes.",
+        "producedAt": "2026-07-14T14:32:00.000Z",
+        "producer": {
+          "name": "@auora/release-engine",
+          "version": "0.1.0"
+        },
+        "environment": {
+          "mode": "deterministic-generator"
+        }
+      }
+    ]
+  },
+  "gateReport": {
+    "schemaVersion": "2.0",
+    "id": "nacre-candidate-gates",
+    "candidateRef": {
+      "namespace": "auora",
+      "slug": "nacre-control-plane",
+      "version": "1.0.0"
+    },
+    "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+    "gateVersion": "1.0.0",
+    "evaluatedAt": "2026-07-14T14:32:00.000Z",
+    "gates": [
+      {
+        "id": "schema",
+        "status": "passed",
+        "blocking": true,
+        "message": "Strict candidate schemas passed generation.",
+        "evidenceIds": [
+          "schema-validation"
+        ]
+      },
+      {
+        "id": "exact-source",
+        "status": "passed",
+        "blocking": true,
+        "message": "Canonical source bytes produced deterministic digests.",
+        "evidenceIds": [
+          "exact-source-bundle"
+        ]
+      },
+      {
+        "id": "typecheck",
+        "status": "not-run",
+        "blocking": true,
+        "message": "typecheck evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "unit",
+        "status": "not-run",
+        "blocking": true,
+        "message": "unit evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "consumer-compile",
+        "status": "not-run",
+        "blocking": true,
+        "message": "consumer-compile evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "interaction",
+        "status": "not-run",
+        "blocking": true,
+        "message": "interaction evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "accessibility",
+        "status": "not-run",
+        "blocking": true,
+        "message": "accessibility evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "responsive",
+        "status": "not-run",
+        "blocking": true,
+        "message": "responsive evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "reduced-motion",
+        "status": "not-run",
+        "blocking": true,
+        "message": "reduced-motion evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "performance",
+        "status": "not-run",
+        "blocking": true,
+        "message": "performance evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "originality-text",
+        "status": "not-run",
+        "blocking": true,
+        "message": "originality-text evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "originality-visual",
+        "status": "not-run",
+        "blocking": true,
+        "message": "originality-visual evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "provenance",
+        "status": "not-run",
+        "blocking": true,
+        "message": "provenance evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "license",
+        "status": "not-run",
+        "blocking": true,
+        "message": "license evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "human-approval",
+        "status": "not-run",
+        "blocking": true,
+        "message": "human-approval evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "security",
+        "status": "not-run",
+        "blocking": true,
+        "message": "security evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      },
+      {
+        "id": "sbom",
+        "status": "not-run",
+        "blocking": true,
+        "message": "sbom evidence has not been produced for this candidate.",
+        "evidenceIds": []
+      }
+    ],
+    "overall": "incomplete",
+    "blockingGateIds": [
+      "accessibility",
+      "consumer-compile",
+      "human-approval",
+      "interaction",
+      "license",
+      "originality-text",
+      "originality-visual",
+      "performance",
+      "provenance",
+      "reduced-motion",
+      "responsive",
+      "sbom",
+      "security",
+      "typecheck",
+      "unit"
+    ],
+    "recommendation": "hold",
+    "humanApprovalRequired": true
+  },
+  "license": {
+    "spdx": "MIT",
+    "copyrightHolder": "AUORA contributors",
+    "sourceOwned": true,
+    "assetRightsComplete": true
+  },
+  "changelog": [
+    "Initial deterministic Nacre Design CI proof candidate; rendered and human evidence remain incomplete."
+  ],
+  "designCi": {
+    "schemaVersion": "1.0.0",
+    "profiles": [
+      {
+        "id": "next-app",
+        "adapter": "next-app-router",
+        "appRoot": "app",
+        "deliveryId": "next-app-source",
+        "artifactRoot": "app/auora/nacre-control-plane",
+        "route": "/auora/nacre-control-plane",
+        "intentContract": {
+          "bundlePath": "intent/intent-contract.json",
+          "digest": "sha256:dd93527783f1bdc42e1afeb969efaa3cf9b5025e8f7f9e0957c55c8700abef2a",
+          "bytes": 14870,
+          "mediaType": "application/json",
+          "installPath": ".auora/contracts/nacre-control-plane.intent.json",
+          "id": "nacre-approval-queue-intent",
+          "artifactRef": {
+            "namespace": "auora",
+            "slug": "nacre-control-plane",
+            "version": "1.0.0"
+          },
+          "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+          "schemaId": "auora.design-ci.intent-contract"
+        },
+        "assertionPlan": {
+          "bundlePath": "intent/assertion-plan.json",
+          "digest": "sha256:609acd4b4bba1186d092aff866bddd351fad2b0ef761842932d02e36c1d4f086",
+          "bytes": 6064,
+          "mediaType": "application/json",
+          "installPath": ".auora/contracts/nacre-control-plane.assertion-plan.json",
+          "id": "nacre-approval-queue-next-app-assertions",
+          "artifactRef": {
+            "namespace": "auora",
+            "slug": "nacre-control-plane",
+            "version": "1.0.0"
+          },
+          "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+          "schemaId": "auora.design-ci.assertion-plan",
+          "intentContractId": "nacre-approval-queue-intent",
+          "intentContractDigest": "sha256:dd93527783f1bdc42e1afeb969efaa3cf9b5025e8f7f9e0957c55c8700abef2a"
+        }
+      },
+      {
+        "id": "next-src-app",
+        "adapter": "next-app-router",
+        "appRoot": "src/app",
+        "deliveryId": "next-src-app-source",
+        "artifactRoot": "src/app/auora/nacre-control-plane",
+        "route": "/auora/nacre-control-plane",
+        "intentContract": {
+          "bundlePath": "intent/intent-contract.src-app.json",
+          "digest": "sha256:7e8e3d548ba76f1203a9d5b2ff444ce08a3585d969b8ec3d58ab6a40b5a18cbd",
+          "bytes": 14890,
+          "mediaType": "application/json",
+          "installPath": ".auora/contracts/nacre-control-plane.intent.json",
+          "id": "nacre-approval-queue-intent",
+          "artifactRef": {
+            "namespace": "auora",
+            "slug": "nacre-control-plane",
+            "version": "1.0.0"
+          },
+          "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+          "schemaId": "auora.design-ci.intent-contract"
+        },
+        "assertionPlan": {
+          "bundlePath": "intent/assertion-plan.src-app.json",
+          "digest": "sha256:19bdc0714f296c7db98cb3e4dfbf4c940b7d16f55119b1c7224230b5bed6e0a9",
+          "bytes": 6068,
+          "mediaType": "application/json",
+          "installPath": ".auora/contracts/nacre-control-plane.assertion-plan.json",
+          "id": "nacre-approval-queue-next-src-app-assertions",
+          "artifactRef": {
+            "namespace": "auora",
+            "slug": "nacre-control-plane",
+            "version": "1.0.0"
+          },
+          "sourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+          "schemaId": "auora.design-ci.assertion-plan",
+          "intentContractId": "nacre-approval-queue-intent",
+          "intentContractDigest": "sha256:7e8e3d548ba76f1203a9d5b2ff444ce08a3585d969b8ec3d58ab6a40b5a18cbd"
+        }
+      }
+    ]
+  },
+  "status": "candidate"
+}

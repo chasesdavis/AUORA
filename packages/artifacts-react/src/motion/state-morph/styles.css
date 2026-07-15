@@ -1,0 +1,408 @@
+.auoraStateMorph {
+  --auora-morph-paper: #f4f3ed;
+  --auora-morph-ink: #090a09;
+  --auora-morph-panel: #111210;
+  --auora-morph-muted: #a5a69f;
+  --auora-morph-rule: #343631;
+  --auora-morph-signal: #d8d9d0;
+  --auora-morph-duration: 320ms;
+  --auora-morph-witness-y: 8%;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) 2.5rem minmax(16rem, 0.9fr);
+  min-block-size: 21rem;
+  overflow: clip;
+  border: 1px solid var(--auora-morph-rule);
+  border-radius: 0.5rem;
+  color: var(--auora-morph-paper);
+  background: var(--auora-morph-ink);
+  box-shadow: inset 0 1px rgb(255 255 255 / 0.035);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.auoraStateMorph[data-tempo="quick"] {
+  --auora-morph-duration: 190ms;
+}
+
+.auoraStateMorph[data-state="loading"] {
+  --auora-morph-signal: #c9c8ff;
+  --auora-morph-witness-y: 35%;
+}
+
+.auoraStateMorph[data-state="success"] {
+  --auora-morph-signal: #9ed8ad;
+  --auora-morph-witness-y: 65%;
+}
+
+.auoraStateMorph[data-state="error"] {
+  --auora-morph-signal: #efa68f;
+  --auora-morph-witness-y: 92%;
+}
+
+.auoraStateMorph__context,
+.auoraStateMorph__stage {
+  min-inline-size: 0;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.auoraStateMorph__context {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.auoraStateMorph__kicker,
+.auoraStateMorph__memoryLabel,
+.auoraStateMorph__stateLabel {
+  margin: 0;
+  color: var(--auora-morph-muted);
+  font: 650 0.6875rem/1.2 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.auoraStateMorph__heading {
+  max-inline-size: 15ch;
+  margin: clamp(1.5rem, 5vw, 3.75rem) 0 0;
+  font: 540 clamp(1.75rem, 4vw, 3.5rem)/0.98 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.auoraStateMorph__summary {
+  max-inline-size: 36rem;
+  margin-block-start: 1.25rem;
+  color: var(--auora-morph-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.auoraStateMorph__memory {
+  position: relative;
+  inline-size: min(100%, 36rem);
+  margin-block-start: auto;
+  padding-block-start: 2.5rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.auoraStateMorph__memory::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 1rem;
+  inset-inline: 0;
+  border-block-start: 1px solid var(--auora-morph-rule);
+}
+
+.auoraStateMorph__memoryMark {
+  inline-size: 0.625rem;
+  block-size: 0.625rem;
+  margin-block-start: 0.15rem;
+  border: 1px solid var(--auora-morph-signal);
+  background: color-mix(in srgb, var(--auora-morph-signal) 18%, transparent);
+  transform: rotate(45deg);
+  transition: border-color var(--auora-morph-duration) ease, background-color var(--auora-morph-duration) ease;
+}
+
+.auoraStateMorph__memoryCopy {
+  display: grid;
+  gap: 0.4rem;
+  color: var(--auora-morph-paper);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.auoraStateMorph__handoff {
+  position: relative;
+  border-inline: 1px solid var(--auora-morph-rule);
+  background:
+    linear-gradient(var(--auora-morph-rule), var(--auora-morph-rule)) center / 1px calc(100% - 3rem) no-repeat,
+    repeating-linear-gradient(0deg, transparent 0 1.15rem, rgb(255 255 255 / 0.025) 1.15rem 1.2rem);
+}
+
+.auoraStateMorph__handoffTrack {
+  position: absolute;
+  inset: 1.5rem 50%;
+  inline-size: 1px;
+  background: linear-gradient(to bottom, var(--auora-morph-signal), transparent 72%);
+  opacity: 0.58;
+  transition: background var(--auora-morph-duration) ease;
+}
+
+.auoraStateMorph__handoffWitness {
+  position: absolute;
+  inset-block-start: var(--auora-morph-witness-y);
+  inset-inline-start: 50%;
+  inline-size: 0.6875rem;
+  block-size: 0.6875rem;
+  border: 1px solid var(--auora-morph-signal);
+  background: var(--auora-morph-ink);
+  box-shadow: 0 0 0 0.25rem var(--auora-morph-ink);
+  transform: translate(-50%, -50%) rotate(45deg);
+  transition:
+    inset-block-start var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color var(--auora-morph-duration) ease;
+}
+
+.auoraStateMorph__stage {
+  position: relative;
+  display: grid;
+  align-content: space-between;
+  gap: 2.5rem;
+  background:
+    radial-gradient(circle at 65% 24%, color-mix(in srgb, var(--auora-morph-signal) 9%, transparent), transparent 38%),
+    var(--auora-morph-panel);
+  transition: background-color var(--auora-morph-duration) ease;
+}
+
+.auoraStateMorph__glyph {
+  position: relative;
+  inline-size: 4.25rem;
+  block-size: 4.25rem;
+  display: grid;
+  place-items: center;
+  color: var(--auora-morph-signal);
+}
+
+.auoraStateMorph__glyphOrbit {
+  position: absolute;
+  inset: 0;
+  border: 1px solid color-mix(in srgb, currentColor 42%, transparent);
+  border-radius: 50%;
+  transform: rotate(0deg) scale(1);
+  transition:
+    border-radius var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1),
+    transform var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.auoraStateMorph__glyphMark {
+  position: relative;
+  inline-size: 2rem;
+  block-size: 2rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  transition:
+    border-radius var(--auora-morph-duration) ease,
+    transform var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.auoraStateMorph__glyphMark > span {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  inline-size: 0.75rem;
+  block-size: 1px;
+  background: currentColor;
+  transform-origin: center;
+  transition:
+    inline-size var(--auora-morph-duration) ease,
+    transform var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.auoraStateMorph__glyphMark > span:first-child {
+  transform: translate(-50%, -50%);
+}
+
+.auoraStateMorph__glyphMark > span:last-child {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.auoraStateMorph[data-state="loading"] .auoraStateMorph__glyphOrbit {
+  border-radius: 0.5rem;
+  animation: auora-state-morph-turn 1.1s linear infinite;
+}
+
+.auoraStateMorph[data-state="loading"] .auoraStateMorph__glyphMark {
+  border-radius: 0.25rem;
+  transform: rotate(45deg) scale(0.72);
+}
+
+.auoraStateMorph[data-state="success"] .auoraStateMorph__glyphOrbit {
+  border-radius: 1rem;
+  transform: rotate(45deg) scale(0.9);
+}
+
+.auoraStateMorph[data-state="success"] .auoraStateMorph__glyphMark {
+  border-radius: 50%;
+}
+
+.auoraStateMorph[data-state="success"] .auoraStateMorph__glyphMark > span:first-child {
+  inline-size: 0.55rem;
+  transform: translate(-85%, 100%) rotate(45deg);
+}
+
+.auoraStateMorph[data-state="success"] .auoraStateMorph__glyphMark > span:last-child {
+  inline-size: 1rem;
+  transform: translate(-32%, 10%) rotate(-45deg);
+}
+
+.auoraStateMorph[data-state="error"] .auoraStateMorph__glyphOrbit {
+  border-radius: 0;
+  transform: rotate(45deg) scale(0.84);
+}
+
+.auoraStateMorph[data-state="error"] .auoraStateMorph__glyphMark {
+  border-radius: 0.2rem;
+  transform: rotate(45deg);
+}
+
+.auoraStateMorph[data-state="error"] .auoraStateMorph__glyphMark > span:first-child {
+  inline-size: 0.9rem;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.auoraStateMorph[data-state="error"] .auoraStateMorph__glyphMark > span:last-child {
+  inline-size: 0.9rem;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.auoraStateMorph__messages {
+  position: relative;
+  min-block-size: 8.5rem;
+}
+
+.auoraStateMorph__message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: end;
+  gap: 0.75rem;
+  opacity: 0;
+  visibility: hidden;
+  clip-path: inset(0 0 22% 0);
+  transform: translateY(0.75rem);
+  transition:
+    opacity calc(var(--auora-morph-duration) * 0.72) ease,
+    visibility 0s linear var(--auora-morph-duration),
+    clip-path var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1),
+    transform var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.auoraStateMorph[data-state="idle"] .auoraStateMorph__message[data-message-state="idle"],
+.auoraStateMorph[data-state="loading"] .auoraStateMorph__message[data-message-state="loading"],
+.auoraStateMorph[data-state="success"] .auoraStateMorph__message[data-message-state="success"],
+.auoraStateMorph[data-state="error"] .auoraStateMorph__message[data-message-state="error"] {
+  opacity: 1;
+  visibility: visible;
+  clip-path: inset(0);
+  transform: translateY(0);
+  transition-delay: 45ms, 0s, 0s, 0s;
+}
+
+.auoraStateMorph__message strong {
+  color: var(--auora-morph-paper);
+  font-size: clamp(1.25rem, 2.5vw, 1.85rem);
+  font-weight: 560;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.auoraStateMorph__detail {
+  max-inline-size: 34ch;
+  color: var(--auora-morph-muted);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.auoraStateMorph__announcement {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@keyframes auora-state-morph-turn {
+  to { transform: rotate(360deg) scale(1); }
+}
+
+@media (max-width: 42rem) {
+  .auoraStateMorph {
+    grid-template-columns: minmax(0, 1fr);
+    min-block-size: auto;
+  }
+
+  .auoraStateMorph__context,
+  .auoraStateMorph__stage {
+    padding: 1.5rem;
+  }
+
+  .auoraStateMorph__heading {
+    margin-block-start: 2rem;
+  }
+
+  .auoraStateMorph__memory {
+    margin-block-start: 3rem;
+  }
+
+  .auoraStateMorph__handoff {
+    min-block-size: 2.5rem;
+    border-inline: 0;
+    border-block: 1px solid var(--auora-morph-rule);
+    background: linear-gradient(90deg, var(--auora-morph-rule), var(--auora-morph-rule)) center / calc(100% - 3rem) 1px no-repeat;
+  }
+
+  .auoraStateMorph__handoffTrack {
+    inset: 50% 1.5rem;
+    inline-size: auto;
+    block-size: 1px;
+    background: linear-gradient(to right, var(--auora-morph-signal), transparent 72%);
+  }
+
+  .auoraStateMorph__handoffWitness {
+    inset-block-start: 50%;
+    inset-inline-start: var(--auora-morph-witness-y);
+    transition:
+      inset-inline-start var(--auora-morph-duration) cubic-bezier(0.2, 0.8, 0.2, 1),
+      border-color var(--auora-morph-duration) ease;
+  }
+
+  .auoraStateMorph__stage {
+    min-block-size: 18rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auoraStateMorph *,
+  .auoraStateMorph *::before,
+  .auoraStateMorph *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .auoraStateMorph {
+    --auora-morph-paper: CanvasText;
+    --auora-morph-ink: Canvas;
+    --auora-morph-panel: Canvas;
+    --auora-morph-muted: CanvasText;
+    --auora-morph-rule: CanvasText;
+    --auora-morph-signal: Highlight;
+    border-color: CanvasText;
+    background: Canvas;
+    box-shadow: none;
+  }
+
+  .auoraStateMorph__stage,
+  .auoraStateMorph__handoff {
+    background: Canvas;
+  }
+
+  .auoraStateMorph__memoryMark,
+  .auoraStateMorph__handoffWitness {
+    forced-color-adjust: none;
+    border-color: Highlight;
+    background: Canvas;
+  }
+}

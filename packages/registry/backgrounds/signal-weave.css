@@ -1,0 +1,80 @@
+/* AUORA Signal Weave — a quiet, content-safe operational background. */
+.auora-signal-weave {
+  --signal-weave-ink: 24 43 35;
+  --signal-weave-accent: 176 255 104;
+  --signal-weave-paper: 239 246 237;
+  --signal-weave-speed: 18s;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 88% 12%, rgb(var(--signal-weave-accent) / 0.24), transparent 22rem),
+    linear-gradient(145deg, rgb(var(--signal-weave-ink)) 0%, rgb(14 27 22) 100%);
+  color: rgb(var(--signal-weave-paper));
+}
+
+.auora-signal-weave::before {
+  position: absolute;
+  z-index: -2;
+  inset: -35%;
+  content: "";
+  opacity: 0.5;
+  background-image:
+    repeating-linear-gradient(38deg, transparent 0 28px, rgb(var(--signal-weave-paper) / 0.09) 29px 30px),
+    repeating-linear-gradient(142deg, transparent 0 44px, rgb(var(--signal-weave-accent) / 0.08) 45px 46px);
+  transform: translate3d(-2%, -1%, 0);
+  animation: auora-signal-weave-drift var(--signal-weave-speed) linear infinite alternate;
+}
+
+.auora-signal-weave::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgb(var(--signal-weave-ink) / 0.98) 0%, rgb(var(--signal-weave-ink) / 0.88) 45%, transparent 72%),
+    linear-gradient(180deg, transparent 60%, rgb(7 15 12 / 0.62));
+}
+
+/* Place primary copy in this zone to preserve contrast across viewports. */
+.auora-signal-weave__safe-zone {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 46rem);
+  padding: clamp(1.5rem, 5vw, 5rem);
+}
+
+.auora-signal-weave__signal {
+  position: absolute;
+  z-index: -1;
+  top: clamp(2rem, 14vw, 9rem);
+  right: clamp(1rem, 9vw, 8rem);
+  width: clamp(9rem, 28vw, 24rem);
+  aspect-ratio: 1;
+  border: 1px solid rgb(var(--signal-weave-accent) / 0.5);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 clamp(1rem, 4vw, 3rem) rgb(var(--signal-weave-accent) / 0.035),
+    0 0 0 clamp(3rem, 9vw, 7rem) rgb(var(--signal-weave-accent) / 0.025);
+}
+
+@keyframes auora-signal-weave-drift {
+  to { transform: translate3d(5%, 3%, 0) rotate(1deg); }
+}
+
+@media (max-width: 48rem) {
+  .auora-signal-weave::after {
+    background: linear-gradient(180deg, rgb(var(--signal-weave-ink) / 0.94) 0 66%, rgb(7 15 12 / 0.68));
+  }
+
+  .auora-signal-weave__signal {
+    top: auto;
+    right: -3rem;
+    bottom: -3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auora-signal-weave::before { animation: none; }
+}

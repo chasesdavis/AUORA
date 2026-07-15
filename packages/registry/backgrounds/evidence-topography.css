@@ -1,0 +1,84 @@
+/* AUORA Evidence Topography — contour lines with a calm reading shelf. */
+.auora-evidence-topography {
+  --topography-paper: 247 244 235;
+  --topography-ink: 29 34 29;
+  --topography-line: 92 111 95;
+  --topography-marker: 237 92 65;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: rgb(var(--topography-paper));
+  color: rgb(var(--topography-ink));
+}
+
+.auora-evidence-topography::before {
+  position: absolute;
+  z-index: -2;
+  inset: -5rem;
+  content: "";
+  opacity: 0.62;
+  background-image:
+    radial-gradient(ellipse at 82% 32%, transparent 0 3.5rem, rgb(var(--topography-line) / 0.32) 3.55rem 3.62rem, transparent 3.67rem 5.4rem, rgb(var(--topography-line) / 0.22) 5.45rem 5.53rem, transparent 5.58rem),
+    radial-gradient(ellipse at 73% 62%, transparent 0 8rem, rgb(var(--topography-line) / 0.2) 8.05rem 8.12rem, transparent 8.17rem 12rem, rgb(var(--topography-line) / 0.16) 12.05rem 12.12rem, transparent 12.17rem),
+    repeating-radial-gradient(ellipse at 94% 48%, transparent 0 2.8rem, rgb(var(--topography-line) / 0.11) 2.86rem 2.92rem, transparent 2.98rem 4.8rem);
+  transform-origin: 76% 48%;
+  animation: auora-topography-breathe 14s ease-in-out infinite alternate;
+}
+
+.auora-evidence-topography::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgb(var(--topography-paper)) 0%, rgb(var(--topography-paper) / 0.98) 44%, rgb(var(--topography-paper) / 0.72) 66%, transparent 82%),
+    radial-gradient(circle at 83% 36%, rgb(var(--topography-marker)) 0 0.3rem, transparent 0.34rem);
+}
+
+.auora-evidence-topography__safe-zone {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 48rem);
+  min-height: inherit;
+  padding: clamp(1.5rem, 6vw, 6rem);
+}
+
+.auora-evidence-topography__legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  border-top: 1px solid rgb(var(--topography-ink) / 0.35);
+  padding-top: 0.75rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.auora-evidence-topography__legend::before {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  content: "";
+  background: rgb(var(--topography-marker));
+}
+
+@keyframes auora-topography-breathe {
+  to { transform: scale(1.025) rotate(-0.4deg); }
+}
+
+@media (max-width: 48rem) {
+  .auora-evidence-topography::before { opacity: 0.38; }
+  .auora-evidence-topography::after {
+    background: linear-gradient(180deg, rgb(var(--topography-paper) / 0.98) 0 62%, transparent 88%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auora-evidence-topography::before { animation: none; }
+}
+
+@media (forced-colors: active) {
+  .auora-evidence-topography::before,
+  .auora-evidence-topography::after { display: none; }
+}

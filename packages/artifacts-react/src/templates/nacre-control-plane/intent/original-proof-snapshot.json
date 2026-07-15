@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "nacre-original-proof-snapshot",
+  "description": "Canonical no-queue Nacre Original proof bytes preserved before the approval-queue extension.",
+  "reconstruction": {
+    "kind": "deterministic-reverse-patch",
+    "module": "proof/original/reconstruct.ts",
+    "verification": "The test reconstructs all three no-queue files in memory and requires their SHA-256 digests to match this manifest."
+  },
+  "files": [
+    {
+      "path": "fixture.ts",
+      "digest": "sha256:f3c000154adbe77fb65b9100c59482af320b2e28c8331af2c1b9726af213a0bb"
+    },
+    {
+      "path": "source.tsx",
+      "digest": "sha256:1459bfe1daa2941ef407f6402ffc4b6adca9ed18ae1de199b51806825866ff79"
+    },
+    {
+      "path": "styles.css",
+      "digest": "sha256:7e3a65de7e6e0d19b84776f9f2097bdb83a05d255068e6910319eeb494cbdfbf"
+    }
+  ],
+  "snapshotDigest": "sha256:91cd0cde49720e4a9d039c94e51b72b66fed4c57836d1cca8dae9f6ed1b81f97"
+}

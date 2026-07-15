@@ -1,0 +1,431 @@
+.auoraOfflineResume {
+  --auora-offline-paper: #f4f4ee;
+  --auora-offline-ink: #090a09;
+  --auora-offline-panel: #111210;
+  --auora-offline-panel-high: #171815;
+  --auora-offline-rule: #31332e;
+  --auora-offline-muted: #95978d;
+  --auora-offline-warn: #e3b46d;
+  --auora-offline-ok: #9bc7a4;
+  --auora-offline-state: var(--auora-offline-warn);
+  color-scheme: dark;
+  position: relative;
+  isolation: isolate;
+  inline-size: min(100%, 24.375rem);
+  min-block-size: min(46rem, 100svh);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--auora-offline-rule);
+  border-radius: 1rem;
+  color: var(--auora-offline-paper);
+  background:
+    linear-gradient(90deg, transparent 3.7rem, rgba(244, 244, 238, 0.035) 3.7rem, rgba(244, 244, 238, 0.035) calc(3.7rem + 1px), transparent calc(3.7rem + 1px)),
+    var(--auora-offline-ink);
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-align: start;
+  box-shadow: 0 1.5rem 5rem rgba(0, 0, 0, 0.42);
+}
+
+.auoraOfflineResume[data-status="success"] { --auora-offline-state: var(--auora-offline-ok); }
+.auoraOfflineResume[data-status="retry"] { --auora-offline-state: #ef987b; }
+
+.auoraOfflineResume::before,
+.auoraOfflineResume::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.auoraOfflineResume::before {
+  inset: 0;
+  opacity: 0.38;
+  background: linear-gradient(135deg, transparent 0 49.8%, rgba(244, 244, 238, 0.025) 50%, transparent 50.2%);
+  background-size: 2rem 2rem;
+  mask-image: linear-gradient(to bottom, transparent, black 28%, transparent 74%);
+}
+
+.auoraOfflineResume::after {
+  inset-block-start: -5rem;
+  inset-inline-end: -8rem;
+  inline-size: 16rem;
+  block-size: 16rem;
+  border: 1px solid color-mix(in srgb, var(--auora-offline-state) 26%, transparent);
+  border-radius: 50%;
+  opacity: 0.58;
+  transition: border-color 280ms ease, transform 520ms cubic-bezier(.22, 1, .36, 1);
+}
+
+.auoraOfflineResume[data-status="recovering"]::after,
+.auoraOfflineResume[data-status="success"]::after { transform: translate3d(-1.5rem, 1rem, 0) scale(1.08); }
+
+.auoraOfflineResume__header {
+  min-block-size: 5.25rem;
+  padding:
+    max(1rem, env(safe-area-inset-top))
+    max(1rem, env(safe-area-inset-right))
+    0.875rem
+    max(1rem, env(safe-area-inset-left));
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  border-block-end: 1px solid var(--auora-offline-rule);
+}
+
+.auoraOfflineResume__monogram {
+  position: relative;
+  inline-size: 2rem;
+  block-size: 2rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid #55584f;
+  border-radius: 0.25rem;
+}
+
+.auoraOfflineResume__monogram::before,
+.auoraOfflineResume__monogram::after,
+.auoraOfflineResume__monogram > span {
+  content: "";
+  position: absolute;
+  inline-size: 0.72rem;
+  block-size: 1px;
+  background: var(--auora-offline-paper);
+}
+
+.auoraOfflineResume__monogram::before { transform: translateY(-0.25rem); }
+.auoraOfflineResume__monogram::after { transform: translateY(0.25rem); }
+.auoraOfflineResume__monogram > span { transform: rotate(90deg); }
+
+.auoraOfflineResume__project {
+  min-inline-size: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.auoraOfflineResume__project strong,
+.auoraOfflineResume__payloadLine strong,
+.auoraOfflineResume__memory strong {
+  overflow: hidden;
+  font-size: 0.75rem;
+  font-weight: 620;
+  letter-spacing: 0.005em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.auoraOfflineResume__utility {
+  color: var(--auora-offline-muted);
+  font: 650 0.625rem/1.2 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.auoraOfflineResume__network {
+  min-block-size: 1.75rem;
+  padding-inline: 0.625rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid color-mix(in srgb, var(--auora-offline-state) 42%, var(--auora-offline-rule));
+  border-radius: 999px;
+  color: var(--auora-offline-state);
+  background: color-mix(in srgb, var(--auora-offline-state) 7%, transparent);
+  font: 650 0.625rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+
+.auoraOfflineResume__network > span {
+  inline-size: 0.375rem;
+  block-size: 0.375rem;
+  border: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.auoraOfflineResume[data-status="checking"] .auoraOfflineResume__network > span,
+.auoraOfflineResume[data-status="recovering"] .auoraOfflineResume__network > span {
+  animation: auora-offline-check 900ms linear infinite;
+}
+
+.auoraOfflineResume[data-status="success"] .auoraOfflineResume__network > span { background: currentColor; }
+
+.auoraOfflineResume__body {
+  flex: 1;
+  padding: 1rem max(1rem, env(safe-area-inset-right)) 1.25rem max(1rem, env(safe-area-inset-left));
+  display: flex;
+  flex-direction: column;
+}
+
+.auoraOfflineResume__payload {
+  padding: 1rem;
+  border: 1px solid var(--auora-offline-rule);
+  border-radius: 0.375rem 0.375rem 0 0;
+  background: color-mix(in srgb, var(--auora-offline-panel) 90%, transparent);
+}
+
+.auoraOfflineResume__payloadLine {
+  margin-block: 0.7rem 0.75rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.auoraOfflineResume__payloadLine > span {
+  color: var(--auora-offline-paper);
+  font: 580 0.75rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+.auoraOfflineResume__progress {
+  position: relative;
+  block-size: 0.375rem;
+  overflow: hidden;
+  border: 1px solid var(--auora-offline-rule);
+  background: #080908;
+}
+
+.auoraOfflineResume__progress > span {
+  display: block;
+  inline-size: var(--auora-offline-progress);
+  block-size: 100%;
+  background: var(--auora-offline-state);
+  transform-origin: left;
+  transition: inline-size 520ms cubic-bezier(.22, 1, .36, 1), background-color 280ms ease;
+}
+
+.auoraOfflineResume__payload > p {
+  margin: 0.625rem 0 0;
+  color: var(--auora-offline-muted);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+}
+
+.auoraOfflineResume__memory {
+  position: relative;
+  min-block-size: 4.5rem;
+  padding: 0.875rem 1rem 0.875rem 1.75rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  border: 1px solid var(--auora-offline-rule);
+  border-block-start: 0;
+  border-radius: 0 0 0.375rem 0.375rem;
+  background: var(--auora-offline-panel-high);
+}
+
+.auoraOfflineResume__memory > span:nth-child(2) { min-inline-size: 0; display: grid; gap: 0.32rem; }
+
+.auoraOfflineResume__memoryMark {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  inline-size: 0.25rem;
+  background: var(--auora-offline-state);
+  transition: background-color 280ms ease;
+}
+
+.auoraOfflineResume__memorySeal {
+  color: var(--auora-offline-muted);
+  font: 600 0.5625rem/1.25 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+
+.auoraOfflineResume__message { padding-block: clamp(1.75rem, 7vh, 3.25rem) 1.5rem; }
+
+.auoraOfflineResume__message h2 {
+  max-inline-size: 19rem;
+  margin: 0.65rem 0 0;
+  font-size: clamp(1.75rem, 8vw, 2.4rem);
+  font-weight: 560;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.auoraOfflineResume__message p {
+  max-inline-size: 19.5rem;
+  margin: 0.9rem 0 0;
+  color: #b6b8af;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.auoraOfflineResume__relay {
+  position: relative;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block: 1px solid var(--auora-offline-rule);
+}
+
+.auoraOfflineResume__relay::before {
+  content: "";
+  position: absolute;
+  inset-block-start: -1px;
+  inset-inline-start: 0;
+  inline-size: 33.333%;
+  block-size: 1px;
+  background: var(--auora-offline-state);
+}
+
+.auoraOfflineResume[data-status="checking"] .auoraOfflineResume__relay::before,
+.auoraOfflineResume[data-status="recovering"] .auoraOfflineResume__relay::before {
+  animation: auora-offline-relay 900ms cubic-bezier(.22, 1, .36, 1) infinite alternate;
+}
+
+.auoraOfflineResume[data-status="success"] .auoraOfflineResume__relay::before { inline-size: 100%; }
+
+.auoraOfflineResume__relay li {
+  min-inline-size: 0;
+  min-block-size: 5.5rem;
+  padding: 0.9rem 0.5rem;
+  display: grid;
+  align-content: start;
+  gap: 0.65rem;
+}
+
+.auoraOfflineResume__relay li + li { border-inline-start: 1px solid var(--auora-offline-rule); }
+
+.auoraOfflineResume__relayMark {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border: 1px solid #676a61;
+  transform: rotate(45deg);
+}
+
+.auoraOfflineResume__relay li[data-state="done"] .auoraOfflineResume__relayMark { border-color: var(--auora-offline-state); background: var(--auora-offline-state); }
+.auoraOfflineResume__relay li[data-state="current"] .auoraOfflineResume__relayMark { border-color: var(--auora-offline-state); box-shadow: 0 0 0 3px color-mix(in srgb, var(--auora-offline-state) 14%, transparent); }
+.auoraOfflineResume__relay li[data-state="blocked"] .auoraOfflineResume__relayMark { border-color: var(--auora-offline-state); }
+
+.auoraOfflineResume__relay li > span:last-child { min-inline-size: 0; display: grid; gap: 0.28rem; }
+.auoraOfflineResume__relay strong { font-size: 0.65625rem; font-weight: 650; }
+.auoraOfflineResume__relay small { color: var(--auora-offline-muted); font-size: 0.5625rem; line-height: 1.35; }
+
+.auoraOfflineResume__footer {
+  padding: 0.875rem max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  border-block-start: 1px solid var(--auora-offline-rule);
+  background: rgba(9, 10, 9, 0.94);
+}
+
+.auoraOfflineResume__primary,
+.auoraOfflineResume__secondary {
+  inline-size: 100%;
+  min-block-size: 2.875rem;
+  border: 0;
+  border-radius: 0.25rem;
+  font: 680 0.75rem/1 ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.auoraOfflineResume__primary {
+  padding-inline: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--auora-offline-ink);
+  background: var(--auora-offline-paper);
+  transition: color 140ms ease, background-color 140ms ease, transform 90ms ease;
+}
+
+.auoraOfflineResume__primary:hover:not(:disabled) { background: #ffffff; }
+.auoraOfflineResume__primary:active:not(:disabled) { transform: scale(0.99); }
+.auoraOfflineResume__primary:disabled { cursor: default; color: #676961; background: #242521; }
+
+.auoraOfflineResume__actionMark {
+  inline-size: 0.55rem;
+  block-size: 0.55rem;
+  border-block-start: 1px solid currentColor;
+  border-inline-end: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.auoraOfflineResume[data-status="checking"] .auoraOfflineResume__actionMark,
+.auoraOfflineResume[data-status="recovering"] .auoraOfflineResume__actionMark {
+  border: 1px solid currentColor;
+  border-inline-start-color: transparent;
+  border-radius: 50%;
+  animation: auora-offline-check 800ms linear infinite;
+}
+
+.auoraOfflineResume__secondary {
+  margin-block-start: 0.35rem;
+  color: var(--auora-offline-muted);
+  background: transparent;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.25rem;
+  transition: color 140ms ease, text-decoration-color 140ms ease;
+}
+
+.auoraOfflineResume__secondary:hover { color: var(--auora-offline-paper); text-decoration-color: currentColor; }
+.auoraOfflineResume__primary:focus-visible,
+.auoraOfflineResume__secondary:focus-visible { outline: 2px solid var(--auora-offline-paper); outline-offset: 3px; }
+
+.auoraOfflineResume__assurance {
+  min-block-size: 2.875rem;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  color: var(--auora-offline-muted);
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+@keyframes auora-offline-check { to { transform: rotate(405deg); } }
+@keyframes auora-offline-relay { from { inline-size: 34%; } to { inline-size: 68%; } }
+
+@media (max-width: 24.375rem) {
+  .auoraOfflineResume { inline-size: 100%; border-inline: 0; border-radius: 0; }
+  .auoraOfflineResume__header { grid-template-columns: 1.75rem minmax(0, 1fr) auto; gap: 0.625rem; }
+  .auoraOfflineResume__monogram { inline-size: 1.75rem; block-size: 1.75rem; }
+  .auoraOfflineResume__network { padding-inline: 0.5rem; }
+}
+
+@media (max-width: 22rem) {
+  .auoraOfflineResume__network { inline-size: 1.75rem; padding: 0; justify-content: center; overflow: hidden; color: transparent; }
+  .auoraOfflineResume__network > span { color: var(--auora-offline-state); flex: 0 0 auto; }
+  .auoraOfflineResume__memory { grid-template-columns: minmax(0, 1fr); }
+  .auoraOfflineResume__memorySeal { display: none; }
+  .auoraOfflineResume__relay small { display: none; }
+  .auoraOfflineResume__relay li { min-block-size: 4.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auoraOfflineResume *,
+  .auoraOfflineResume::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .auoraOfflineResume,
+  .auoraOfflineResume__payload,
+  .auoraOfflineResume__memory,
+  .auoraOfflineResume__footer { color: CanvasText; border-color: CanvasText; background: Canvas; box-shadow: none; }
+  .auoraOfflineResume::before,
+  .auoraOfflineResume::after { display: none; }
+  .auoraOfflineResume__monogram,
+  .auoraOfflineResume__network,
+  .auoraOfflineResume__progress,
+  .auoraOfflineResume__relay,
+  .auoraOfflineResume__relay li + li { border-color: CanvasText; }
+  .auoraOfflineResume__progress > span,
+  .auoraOfflineResume__memoryMark,
+  .auoraOfflineResume__relay::before,
+  .auoraOfflineResume__relay li[data-state="done"] .auoraOfflineResume__relayMark { background: Highlight; }
+  .auoraOfflineResume__primary { color: ButtonText; background: ButtonFace; border: 1px solid ButtonText; }
+  .auoraOfflineResume__primary:disabled { color: GrayText; border-color: GrayText; }
+  .auoraOfflineResume__secondary { color: LinkText; }
+  .auoraOfflineResume__utility,
+  .auoraOfflineResume__payload > p,
+  .auoraOfflineResume__message p,
+  .auoraOfflineResume__relay small,
+  .auoraOfflineResume__assurance { color: CanvasText; }
+}

@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "composite": true, "rootDir": "src", "outDir": "dist", "tsBuildInfoFile": "dist/.tsbuildinfo" },
+  "include": ["src/**/*.ts"],
+  "references": [
+    { "path": "../taste-core" },
+    { "path": "../taste-planner" },
+    { "path": "../taste-compiler" },
+    { "path": "../taste-evals" }
+  ]
+}

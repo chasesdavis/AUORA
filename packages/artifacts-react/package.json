@@ -1,0 +1,111 @@
+{
+  "name": "@auora/artifacts-react",
+  "version": "0.1.0",
+  "description": "Workspace-only React and CSS release-candidate sources for AUORA.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./signal-button": {
+      "types": "./dist/components/signal-button/source.d.ts",
+      "import": "./dist/components/signal-button/source.js"
+    },
+    "./signal-button.css": "./src/components/signal-button/styles.css",
+    "./continuity-dock": {
+      "types": "./dist/components/continuity-dock/source.d.ts",
+      "import": "./dist/components/continuity-dock/source.js"
+    },
+    "./continuity-dock.css": "./src/components/continuity-dock/styles.css",
+    "./causal-tooltip": {
+      "types": "./dist/components/causal-tooltip/source.d.ts",
+      "import": "./dist/components/causal-tooltip/source.js"
+    },
+    "./causal-tooltip.css": "./src/components/causal-tooltip/styles.css",
+    "./proofline-hero": {
+      "types": "./dist/sections/proofline-hero/source.d.ts",
+      "import": "./dist/sections/proofline-hero/source.js"
+    },
+    "./proofline-hero.css": "./src/sections/proofline-hero/styles.css",
+    "./integration-flowline": {
+      "types": "./dist/sections/integration-flowline/source.d.ts",
+      "import": "./dist/sections/integration-flowline/source.js"
+    },
+    "./integration-flowline.css": "./src/sections/integration-flowline/styles.css",
+    "./state-morph": {
+      "types": "./dist/motion/state-morph/source.d.ts",
+      "import": "./dist/motion/state-morph/source.js"
+    },
+    "./state-morph.css": "./src/motion/state-morph/styles.css",
+    "./offline-resume": {
+      "types": "./dist/mobile/offline-resume/source.d.ts",
+      "import": "./dist/mobile/offline-resume/source.js"
+    },
+    "./offline-resume.css": "./src/mobile/offline-resume/styles.css",
+    "./developer-launch": {
+      "types": "./dist/templates/developer-launch/source.d.ts",
+      "import": "./dist/templates/developer-launch/source.js"
+    },
+    "./developer-launch.css": "./src/templates/developer-launch/styles.css",
+    "./nacre-control-plane": {
+      "types": "./dist/templates/nacre-control-plane/source.d.ts",
+      "import": "./dist/templates/nacre-control-plane/source.js"
+    },
+    "./nacre-control-plane-fixture": {
+      "types": "./dist/templates/nacre-control-plane/fixture.d.ts",
+      "import": "./dist/templates/nacre-control-plane/fixture.js"
+    },
+    "./nacre-control-plane.css": "./src/templates/nacre-control-plane/styles.css",
+    "./brief-synthesis-runtime": {
+      "types": "./dist/agent-kits/brief-synthesis/kit.d.ts",
+      "import": "./dist/agent-kits/brief-synthesis/kit.js"
+    },
+    "./brief-synthesis": "./src/agent-kits/brief-synthesis/contract.json",
+    "./product-launch-runtime": {
+      "types": "./dist/collections/product-launch/collection.d.ts",
+      "import": "./dist/collections/product-launch/collection.js"
+    },
+    "./product-launch": "./src/collections/product-launch/collection.json",
+    "./quiet-field.css": "./src/backgrounds/quiet-field/styles.css",
+    "./lumen-threadfield": {
+      "types": "./dist/backgrounds/lumen-threadfield/source.d.ts",
+      "import": "./dist/backgrounds/lumen-threadfield/source.js"
+    },
+    "./lumen-threadfield.css": "./src/backgrounds/lumen-threadfield/styles.css"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "dist/**/*.css",
+    "!dist/**/*.test.js",
+    "!dist/**/*.test.d.ts",
+    "src/**/*.css",
+    "src/**/*.json"
+  ],
+  "scripts": {
+    "build": "tsc -b && node scripts/copy-styles.mjs",
+    "prepack": "pnpm build",
+    "typecheck": "tsc -b --pretty false && tsc -p test/tsconfig.json --pretty false",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@auora/catalog-contracts": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^18.3.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "react": "19.2.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

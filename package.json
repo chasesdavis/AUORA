@@ -1,0 +1,47 @@
+{
+  "name": "auora-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open-source Design CI for agent-built interfaces.",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @auora/store dev",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "tsc -b && pnpm --filter @auora/store typecheck",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:watch": "vitest",
+    "analyze:corpus": "node skills/design-with-auora/scripts/analyze-corpus.mjs --root .. --out data/research/private-corpus-profile.v2.json",
+    "research:synthetic-legacy": "tsx packages/taste-learning/src/cli.ts",
+    "originals:certify-text": "tsx scripts/certify-originals.ts --root ..",
+    "registry:build": "tsx packages/registry/src/build.ts",
+    "nacre:candidate:build": "tsx scripts/build-nacre-candidate.ts --write",
+    "nacre:candidate:validate": "tsx scripts/build-nacre-candidate.ts --check",
+    "consumer:preview": "tsx scripts/run-consumer-preview.ts",
+    "consumer:preview:validate": "tsx scripts/run-consumer-preview.ts --validate",
+    "packages:validate": "node scripts/validate-package-topology.mjs",
+    "audit:packages": "pnpm packages:validate && node scripts/audit-public-packages.mjs",
+    "launch:validate": "node scripts/validate-launch-capabilities.mjs",
+    "research:validate": "node scripts/validate-measured-preregistration.mjs",
+    "skill:validate": "node skills/design-with-auora/scripts/validate.mjs",
+    "check": "pnpm launch:validate && pnpm research:validate && pnpm skill:validate && pnpm nacre:candidate:validate && pnpm typecheck && pnpm test && pnpm build && pnpm audit:packages",
+    "check:release": "pnpm check && pnpm consumer:preview:validate && pnpm test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  },
+  "dependencies": {
+    "@auora/taste-evals": "workspace:*",
+    "zod": "^4.4.0"
+  }
+}

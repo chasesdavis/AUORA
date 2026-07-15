@@ -1,0 +1,24 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/catalog-contracts" },
+    { "path": "packages/catalog-index" },
+    { "path": "packages/catalog-registry" },
+    { "path": "packages/artifacts-react" },
+    { "path": "packages/specimen-react" },
+    { "path": "packages/release-engine" },
+    { "path": "packages/design-ci" },
+    { "path": "packages/effects-react" },
+    { "path": "packages/taste-core" },
+    { "path": "packages/taste-planner" },
+    { "path": "packages/taste-compiler" },
+    { "path": "packages/taste-evals" },
+    { "path": "packages/taste-learning" },
+    { "path": "packages/taste-cli" },
+    { "path": "packages/taste-react" },
+    { "path": "packages/registry" },
+    { "path": "packages/taste-api" },
+    { "path": "packages/taste-mcp" }
+    ,{ "path": "packages/sdk" }
+  ]
+}

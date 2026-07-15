@@ -1,0 +1,4 @@
+interface:
+  display_name: "AUORA Design Intelligence"
+  short_description: "Design original interfaces with verified taste"
+  default_prompt: "Use $design-with-auora to create an original, evidence-aware interface and keep release claims behind verified gates."

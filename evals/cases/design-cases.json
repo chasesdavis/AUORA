@@ -1,0 +1,132 @@
+[
+  {
+    "split": "dev",
+    "brief": {
+      "id": "case-landing-research",
+      "artifact": "landing-page",
+      "name": "Civic Trace",
+      "objective": "Turn investigative evidence into a clear reason to join a research workspace",
+      "audience": ["independent journalists", "research teams"],
+      "content": {
+        "headline": "Follow every claim to its source.",
+        "summary": "A calm evidence workspace for reporting teams.",
+        "blocks": [
+          { "id": "hero", "role": "promise", "heading": "Follow every claim to its source.", "body": "Organize evidence and preserve the trail behind every published conclusion." },
+          { "id": "workflow", "role": "understanding", "heading": "From source to story", "items": ["Capture", "Connect", "Review", "Publish"] },
+          { "id": "proof", "role": "credibility", "heading": "Built for accountable work", "body": "Make review history visible without making the interface noisy." },
+          { "id": "action", "role": "conversion", "heading": "Start a trace", "body": "Open a private workspace in minutes." }
+        ],
+        "callsToAction": ["Start a trace", "See the workflow"]
+      },
+      "brand": { "voice": ["calm", "precise", "civic"], "colors": ["paper", "ink", "signal-red"], "typeNotes": ["editorial display", "neutral UI sans"] },
+      "mustInclude": ["a clear source-to-story workflow", "complete application states"],
+      "avoid": ["bento grids", "fake testimonials", "generic AI copy"],
+      "assetPolicy": "no-external-assets"
+    }
+  },
+  {
+    "split": "dev",
+    "brief": {
+      "id": "case-landing-field-service",
+      "artifact": "landing-page",
+      "name": "Northline",
+      "objective": "Help field-service operators understand and trial a route planning product",
+      "audience": ["dispatch managers", "regional operators"],
+      "content": { "headline": "Every crew. One clear route.", "summary": "Coordinate shifting schedules without losing the day.", "blocks": [], "callsToAction": ["Plan a route", "View operations"] },
+      "brand": { "voice": ["direct", "grounded"], "colors": ["asphalt", "white", "safety-orange"], "typeNotes": [] },
+      "mustInclude": ["route comparison", "dispatch handoff", "success state"],
+      "avoid": ["glassmorphism", "neon maps"],
+      "assetPolicy": "no-external-assets"
+    }
+  },
+  {
+    "split": "dev",
+    "brief": {
+      "id": "case-section-pricing",
+      "artifact": "section",
+      "name": "Measured Pricing",
+      "objective": "Make plan differences understandable without a wall of cards",
+      "audience": ["small software teams"],
+      "content": { "headline": "Pay for the pace you need.", "summary": "Compare access, hosted credits, and team controls.", "blocks": [], "callsToAction": ["Choose annual"] },
+      "brand": { "voice": ["plainspoken", "confident"], "colors": ["white", "black", "coral"], "typeNotes": [] },
+      "mustInclude": ["three plan comparison", "billing cadence control", "purchase feedback states"],
+      "avoid": ["oversized rounded cards", "most-popular badge"],
+      "assetPolicy": "no-external-assets"
+    }
+  },
+  {
+    "split": "dev",
+    "brief": {
+      "id": "case-section-proof",
+      "artifact": "section",
+      "name": "Material Proof",
+      "objective": "Connect a customer story to a verifiable operational outcome",
+      "audience": ["agency buyers"],
+      "content": { "headline": "The work changed the workday.", "summary": "A narrative proof section with a concrete before-and-after rhythm.", "blocks": [], "callsToAction": ["Read the field note"] },
+      "brand": { "voice": ["editorial", "specific"], "colors": ["warm-white", "charcoal", "cobalt"], "typeNotes": [] },
+      "mustInclude": ["before-and-after comparison", "source note"],
+      "avoid": ["logo clouds", "quote carousel"],
+      "assetPolicy": "no-external-assets"
+    }
+  },
+  {
+    "split": "dev",
+    "brief": {
+      "id": "case-mobile-library",
+      "artifact": "mobile-flow",
+      "name": "Pocket Archive",
+      "objective": "Capture and organize field observations while offline",
+      "audience": ["field researchers"],
+      "content": { "headline": "Keep the observation, even off-grid.", "summary": "A five-screen capture and sync flow.", "blocks": [], "callsToAction": ["Save observation"] },
+      "brand": { "voice": ["quiet", "tactile"], "colors": ["moss", "paper", "graphite"], "typeNotes": [] },
+      "mustInclude": ["five connected screens", "offline recovery", "sync status", "safe-area behavior"],
+      "avoid": ["phone mockup scene", "floating glass cards"],
+      "assetPolicy": "no-external-assets"
+    }
+  },
+  {
+    "split": "dev",
+    "brief": {
+      "id": "case-background-paper",
+      "artifact": "background",
+      "name": "Paper Current",
+      "objective": "Create a warm editorial atmosphere that leaves copy readable",
+      "audience": ["editorial landing pages"],
+      "content": { "headline": "Paper Current", "summary": "Layered fibers and directional daylight.", "blocks": [], "callsToAction": [] },
+      "brand": { "voice": ["warm", "restrained"], "colors": ["paper", "umber", "sunlight"], "typeNotes": [] },
+      "mustInclude": ["seamless slow loop", "protected text-safe region", "static fallback"],
+      "avoid": ["cosmic imagery", "purple glow", "liquid chrome"],
+      "assetPolicy": "no-external-assets"
+    }
+  },
+  {
+    "split": "holdout",
+    "brief": {
+      "id": "case-holdout-mobile-care",
+      "artifact": "mobile-flow",
+      "name": "Care Relay",
+      "objective": "Help family caregivers hand off medication tasks without ambiguity",
+      "audience": ["family caregivers", "older adults"],
+      "content": { "headline": "The next dose has a clear owner.", "summary": "A high-legibility handoff flow.", "blocks": [], "callsToAction": ["Confirm handoff"] },
+      "brand": { "voice": ["reassuring", "unambiguous"], "colors": ["white", "navy", "amber"], "typeNotes": ["large text", "high legibility"] },
+      "mustInclude": ["handoff confirmation", "missed-dose error", "large text", "safe-area behavior"],
+      "avoid": ["medical diagnosis", "tiny controls"],
+      "assetPolicy": "no-external-assets"
+    }
+  },
+  {
+    "split": "holdout",
+    "brief": {
+      "id": "case-holdout-background-diagram",
+      "artifact": "background",
+      "name": "Quiet Diagram",
+      "objective": "Create a technical background for documentation without visual noise",
+      "audience": ["developer documentation readers"],
+      "content": { "headline": "Quiet Diagram", "summary": "Measured line motion and protected reading zones.", "blocks": [], "callsToAction": [] },
+      "brand": { "voice": ["technical", "restrained"], "colors": ["white", "graphite", "blue"], "typeNotes": [] },
+      "mustInclude": ["seamless loop", "protected text-safe region", "static fallback"],
+      "avoid": ["particles", "neon", "three-dimensional portals"],
+      "assetPolicy": "no-external-assets"
+    }
+  }
+]

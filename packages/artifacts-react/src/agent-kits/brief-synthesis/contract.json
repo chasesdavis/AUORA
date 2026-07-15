@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "2.0",
+  "id": "brief-synthesis",
+  "family": "agent-kits",
+  "platform": "json",
+  "status": "candidate",
+  "publishable": false,
+  "providerNeutral": true,
+  "purpose": "Turn a bounded interface request into explicit intent planes, assumptions, unknowns, and evidence obligations before generation begins.",
+  "acceptedSurfaces": ["landing-page", "section", "mobile-flow"],
+  "input": {
+    "required": ["schemaVersion", "request"],
+    "optional": ["surfaceHint", "context", "repairPass"],
+    "closed": true
+  },
+  "output": {
+    "required": ["requestDigest", "normalizedBrief", "intentPlanes", "assumptions", "unknowns", "privateCorpusBoundary", "repair", "evidence", "outputPolicy"],
+    "intentPlaneKinds": ["product", "content", "visual", "interaction", "accessibility", "responsive", "motion", "performance", "originality"],
+    "emitsCode": false,
+    "publicationAllowed": false
+  },
+  "privateCorpusBoundary": {
+    "access": "none",
+    "allowedInfluence": ["aggregate-pattern-vocabulary", "numeric-similarity-results"],
+    "forbiddenOutput": ["source-text", "source-names", "source-urls", "source-media", "identifying-compositions"]
+  },
+  "repair": {
+    "maxPasses": 3,
+    "rule": "repair-one-weakest-field-per-pass"
+  },
+  "runtime": {
+    "path": "kit.ts",
+    "role": "provider-neutral deterministic adapter"
+  }
+}

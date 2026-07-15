@@ -1,0 +1,59 @@
+.auoraQuietField {
+  --auora-field-ink: #080808;
+  --auora-field-paper: #f3f2ed;
+  --auora-field-rule: rgba(243, 242, 237, 0.1);
+  --auora-field-energy: 0.52;
+  --auora-field-safe-x: 28%;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  color: var(--auora-field-paper);
+  background:
+    radial-gradient(ellipse 46% 72% at var(--auora-field-safe-x) 48%, var(--auora-field-ink) 0 58%, transparent 82%),
+    linear-gradient(112deg, #080808 0 42%, #11110f 72%, #080808 100%);
+}
+
+.auoraQuietField::before,
+.auoraQuietField::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.auoraQuietField::before {
+  opacity: calc(var(--auora-field-energy) * 0.55);
+  background:
+    repeating-linear-gradient(90deg, transparent 0 71px, var(--auora-field-rule) 72px 73px),
+    repeating-linear-gradient(0deg, transparent 0 71px, var(--auora-field-rule) 72px 73px);
+  mask-image: radial-gradient(circle at calc(100% - var(--auora-field-safe-x)) 50%, #000 0 24%, transparent 68%);
+  transform: rotate(-5deg) scale(1.08);
+  animation: auora-quiet-drift 18s ease-in-out infinite alternate;
+}
+
+.auoraQuietField::after {
+  opacity: calc(var(--auora-field-energy) * 0.22);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.34'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+
+.auoraQuietField[data-safe-zone="center"] { --auora-field-safe-x: 50%; }
+.auoraQuietField[data-safe-zone="right"] { --auora-field-safe-x: 72%; }
+.auoraQuietField[data-intensity="low"] { --auora-field-energy: 0.28; }
+.auoraQuietField[data-intensity="high"] { --auora-field-energy: 0.78; }
+
+@keyframes auora-quiet-drift {
+  from { transform: rotate(-5deg) translate3d(-1%, -0.5%, 0) scale(1.08); }
+  to { transform: rotate(-5deg) translate3d(1%, 0.5%, 0) scale(1.08); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auoraQuietField::before { animation: none; }
+}
+
+@media (forced-colors: active) {
+  .auoraQuietField { color: CanvasText; background: Canvas; }
+  .auoraQuietField::before,
+  .auoraQuietField::after { display: none; }
+}

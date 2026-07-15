@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "auora.measured-design-learning-preregistration/1.0.0",
+  "status": "awaiting-live-adapter-and-blinded-review",
+  "passes": 56,
+  "developmentMutations": 54,
+  "terminalHoldoutAudits": [55, 56],
+  "schedule": [
+    { "axis": "hierarchy", "passes": 8 },
+    { "axis": "composition-responsive", "passes": 8 },
+    { "axis": "states-recovery", "passes": 8 },
+    { "axis": "interaction-motion", "passes": 8 },
+    { "axis": "tokens-contrast-effects", "passes": 8 },
+    { "axis": "accessibility-performance", "passes": 8 },
+    { "axis": "source-doc-parity", "passes": 6 },
+    { "axis": "sealed-holdout", "passes": 2 }
+  ],
+  "requiredPerCandidateEvidence": [
+    "generated-source-digest",
+    "consumer-build-digest",
+    "rendered-output-digest",
+    "design-ci-report-digest",
+    "requested-behavior-result",
+    "originality-verdict-digest",
+    "three-blinded-reviewer-scorecards"
+  ],
+  "acceptance": {
+    "minimumMedianScore": 80,
+    "minimumDimensionScore": 14,
+    "minimumOriginalityScore": 16,
+    "requireBuild": true,
+    "requireRender": true,
+    "requireDesignCiPass": true,
+    "requireRequestedBehaviorPass": true,
+    "requireOriginalityPass": true,
+    "holdoutRegressionAllowed": 0
+  },
+  "authority": {
+    "canModifySkill": false,
+    "canPublish": false,
+    "canInstall": false,
+    "canSign": false,
+    "requiresChaseApproval": true
+  },
+  "claims": {
+    "selfImproving": false,
+    "productionValidated": false,
+    "reason": "No live generation/render adapter and blinded human scorecards have been recorded yet."
+  }
+}

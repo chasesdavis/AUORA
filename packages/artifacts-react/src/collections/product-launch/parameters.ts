@@ -1,0 +1,116 @@
+import { ParameterSchema } from "@auora/catalog-contracts";
+import { productLaunchFixtures } from "./fixture.js";
+
+export const productLaunchParameters = ParameterSchema.parse({
+  schemaVersion: "2.0",
+  controls: [
+    {
+      id: "fixture",
+      path: "fixtureId",
+      label: "Product scenario",
+      description: "Selects provider-neutral content without changing the semantic region order.",
+      group: "Content",
+      affects: ["content", "layout"],
+      control: "fixture",
+      defaultValue: "developer-tool",
+      fixtures: productLaunchFixtures.map(({ id, title, primaryOutcome }) => ({ id, label: title, description: primaryOutcome })),
+    },
+    {
+      id: "density",
+      path: "presentation.density",
+      label: "Reading density",
+      description: "Adjusts spacing and measure while preserving the complete narrative sequence.",
+      group: "Composition",
+      affects: ["layout"],
+      control: "enum",
+      defaultValue: "balanced",
+      options: [
+        { value: "spacious", label: "Spacious" },
+        { value: "balanced", label: "Balanced" },
+        { value: "compact", label: "Compact" },
+      ],
+    },
+    {
+      id: "proof-emphasis",
+      path: "presentation.proofEmphasis",
+      label: "Proof emphasis",
+      description: "Controls whether evidence records or the mechanism spine receives greater visual weight.",
+      group: "Composition",
+      affects: ["layout", "effect"],
+      control: "enum",
+      defaultValue: "balanced",
+      options: [
+        { value: "proof-first", label: "Proof first" },
+        { value: "balanced", label: "Balanced" },
+        { value: "mechanism-first", label: "Mechanism first" },
+      ],
+    },
+    {
+      id: "recovery-detail",
+      path: "presentation.recoveryDetail",
+      label: "Recovery detail",
+      description: "Keeps recovery visible while selecting a concise or expanded explanation.",
+      group: "Content",
+      affects: ["content", "layout", "state"],
+      control: "enum",
+      defaultValue: "expanded",
+      options: [
+        { value: "concise", label: "Concise" },
+        { value: "expanded", label: "Expanded" },
+      ],
+    },
+    {
+      id: "motion",
+      path: "presentation.motion",
+      label: "Motion level",
+      description: "Selects purposeful transition intensity without changing content or interaction semantics.",
+      group: "Motion",
+      affects: ["motion"],
+      control: "enum",
+      defaultValue: "functional",
+      options: [
+        { value: "static", label: "Static" },
+        { value: "functional", label: "Functional" },
+        { value: "expressive", label: "Expressive" },
+      ],
+    },
+  ],
+  presets: [
+    {
+      id: "developer-tool",
+      label: "Developer tool",
+      description: "Balanced proof and mechanism with functional state motion.",
+      values: {
+        fixture: "developer-tool",
+        density: "balanced",
+        "proof-emphasis": "balanced",
+        "recovery-detail": "expanded",
+        motion: "functional",
+      },
+    },
+    {
+      id: "ai-workspace",
+      label: "AI workspace",
+      description: "Proof-forward narrative with expanded review and recovery context.",
+      values: {
+        fixture: "ai-workspace",
+        density: "spacious",
+        "proof-emphasis": "proof-first",
+        "recovery-detail": "expanded",
+        motion: "functional",
+      },
+    },
+    {
+      id: "mobile-product",
+      label: "Mobile product",
+      description: "Compact mobile-conscious narrative with recovery kept explicit.",
+      values: {
+        fixture: "mobile-product",
+        density: "compact",
+        "proof-emphasis": "mechanism-first",
+        "recovery-detail": "concise",
+        motion: "static",
+      },
+    },
+  ],
+});

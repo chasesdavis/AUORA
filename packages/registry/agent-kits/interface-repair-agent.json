@@ -1,0 +1,21 @@
+{
+  "name": "interface-repair-agent",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Turns one verified interface finding into a focused repair and rechecks every affected contract.",
+  "inputs": ["artifact", "finding", "designIntent", "renderedEvidence"],
+  "steps": [
+    { "id": "scope", "job": "Name the visible failure, affected users, and the smallest load-bearing design decision." },
+    { "id": "repair", "job": "Change one axis and rebuild dependent states, breakpoints, and documentation." },
+    { "id": "verify", "job": "Rerender affected viewports and rerun keyboard, contrast, and reduced-motion checks." },
+    { "id": "record", "job": "Attach before-and-after evidence and unresolved concerns to the artifact." }
+  ],
+  "repairAxes": ["hierarchy", "composition", "type", "color", "interaction", "responsive", "content"],
+  "hardGates": ["oneAxisPerPass", "keyboardPath", "responsiveCoverage", "noRegression", "evidenceAttached"],
+  "outputs": ["repairPatch", "verificationReport", "updatedEvaluation"],
+  "rules": {
+    "maxPasses": 3,
+    "preservePassingDecisions": true,
+    "allowAutomaticPublication": false
+  }
+}

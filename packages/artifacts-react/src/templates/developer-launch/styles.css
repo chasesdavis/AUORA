@@ -1,0 +1,745 @@
+.auoraDeveloperLaunch {
+  --adl-ink: #090a0a;
+  --adl-panel: #0f1010;
+  --adl-paper: #f3f2ec;
+  --adl-muted: #a6a69f;
+  --adl-faint: #6f706b;
+  --adl-rule: rgba(243, 242, 236, 0.16);
+  --adl-rule-strong: rgba(243, 242, 236, 0.34);
+  --adl-gutter: clamp(1rem, 3.4vw, 4rem);
+  --adl-section-space: clamp(5rem, 10vw, 10rem);
+  color-scheme: dark;
+  position: relative;
+  isolation: isolate;
+  min-inline-size: 0;
+  overflow: clip;
+  color: var(--adl-paper);
+  background:
+    linear-gradient(90deg, transparent calc(50% - 0.5px), rgba(243, 242, 236, 0.045) 50%, transparent calc(50% + 0.5px)),
+    var(--adl-ink);
+  font: 400 1rem/1.6 ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.auoraDeveloperLaunch[data-density="compact"] {
+  --adl-section-space: clamp(3.75rem, 7vw, 6.5rem);
+}
+
+.auoraDeveloperLaunch[data-density="spacious"] {
+  --adl-section-space: clamp(6.5rem, 13vw, 13rem);
+}
+
+.auoraDeveloperLaunch *,
+.auoraDeveloperLaunch *::before,
+.auoraDeveloperLaunch *::after {
+  box-sizing: border-box;
+}
+
+.auoraDeveloperLaunch a {
+  color: inherit;
+}
+
+.auoraDeveloperLaunch__skip {
+  position: fixed;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 20;
+  padding: 0.75rem 1rem;
+  color: var(--adl-ink);
+  background: var(--adl-paper);
+  font: 650 0.75rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  transform: translateY(-180%);
+  transition: transform 140ms ease;
+}
+
+.auoraDeveloperLaunch__skip:focus {
+  transform: translateY(0);
+}
+
+.auoraDeveloperLaunch__header {
+  min-block-size: 4.75rem;
+  padding-inline: var(--adl-gutter);
+  border-block-end: 1px solid var(--adl-rule);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.auoraDeveloperLaunch__brand,
+.auoraDeveloperLaunch__headerAction,
+.auoraDeveloperLaunch__nav a,
+.auoraDeveloperLaunch__footer a {
+  text-decoration: none;
+}
+
+.auoraDeveloperLaunch__brand {
+  inline-size: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 680;
+  letter-spacing: -0.015em;
+}
+
+.auoraDeveloperLaunch__brandMark {
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  border: 1px solid currentColor;
+  box-shadow: inset 0 0 0 0.1875rem var(--adl-ink);
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.auoraDeveloperLaunch__nav {
+  display: flex;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  color: var(--adl-muted);
+  font-size: 0.75rem;
+}
+
+.auoraDeveloperLaunch__nav a,
+.auoraDeveloperLaunch__headerAction {
+  transition: color 140ms ease;
+}
+
+.auoraDeveloperLaunch__nav a:hover,
+.auoraDeveloperLaunch__headerAction:hover {
+  color: var(--adl-paper);
+}
+
+.auoraDeveloperLaunch__headerAction {
+  justify-self: end;
+  font: 600 0.6875rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__headerAction span {
+  margin-inline-start: 0.4rem;
+}
+
+.auoraDeveloperLaunch__hero {
+  min-block-size: min(52rem, calc(100svh - 4.75rem));
+  padding-inline: var(--adl-gutter);
+  border-block-end: 1px solid var(--adl-rule);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(20rem, 0.95fr);
+}
+
+.auoraDeveloperLaunch__heroCopy {
+  padding-block: clamp(5rem, 11vh, 8rem) clamp(4rem, 9vh, 7rem);
+  padding-inline-end: clamp(2rem, 7vw, 7rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.auoraDeveloperLaunch__eyebrow {
+  margin: 0;
+  color: var(--adl-muted);
+  font: 600 0.625rem/1.3 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__eyebrow span {
+  margin-inline-end: 1.25rem;
+  color: var(--adl-faint);
+}
+
+.auoraDeveloperLaunch h1,
+.auoraDeveloperLaunch h2,
+.auoraDeveloperLaunch h3,
+.auoraDeveloperLaunch p {
+  text-wrap: pretty;
+}
+
+.auoraDeveloperLaunch h1 {
+  max-inline-size: 13ch;
+  margin: clamp(2.25rem, 6vw, 4.75rem) 0 0;
+  font-size: clamp(3.25rem, 7.8vw, 7.8rem);
+  font-weight: 470;
+  line-height: 0.91;
+  letter-spacing: -0.067em;
+}
+
+.auoraDeveloperLaunch__summary {
+  max-inline-size: 36rem;
+  margin: clamp(2rem, 4.5vw, 3.75rem) 0 0;
+  color: #c2c2bb;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.65;
+}
+
+.auoraDeveloperLaunch__actions {
+  margin-block-start: 2.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.auoraDeveloperLaunch__primaryAction,
+.auoraDeveloperLaunch__secondaryAction {
+  min-block-size: 3.25rem;
+  padding-inline: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 660;
+  text-decoration: none;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.auoraDeveloperLaunch__primaryAction {
+  color: var(--adl-ink);
+  background: var(--adl-paper);
+  border: 1px solid var(--adl-paper);
+}
+
+.auoraDeveloperLaunch__primaryAction:hover {
+  color: var(--adl-paper);
+  background: transparent;
+}
+
+.auoraDeveloperLaunch__secondaryAction {
+  border: 1px solid var(--adl-rule-strong);
+  color: var(--adl-muted);
+}
+
+.auoraDeveloperLaunch__secondaryAction:hover {
+  border-color: var(--adl-paper);
+  color: var(--adl-paper);
+}
+
+.auoraDeveloperLaunch__releaseNote {
+  margin: auto 0 0;
+  padding-block-start: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--adl-faint);
+  font: 500 0.625rem/1.4 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__releaseNote span {
+  inline-size: 0.375rem;
+  block-size: 0.375rem;
+  background: var(--adl-paper);
+  transform: rotate(45deg);
+}
+
+.auoraDeveloperLaunch__proofColumn {
+  position: relative;
+  align-self: stretch;
+  min-inline-size: 0;
+  padding: clamp(2rem, 5vw, 4rem);
+  border-inline-start: 1px solid var(--adl-rule);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 47px, rgba(243, 242, 236, 0.05) 48px),
+    linear-gradient(138deg, rgba(255, 255, 255, 0.025), transparent 42%);
+}
+
+.auoraDeveloperLaunch__proofColumn::before,
+.auoraDeveloperLaunch__proofColumn::after {
+  content: "";
+  position: absolute;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-block-start: 1px solid var(--adl-rule-strong);
+  border-inline-start: 1px solid var(--adl-rule-strong);
+}
+
+.auoraDeveloperLaunch__proofColumn::before {
+  inset: 1rem auto auto 1rem;
+}
+
+.auoraDeveloperLaunch__proofColumn::after {
+  inset: auto 1rem 1rem auto;
+  transform: rotate(180deg);
+}
+
+.auoraDeveloperLaunch__proofHeader,
+.auoraDeveloperLaunch__installRow,
+.auoraDeveloperLaunch__codeProof,
+.auoraDeveloperLaunch__proofCaption {
+  border: 1px solid var(--adl-rule);
+}
+
+.auoraDeveloperLaunch__proofHeader {
+  min-block-size: 2.75rem;
+  padding-inline: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--adl-faint);
+  background: var(--adl-ink);
+  font: 500 0.5625rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__installRow {
+  min-block-size: 4.25rem;
+  margin-block-start: -1px;
+  padding-inline: 1rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--adl-muted);
+  background: #0c0d0d;
+  font: 500 0.75rem/1.4 ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+.auoraDeveloperLaunch__installRow code {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  color: var(--adl-paper);
+}
+
+.auoraDeveloperLaunch__installStatus {
+  padding: 0.35rem 0.45rem;
+  border: 1px solid var(--adl-rule);
+  color: var(--adl-muted);
+  font-size: 0.5625rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__codeProof {
+  margin-block-start: -1px;
+  background: var(--adl-panel);
+}
+
+.auoraDeveloperLaunch__codeProof summary {
+  min-block-size: 3rem;
+  padding-inline: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  color: var(--adl-muted);
+  font: 500 0.625rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  list-style: none;
+}
+
+.auoraDeveloperLaunch__codeProof summary::-webkit-details-marker {
+  display: none;
+}
+
+.auoraDeveloperLaunch__summaryHint::before {
+  content: "+";
+  margin-inline-end: 0.5rem;
+}
+
+.auoraDeveloperLaunch__codeProof[open] .auoraDeveloperLaunch__summaryHint::before {
+  content: "−";
+}
+
+.auoraDeveloperLaunch__codeProof pre {
+  max-inline-size: 100%;
+  margin: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border-block-start: 1px solid var(--adl-rule);
+  overflow: auto;
+  color: #d4d3cc;
+  background: #0b0c0c;
+  font: 500 clamp(0.6875rem, 1vw, 0.8125rem)/1.8 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  tab-size: 2;
+}
+
+.auoraDeveloperLaunch__proofCaption {
+  margin: -1px 0 0;
+  padding: 1rem;
+  color: var(--adl-muted);
+  background: var(--adl-ink);
+  font-size: 0.75rem;
+}
+
+.auoraDeveloperLaunch__handoffMarker {
+  position: absolute;
+  inset-inline-start: -0.25rem;
+  inset-block-end: 16%;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border: 1px solid var(--adl-paper);
+  background: var(--adl-ink);
+  transform: rotate(45deg);
+}
+
+.auoraDeveloperLaunch__capabilities,
+.auoraDeveloperLaunch__compatibility,
+.auoraDeveloperLaunch__docs {
+  padding: var(--adl-section-space) var(--adl-gutter);
+  border-block-end: 1px solid var(--adl-rule);
+}
+
+.auoraDeveloperLaunch__capabilities {
+  display: grid;
+  grid-template-columns: minmax(15rem, 0.8fr) minmax(24rem, 1.2fr);
+  gap: clamp(4rem, 10vw, 10rem);
+}
+
+.auoraDeveloperLaunch__sectionLead {
+  align-self: start;
+  position: sticky;
+  inset-block-start: 2rem;
+}
+
+.auoraDeveloperLaunch__sectionLead h2,
+.auoraDeveloperLaunch__compatibilityIntro h2,
+.auoraDeveloperLaunch__docs h2 {
+  margin: 2.5rem 0 0;
+  font-weight: 470;
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+
+.auoraDeveloperLaunch__sectionLead h2,
+.auoraDeveloperLaunch__compatibilityIntro h2 {
+  max-inline-size: 14ch;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+}
+
+.auoraDeveloperLaunch__sequence {
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--adl-rule-strong);
+  list-style: none;
+}
+
+.auoraDeveloperLaunch__sequence li {
+  position: relative;
+  min-block-size: 10rem;
+  padding-block: 2rem;
+  border-block-end: 1px solid var(--adl-rule);
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.auoraDeveloperLaunch__sequence li::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  block-size: 1px;
+  background: var(--adl-paper);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.auoraDeveloperLaunch__sequence li:hover::after,
+.auoraDeveloperLaunch__sequence li:focus-within::after {
+  transform: scaleX(1);
+}
+
+.auoraDeveloperLaunch__sequenceIndex {
+  color: var(--adl-faint);
+  font: 500 0.625rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+.auoraDeveloperLaunch__sequence h3 {
+  margin: 0;
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  font-weight: 560;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.auoraDeveloperLaunch__sequence p {
+  max-inline-size: 35rem;
+  margin: 0.75rem 0 0;
+  color: var(--adl-muted);
+  font-size: 0.875rem;
+}
+
+.auoraDeveloperLaunch__handoffLabel {
+  align-self: end;
+  color: var(--adl-faint);
+  font: 500 0.5625rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__compatibility {
+  display: grid;
+  grid-template-columns: minmax(18rem, 0.9fr) minmax(24rem, 1.1fr);
+  gap: clamp(4rem, 10vw, 10rem);
+  background: #0c0d0d;
+}
+
+.auoraDeveloperLaunch__compatibilityIntro > p:last-child {
+  max-inline-size: 35rem;
+  margin: 2rem 0 0;
+  color: var(--adl-muted);
+  font-size: 0.875rem;
+}
+
+.auoraDeveloperLaunch__evidenceLedger {
+  margin: 0;
+  border-block-start: 1px solid var(--adl-rule-strong);
+}
+
+.auoraDeveloperLaunch__evidenceLedger > div {
+  min-block-size: 7.5rem;
+  padding-block: 1.5rem;
+  border-block-end: 1px solid var(--adl-rule);
+  display: grid;
+  grid-template-columns: minmax(6rem, 0.45fr) minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.auoraDeveloperLaunch__evidenceLedger dt {
+  color: var(--adl-muted);
+  font: 600 0.6875rem/1.4 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__evidenceLedger dd {
+  margin: 0;
+  display: grid;
+  align-content: start;
+  gap: 0.625rem;
+}
+
+.auoraDeveloperLaunch__evidenceLedger strong {
+  font-size: 0.9375rem;
+  font-weight: 580;
+}
+
+.auoraDeveloperLaunch__evidenceLedger span {
+  color: var(--adl-faint);
+  font-size: 0.75rem;
+}
+
+.auoraDeveloperLaunch__docs {
+  min-block-size: 34rem;
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.35fr) minmax(20rem, 1fr) auto;
+  align-items: end;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+
+.auoraDeveloperLaunch__docs h2 {
+  max-inline-size: 13ch;
+  font-size: clamp(3rem, 6vw, 6rem);
+}
+
+.auoraDeveloperLaunch__docsCopy > p {
+  max-inline-size: 35rem;
+  margin: 2rem 0 0;
+  color: var(--adl-muted);
+  font-size: 0.9375rem;
+}
+
+.auoraDeveloperLaunch__docs > a {
+  min-block-size: 3.25rem;
+  padding-inline: 1rem;
+  border-block: 1px solid var(--adl-paper);
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5rem;
+  font-size: 0.75rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: color 140ms ease, background-color 140ms ease;
+}
+
+.auoraDeveloperLaunch__docs > a:hover {
+  color: var(--adl-ink);
+  background: var(--adl-paper);
+}
+
+.auoraDeveloperLaunch__footer {
+  min-block-size: 5.5rem;
+  padding-inline: var(--adl-gutter);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  color: var(--adl-faint);
+  font: 500 0.5625rem/1.4 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.auoraDeveloperLaunch__footer a {
+  justify-self: end;
+  color: var(--adl-muted);
+}
+
+.auoraDeveloperLaunch :focus-visible {
+  outline: 2px solid var(--adl-paper);
+  outline-offset: 4px;
+}
+
+@media (max-width: 64rem) {
+  .auoraDeveloperLaunch__hero {
+    grid-template-columns: 1fr;
+  }
+
+  .auoraDeveloperLaunch__proofColumn {
+    min-block-size: 36rem;
+    border-block-start: 1px solid var(--adl-rule);
+    border-inline-start: 0;
+  }
+
+  .auoraDeveloperLaunch__handoffMarker {
+    inset: -0.25rem auto auto 12%;
+  }
+
+  .auoraDeveloperLaunch__capabilities,
+  .auoraDeveloperLaunch__compatibility {
+    grid-template-columns: 1fr;
+  }
+
+  .auoraDeveloperLaunch__sectionLead {
+    position: static;
+  }
+
+  .auoraDeveloperLaunch__docs {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .auoraDeveloperLaunch__docs > a {
+    inline-size: fit-content;
+  }
+}
+
+@media (max-width: 42rem) {
+  .auoraDeveloperLaunch__header {
+    min-block-size: 4rem;
+    grid-template-columns: 1fr auto;
+  }
+
+  .auoraDeveloperLaunch__nav {
+    display: none;
+  }
+
+  .auoraDeveloperLaunch__hero {
+    min-block-size: 0;
+  }
+
+  .auoraDeveloperLaunch__heroCopy {
+    min-block-size: calc(100svh - 4rem);
+    padding-block: 4rem 3rem;
+    padding-inline-end: 0;
+  }
+
+  .auoraDeveloperLaunch h1 {
+    font-size: clamp(3rem, 15.5vw, 5rem);
+  }
+
+  .auoraDeveloperLaunch__actions {
+    inline-size: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .auoraDeveloperLaunch__primaryAction,
+  .auoraDeveloperLaunch__secondaryAction {
+    justify-content: space-between;
+  }
+
+  .auoraDeveloperLaunch__proofColumn {
+    min-block-size: 32rem;
+    padding: 1rem;
+  }
+
+  .auoraDeveloperLaunch__proofHeader span:last-child,
+  .auoraDeveloperLaunch__installStatus {
+    display: none;
+  }
+
+  .auoraDeveloperLaunch__installRow {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .auoraDeveloperLaunch__sequence li {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+
+  .auoraDeveloperLaunch__handoffLabel {
+    grid-column: 2;
+    align-self: start;
+    margin-block-start: 1rem;
+  }
+
+  .auoraDeveloperLaunch__evidenceLedger > div {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .auoraDeveloperLaunch__docs {
+    min-block-size: 30rem;
+  }
+
+  .auoraDeveloperLaunch__footer {
+    padding-block: 1.5rem;
+    grid-template-columns: 1fr auto;
+  }
+
+  .auoraDeveloperLaunch__footer > span:nth-child(2) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auoraDeveloperLaunch *,
+  .auoraDeveloperLaunch *::before,
+  .auoraDeveloperLaunch *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .auoraDeveloperLaunch {
+    --adl-ink: Canvas;
+    --adl-panel: Canvas;
+    --adl-paper: CanvasText;
+    --adl-muted: CanvasText;
+    --adl-faint: CanvasText;
+    --adl-rule: CanvasText;
+    --adl-rule-strong: CanvasText;
+    color: CanvasText;
+    background: Canvas;
+  }
+
+  .auoraDeveloperLaunch__primaryAction {
+    color: ButtonText;
+    background: ButtonFace;
+    border-color: ButtonText;
+  }
+
+  .auoraDeveloperLaunch__brandMark,
+  .auoraDeveloperLaunch__releaseNote span {
+    forced-color-adjust: none;
+    color: CanvasText;
+    background: CanvasText;
+  }
+
+  .auoraDeveloperLaunch__proofColumn,
+  .auoraDeveloperLaunch__compatibility,
+  .auoraDeveloperLaunch__installRow,
+  .auoraDeveloperLaunch__codeProof,
+  .auoraDeveloperLaunch__proofCaption {
+    color: CanvasText;
+    background: Canvas;
+  }
+}

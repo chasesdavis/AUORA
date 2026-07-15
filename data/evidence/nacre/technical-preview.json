@@ -1,0 +1,57 @@
+{
+  "frames": {
+    "drift": {
+      "report": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/reports/drift.json",
+      "screenshot": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/screenshots/drift-mobile.png"
+    },
+    "independent": {
+      "report": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/reports/independent-recheck.json"
+    },
+    "original": {
+      "report": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/reports/original.json",
+      "screenshot": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/screenshots/original-desktop.png"
+    },
+    "repaired": {
+      "report": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/reports/repaired.json",
+      "screenshot": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/screenshots/repaired-desktop.png"
+    },
+    "rollback": {
+      "record": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/repair/rollback-drill.json"
+    },
+    "transition": {
+      "attestation": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/attestations/contract-transition.json"
+    }
+  },
+  "gates": {
+    "acceptedRepairStatus": "accepted",
+    "exactDriftRuleIds": [
+      "nacre-viewport-no-page-overflow",
+      "nacre-keyboard-dom-visual-order",
+      "nacre-trace-continuity",
+      "nacre-composition-primary-focal-planes",
+      "nacre-hero-initial-viewport"
+    ],
+    "independentResult": "passed",
+    "repairedResult": "passed",
+    "requestedBehaviorPassCount": 6,
+    "requestedBehaviorSurvival": "preserved",
+    "rollbackStatus": "rolled-back"
+  },
+  "generatedAt": "2026-07-15T04:22:55.583Z",
+  "proof": {
+    "bundleDigest": "sha256:f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523",
+    "integrityPath": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/integrity.json",
+    "relativeDirectory": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523"
+  },
+  "publicReleaseClaim": false,
+  "schemaVersion": "auora.technical-preview-pointer/1.0.0",
+  "scope": "technical-preview-test-only",
+  "source": {
+    "digest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+    "ref": "auora/nacre-control-plane@1.1.0"
+  },
+  "timings": {
+    "path": "runs/technical-preview/consumer/f572b7b39d2db57dd41963bae68c4eccd31b8c117a39106780d1e68b6623d523/timings.json",
+    "totalMs": 96139
+  }
+}

@@ -1,0 +1,80 @@
+import { ParameterSchema } from "@auora/catalog-contracts";
+
+export const developerLaunchParameters = ParameterSchema.parse({
+  schemaVersion: "2.0",
+  controls: [
+    {
+      id: "fixture",
+      path: "fixtureId",
+      label: "Product story",
+      description: "Selects a complete example content fixture for the specimen.",
+      group: "Content",
+      affects: ["content", "layout"],
+      control: "fixture",
+      defaultValue: "design-runtime",
+      fixtures: [
+        { id: "design-runtime", label: "Design runtime", description: "Typed interface composition workflow." },
+        { id: "agent-protocol", label: "Agent protocol", description: "Inspectable task handoff protocol." },
+        { id: "data-toolkit", label: "Data toolkit", description: "Evidence-led transformation library." },
+      ],
+    },
+    {
+      id: "density",
+      path: "density",
+      label: "Narrative density",
+      description: "Adjusts the vertical space between the major proof regions.",
+      group: "Composition",
+      affects: ["layout"],
+      control: "enum",
+      defaultValue: "balanced",
+      options: [
+        { value: "compact", label: "Compact" },
+        { value: "balanced", label: "Balanced" },
+        { value: "spacious", label: "Spacious" },
+      ],
+    },
+    {
+      id: "quickstart-open",
+      path: "showQuickstart",
+      label: "Open source proof",
+      description: "Controls the initial disclosure state of the code example.",
+      group: "State",
+      affects: ["state"],
+      control: "boolean",
+      defaultValue: true,
+    },
+    {
+      id: "headline",
+      path: "content.headline",
+      label: "Hero headline",
+      description: "Sets the primary product promise shown above the fold.",
+      group: "Content",
+      affects: ["content", "layout"],
+      control: "text",
+      defaultValue: "Move from intent to interface without losing the decisions between.",
+      minLength: 18,
+      maxLength: 110,
+      usage: "content",
+    },
+  ],
+  presets: [
+    {
+      id: "balanced-proof",
+      label: "Balanced proof",
+      description: "Design-runtime story with the source proof expanded.",
+      values: { fixture: "design-runtime", density: "balanced", "quickstart-open": true },
+    },
+    {
+      id: "editorial-protocol",
+      label: "Editorial protocol",
+      description: "Agent-protocol story with a more generous narrative cadence.",
+      values: { fixture: "agent-protocol", density: "spacious", "quickstart-open": true },
+    },
+    {
+      id: "compact-evidence",
+      label: "Compact evidence",
+      description: "Data-toolkit story with its code detail initially collapsed.",
+      values: { fixture: "data-toolkit", density: "compact", "quickstart-open": false },
+    },
+  ],
+});

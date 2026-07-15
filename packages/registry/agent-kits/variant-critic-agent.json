@@ -1,0 +1,22 @@
+{
+  "name": "variant-critic-agent",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Compares rendered interface variants against one brief without collapsing judgment into one taste score.",
+  "inputs": ["designBrief", "designIntent", "renderedVariants", "evaluationPolicy"],
+  "steps": [
+    { "id": "validate", "job": "Reject variants with missing renders, unresolved assets, or invalid contracts." },
+    { "id": "inspect", "job": "Record hierarchy, composition, responsiveness, interaction, and accessibility evidence." },
+    { "id": "compare", "job": "Run pairwise comparisons on one dimension at a time and preserve disagreements." },
+    { "id": "recommend", "job": "Recommend one variant or a bounded repair with observable reasons." }
+  ],
+  "dimensions": ["purpose", "hierarchy", "coherence", "usability", "implementation", "originality"],
+  "hardGates": ["schema", "renderedEvidence", "accessibility", "responsiveCoverage", "assetResolution"],
+  "outputs": ["pairwiseResults", "dimensionEvidence", "recommendation", "remainingRisks"],
+  "rules": {
+    "maxRepairPasses": 3,
+    "allowSingleTasteScore": false,
+    "requireReducedMotionEvidence": true,
+    "requireHumanApprovalForRelease": true
+  }
+}

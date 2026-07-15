@@ -1,0 +1,48 @@
+.crop {
+  height: 100%;
+  min-height: 620px;
+  overflow: hidden;
+  background: #0b0e0d;
+  pointer-events: none;
+  user-select: none;
+}
+
+.scaledArtifact {
+  width: 176%;
+  min-height: 1180px;
+  transform: scale(.568);
+  transform-origin: top left;
+}
+
+@media (max-width: 1100px) {
+  .crop {
+    min-height: 520px;
+  }
+
+  .scaledArtifact {
+    width: 200%;
+    transform: scale(.5);
+  }
+}
+
+@media (max-width: 760px) {
+  .crop {
+    min-height: 500px;
+  }
+
+  .scaledArtifact {
+    width: 240%;
+    transform: scale(.4167);
+  }
+}
+
+@media (max-width: 390px) {
+  .crop {
+    min-height: 460px;
+  }
+
+  .scaledArtifact {
+    width: 265%;
+    transform: scale(.3774);
+  }
+}

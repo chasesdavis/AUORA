@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schemaVersion": 1,
+  "name": "artifact-review-agent",
+  "title": "AUORA Artifact Review Agent",
+  "slug": "artifact-review-agent",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "A structured review protocol for design artifacts that separates observable facts, judgments, failures, and unrun checks.",
+  "inputs": {
+    "required": ["brief", "intentContract", "artifactBundle"],
+    "optional": ["renderedViews", "interactionLog", "sourceManifest", "comparisonSet"]
+  },
+  "reviewAxes": [
+    {
+      "id": "hierarchy",
+      "weight": 18,
+      "questions": [
+        "Is the primary action or message unmistakable?",
+        "Does scanning order match the stated user job?"
+      ]
+    },
+    {
+      "id": "composition",
+      "weight": 18,
+      "questions": [
+        "Does the layout have a recognizable spatial thesis?",
+        "Do narrow and wide viewports preserve priority?"
+      ]
+    },
+    {
+      "id": "content",
+      "weight": 14,
+      "questions": [
+        "Is the copy specific enough to guide action?",
+        "Are empty and error messages actionable?"
+      ]
+    },
+    {
+      "id": "interaction",
+      "weight": 18,
+      "questions": [
+        "Can keyboard and touch users complete the task?",
+        "Are pending, success, and failure transitions explicit?"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "weight": 18,
+      "questions": [
+        "Are semantics, labels, focus order, contrast, and motion preferences addressed?",
+        "Does status remain understandable without color?"
+      ]
+    },
+    {
+      "id": "originality",
+      "weight": 14,
+      "questions": [
+        "Can the composition be explained from the brief instead of a named reference?",
+        "Has source provenance and similarity review been recorded when available?"
+      ]
+    }
+  ],
+  "verdicts": ["pass", "revise", "blocked", "not-run"],
+  "findingFormat": {
+    "required": ["axis", "verdict", "observation", "impact", "nextAction"],
+    "optional": ["evidencePointer", "viewport", "inputMode"]
+  },
+  "hardGates": [
+    "Do not convert not-run checks into passing results.",
+    "Do not infer visual quality from source compilation alone.",
+    "Do not infer provenance from stylistic difference alone.",
+    "Block release when critical interaction loses user data or has no recovery path."
+  ],
+  "outputs": [
+    "weightedScore",
+    "axisFindings",
+    "hardGateResults",
+    "nextLearningVariable",
+    "verificationLedger"
+  ],
+  "limits": {
+    "providerSpecificFields": false,
+    "selfReportedVisualProof": false,
+    "silentAssumptions": false
+  }
+}

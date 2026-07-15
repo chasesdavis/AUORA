@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactRef": {
+    "namespace": "auora",
+    "slug": "nacre-control-plane",
+    "version": "1.0.0"
+  },
+  "status": "candidate",
+  "publishable": false,
+  "originSourceDigest": "sha256:70af98707e4bc55ed7a79a571ee2077f2d92b4f0e74051bc5383cb81bb8e1e28",
+  "provenanceDigest": "sha256:2ee7d4c3611c34f4670e7d1b1d9f409d64332462d96a1ffdeb409bfe85347761",
+  "sourceFiles": [
+    {
+      "path": "docs/art-direction.md",
+      "digest": "sha256:9d842e2439771490d981e2d31ba2cbf42ab9db17c2a47e3d89a7f9323c716398",
+      "mediaType": "text/markdown",
+      "role": "docs"
+    },
+    {
+      "path": "docs/content-model.md",
+      "digest": "sha256:1fc5eb27811f799dc9d5dbc5556e8ee050c0e165fb7c6587baa67c9bbd1fe60b",
+      "mediaType": "text/markdown",
+      "role": "docs"
+    },
+    {
+      "path": "docs/proof-fixtures.md",
+      "digest": "sha256:7037b9f608e99809cdc3c77ce55266e324b0118f202c8952996495498fe0a3ce",
+      "mediaType": "text/markdown",
+      "role": "docs"
+    },
+    {
+      "path": "docs/README.md",
+      "digest": "sha256:27f9fedf6e1913e7d7e31e6afa6cd99c355b9cec8b8f804d8399b6b9fd4c5779",
+      "mediaType": "text/markdown",
+      "role": "docs"
+    },
+    {
+      "path": "docs/release-boundary.md",
+      "digest": "sha256:509a7bd089de737632dd4e7da79767a5e53e3f1b4a99d4045aacd6bc20a07309",
+      "mediaType": "text/markdown",
+      "role": "docs"
+    },
+    {
+      "path": "fixture.ts",
+      "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30",
+      "mediaType": "text/typescript",
+      "role": "fixture"
+    },
+    {
+      "path": "intent/approval-queue-proof.json",
+      "digest": "sha256:8717498f3810848c7f9d7ad6e1fdc5295030a33c0e3200b1d2436b53643fa397",
+      "mediaType": "application/json",
+      "role": "fixture"
+    },
+    {
+      "path": "intent/original-fixture.json",
+      "digest": "sha256:2924dd7482769f0eaae6f7712e1879935e15d6141ae548cacf1989fa57149781",
+      "mediaType": "application/json",
+      "role": "fixture"
+    },
+    {
+      "path": "intent/original-proof-snapshot.json",
+      "digest": "sha256:d9a8d72be41655ec3ab088b6cf393314d98f70c9f56b2a32c016c4886da25741",
+      "mediaType": "application/json",
+      "role": "fixture"
+    },
+    {
+      "path": "page.tsx",
+      "digest": "sha256:17aff7c95dbc124e35e25dac00b2376bc0b333ebf1b5cb3ffd75c6a1c6e3ea4f",
+      "mediaType": "text/typescript-jsx",
+      "role": "runtime"
+    },
+    {
+      "path": "parameters.ts",
+      "digest": "sha256:8f5ae760c0425e2224078facb091e7b904824e81661224f0f0549ba6ddf92b29",
+      "mediaType": "text/typescript",
+      "role": "runtime"
+    },
+    {
+      "path": "proof/drift/intentional-drift.test.tsx",
+      "digest": "sha256:9029284736f1e17689737c7deeb00ce093208c2202918ab594ac37300b542d1c",
+      "mediaType": "text/typescript-jsx",
+      "role": "test"
+    },
+    {
+      "path": "proof/original/reconstruct.test.ts",
+      "digest": "sha256:06f2b6053836d2f20be166d7dfef75395abaa86250e89fadfb738010406ee08f",
+      "mediaType": "text/typescript",
+      "role": "test"
+    },
+    {
+      "path": "proof/original/reconstruct.ts",
+      "digest": "sha256:92305c94fa8c76bb24aa73fb99cbc479c082e20cd02c9b63822712f0ec1f93c4",
+      "mediaType": "text/typescript",
+      "role": "test"
+    },
+    {
+      "path": "source.tsx",
+      "digest": "sha256:940846c7564b101cfea7d3eec8fbf9fdc0c10ea20776e8d76b28de3b0e0891bb",
+      "mediaType": "text/typescript-jsx",
+      "role": "entry"
+    },
+    {
+      "path": "styles.css",
+      "digest": "sha256:211f0ef494b6888167c144819878438a35579544d3247bbc962be26512b4b677",
+      "mediaType": "text/css",
+      "role": "style"
+    },
+    {
+      "path": "usage.ts",
+      "digest": "sha256:b248a94ee2cf820aa54341e25ecd2af92bf00ea466d529f0ee8e5cff9a744c08",
+      "mediaType": "text/typescript",
+      "role": "docs"
+    }
+  ],
+  "deliveryFiles": [
+    {
+      "path": "fixture.ts",
+      "digest": "sha256:2843f337f9ac3323bece6bcc4ef36909b4f338f197f5bc569e36ac3772c1cd30",
+      "bytes": 25984,
+      "mediaType": "text/typescript",
+      "role": "fixture"
+    },
+    {
+      "path": "intent/approval-queue-proof.json",
+      "digest": "sha256:8717498f3810848c7f9d7ad6e1fdc5295030a33c0e3200b1d2436b53643fa397",
+      "bytes": 2721,
+      "mediaType": "application/json",
+      "role": "fixture"
+    },
+    {
+      "path": "intent/original-fixture.json",
+      "digest": "sha256:2924dd7482769f0eaae6f7712e1879935e15d6141ae548cacf1989fa57149781",
+      "bytes": 848,
+      "mediaType": "application/json",
+      "role": "fixture"
+    },
+    {
+      "path": "page.tsx",
+      "digest": "sha256:17aff7c95dbc124e35e25dac00b2376bc0b333ebf1b5cb3ffd75c6a1c6e3ea4f",
+      "bytes": 263,
+      "mediaType": "text/typescript-jsx",
+      "role": "runtime"
+    },
+    {
+      "path": "parameters.ts",
+      "digest": "sha256:8f5ae760c0425e2224078facb091e7b904824e81661224f0f0549ba6ddf92b29",
+      "bytes": 3038,
+      "mediaType": "text/typescript",
+      "role": "runtime"
+    },
+    {
+      "path": "source.tsx",
+      "digest": "sha256:940846c7564b101cfea7d3eec8fbf9fdc0c10ea20776e8d76b28de3b0e0891bb",
+      "bytes": 43754,
+      "mediaType": "text/typescript-jsx",
+      "role": "entry"
+    },
+    {
+      "path": "styles.css",
+      "digest": "sha256:211f0ef494b6888167c144819878438a35579544d3247bbc962be26512b4b677",
+      "bytes": 47976,
+      "mediaType": "text/css",
+      "role": "style"
+    },
+    {
+      "path": "usage.ts",
+      "digest": "sha256:b248a94ee2cf820aa54341e25ecd2af92bf00ea466d529f0ee8e5cff9a744c08",
+      "bytes": 215,
+      "mediaType": "text/typescript",
+      "role": "runtime"
+    }
+  ],
+  "intentContractDigests": {
+    "next-app": "sha256:dd93527783f1bdc42e1afeb969efaa3cf9b5025e8f7f9e0957c55c8700abef2a",
+    "next-src-app": "sha256:7e8e3d548ba76f1203a9d5b2ff444ce08a3585d969b8ec3d58ab6a40b5a18cbd"
+  },
+  "assertionPlanDigests": {
+    "next-app": "sha256:609acd4b4bba1186d092aff866bddd351fad2b0ef761842932d02e36c1d4f086",
+    "next-src-app": "sha256:19bdc0714f296c7db98cb3e4dfbf4c940b7d16f55119b1c7224230b5bed6e0a9"
+  },
+  "candidateManifestDigest": "sha256:ceb3005f15abdcbd6c9c2fafba21e930209b5e548850cd1088aaeb3a7cf996d4",
+  "canonicalInputs": [
+    "packages/artifacts-react/src/templates/nacre-control-plane/page.tsx",
+    "packages/artifacts-react/src/templates/nacre-control-plane/source.tsx",
+    "packages/artifacts-react/src/templates/nacre-control-plane/styles.css",
+    "packages/artifacts-react/src/templates/nacre-control-plane/fixture.ts",
+    "packages/artifacts-react/src/templates/nacre-control-plane/parameters.ts",
+    "packages/artifacts-react/src/templates/nacre-control-plane/usage.ts",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/original-fixture.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/approval-queue-proof.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/original-proof-snapshot.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/proof/original/reconstruct.ts",
+    "packages/artifacts-react/src/templates/nacre-control-plane/proof/original/reconstruct.test.ts",
+    "packages/artifacts-react/src/templates/nacre-control-plane/proof/drift/intentional-drift.test.tsx",
+    "docs/nacre/README.md",
+    "docs/nacre/art-direction.md",
+    "docs/nacre/content-model.md",
+    "docs/nacre/proof-fixtures.md",
+    "docs/nacre/release-boundary.md"
+  ],
+  "generatedOutputs": [
+    "packages/artifacts-react/src/templates/nacre-control-plane/release/source-bundle.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/intent-contract.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/intent-contract.src-app.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/assertion-plan.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/assertion-plan.src-app.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/release/candidate-manifest.json"
+  ],
+  "excludedGeneratedBindings": [
+    "packages/artifacts-react/src/templates/nacre-control-plane/release/source-bundle.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/intent-contract.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/intent-contract.src-app.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/assertion-plan.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/intent/assertion-plan.src-app.json",
+    "packages/artifacts-react/src/templates/nacre-control-plane/release/candidate-manifest.json"
+  ],
+  "evidenceState": "incomplete",
+  "releaseBoundary": "candidate-requires-rendered-evidence-human-approval-and-signature"
+}

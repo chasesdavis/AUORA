@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "auora.launch-capabilities/1.1.0",
+  "release": {
+    "name": "AUORA v0.1 Design CI technical preview",
+    "status": "candidate",
+    "reviewState": "hold",
+    "artifact": "auora/nacre-control-plane@1.0.0",
+    "releaseEvidenceComplete": false,
+    "humanApproved": false,
+    "signed": false,
+    "stableAliasAvailable": false,
+    "publicLifecycleDefinitions": ["Released", "Lab"]
+  },
+  "supportedConsumer": {
+    "node": ">=22",
+    "packageManager": "pnpm@9",
+    "framework": "next@16",
+    "router": "app",
+    "react": "19",
+    "language": "typescript",
+    "browser": "chromium"
+  },
+  "packageTopology": {
+    "publishablePackageCount": 4,
+    "supportedInterface": "@auora/cli",
+    "packages": [
+      {
+        "name": "@auora/cli",
+        "role": "supported-interface",
+        "packedTechnicalPreviewVerified": true,
+        "publicRegistryAvailable": false
+      },
+      {
+        "name": "@auora/catalog-contracts",
+        "role": "unsupported-transitive-implementation",
+        "packedTechnicalPreviewVerified": true,
+        "publicRegistryAvailable": false
+      },
+      {
+        "name": "@auora/design-ci",
+        "role": "unsupported-transitive-implementation",
+        "packedTechnicalPreviewVerified": true,
+        "publicRegistryAvailable": false
+      },
+      {
+        "name": "@auora/release-engine",
+        "role": "unsupported-transitive-implementation",
+        "packedTechnicalPreviewVerified": true,
+        "publicRegistryAvailable": false
+      }
+    ]
+  },
+  "technicalPreview": {
+    "scope": "technical-preview-test-only",
+    "verified": true,
+    "publicReleaseClaim": false,
+    "generatorCommand": "pnpm consumer:preview",
+    "validationCommand": "pnpm consumer:preview:validate",
+    "evidencePointer": "data/evidence/nacre/technical-preview.json"
+  },
+  "productRoutes": [
+    "/",
+    "/library",
+    "/library/nacre-control-plane",
+    "/framework",
+    "/docs"
+  ],
+  "commands": [
+    {
+      "command": "init",
+      "implemented": true,
+      "technicalPreviewVerified": true,
+      "technicalPreviewVerification": "packed-consumer-journey",
+      "publicAvailable": false,
+      "mutatesConsumerSource": false
+    },
+    {
+      "command": "browser install",
+      "implemented": true,
+      "technicalPreviewVerified": true,
+      "technicalPreviewVerification": "packed-command-discovery",
+      "publicAvailable": false,
+      "mutatesConsumerSource": false
+    },
+    {
+      "command": "add",
+      "implemented": true,
+      "technicalPreviewVerified": true,
+      "technicalPreviewVerification": "packed-consumer-journey",
+      "publicAvailable": false,
+      "mutatesConsumerSource": true
+    },
+    {
+      "command": "check",
+      "implemented": true,
+      "technicalPreviewVerified": true,
+      "technicalPreviewVerification": "packed-consumer-journey",
+      "publicAvailable": false,
+      "mutatesConsumerSource": false
+    },
+    {
+      "command": "explain",
+      "implemented": true,
+      "technicalPreviewVerified": true,
+      "technicalPreviewVerification": "packed-consumer-journey",
+      "publicAvailable": false,
+      "mutatesConsumerSource": false
+    },
+    {
+      "command": "apply",
+      "implemented": true,
+      "technicalPreviewVerified": true,
+      "technicalPreviewVerification": "packed-consumer-journey",
+      "publicAvailable": false,
+      "mutatesConsumerSource": true
+    }
+  ],
+  "deferredPublicSurfaces": [
+    "sdk",
+    "http-api",
+    "mcp",
+    "studio",
+    "pricing",
+    "commerce",
+    "hosted-reports",
+    "third-party-publishing",
+    "multi-framework-adapters"
+  ],
+  "releaseGateIds": [
+    "contracts",
+    "signed-public-record",
+    "complete-delivery",
+    "transactional-install",
+    "rendered-check",
+    "proposal-only-agent",
+    "transactional-apply",
+    "requested-behavior-survival",
+    "exact-source-proof",
+    "accessibility",
+    "responsive",
+    "originality",
+    "human-approval",
+    "clean-consumer",
+    "protected-release",
+    "rollback-rehearsal"
+  ],
+  "claimPolicy": {
+    "allowProductionReady": false,
+    "allowSelfImproving": false,
+    "allowReleasedArtifact": false,
+    "allowPublicRegistryInstall": false,
+    "requiredLifecycleForInstallClaim": "Released"
+  }
+}

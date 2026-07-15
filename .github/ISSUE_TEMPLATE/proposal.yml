@@ -1,0 +1,42 @@
+name: Artifact or framework proposal
+description: Propose an original artifact, adapter, contract, or evaluation improvement.
+title: "proposal: "
+labels: [proposal, triage]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Proposal type
+      options:
+        - Component
+        - Section
+        - Template or collection
+        - Mobile flow
+        - Motion system
+        - Background
+        - Agent kit
+        - Framework or adapter
+        - Evaluation or release tooling
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: User job and design thesis
+      description: State the audience, outcome, spatial idea, and behavior that make this proposal specific.
+    validations:
+      required: true
+  - type: textarea
+    id: originality
+    attributes:
+      label: Originality boundary
+      description: List abstract pattern families and at least three task-specific decisions. Do not link copied source.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Required evidence
+      description: Name exact-source, state, accessibility, responsive, motion, performance, compatibility, rights, and review obligations.
+    validations:
+      required: true

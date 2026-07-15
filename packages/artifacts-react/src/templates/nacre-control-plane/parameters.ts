@@ -1,0 +1,78 @@
+import { ParameterSchema } from "@auora/catalog-contracts";
+
+export const nacreControlPlaneParameters = ParameterSchema.parse({
+  schemaVersion: "2.0",
+  controls: [
+    {
+      id: "fixture",
+      path: "fixtureId",
+      label: "Nacre fixture",
+      description: "Selects a deterministic content and state fixture for the complete template.",
+      group: "Content",
+      affects: ["content", "layout", "state"],
+      control: "fixture",
+      defaultValue: "original",
+      fixtures: [
+        { id: "original", label: "Original sample run", description: "Canonical approval-required evidence trace." },
+        { id: "hostile-copy", label: "Hostile copy", description: "Long content and an unbroken run identifier." },
+        { id: "offline-stale", label: "Offline cached", description: "Stale evidence with decisions disabled." },
+        { id: "failed-retry", label: "Failed and retryable", description: "Failure remains attached before retry." },
+        { id: "approved", label: "Approved", description: "Approval is distinct from completion." },
+      ],
+    },
+    {
+      id: "sample-state",
+      path: "initialState",
+      label: "Initial sample state",
+      description: "Sets the deterministic initial run state shown in the specimen.",
+      group: "State",
+      affects: ["state", "content"],
+      control: "enum",
+      defaultValue: "awaiting-approval",
+      options: [
+        { value: "preparing", label: "Preparing evidence" },
+        { value: "active", label: "Active run" },
+        { value: "paused", label: "Paused" },
+        { value: "awaiting-approval", label: "Approval required" },
+        { value: "approved", label: "Approved" },
+        { value: "offline-cached", label: "Offline cached" },
+        { value: "failed-retryable", label: "Failed, retry available" },
+        { value: "retrying", label: "Retrying" },
+        { value: "completed", label: "Completed" },
+      ],
+    },
+    {
+      id: "headline",
+      path: "content.headline",
+      label: "Hero headline",
+      description: "Sets the primary product promise without changing the trace hierarchy.",
+      group: "Content",
+      affects: ["content", "layout"],
+      control: "text",
+      defaultValue: "Let the run move. Keep the decision human.",
+      minLength: 12,
+      maxLength: 150,
+      usage: "content",
+    },
+  ],
+  presets: [
+    {
+      id: "canonical-proof",
+      label: "Canonical proof",
+      description: "The original Nacre content in its approval-required state.",
+      values: { fixture: "original", "sample-state": "awaiting-approval" },
+    },
+    {
+      id: "resilience-check",
+      label: "Resilience check",
+      description: "Hostile content with a retryable failure.",
+      values: { fixture: "hostile-copy", "sample-state": "failed-retryable" },
+    },
+    {
+      id: "offline-review",
+      label: "Offline review",
+      description: "Cached evidence with decision controls unavailable.",
+      values: { fixture: "offline-stale", "sample-state": "offline-cached" },
+    },
+  ],
+});

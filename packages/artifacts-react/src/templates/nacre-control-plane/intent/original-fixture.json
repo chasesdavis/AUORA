@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "fixtureId": "nacre-original-v1",
+  "kind": "source-fixture-definition",
+  "artifactId": "nacre-control-plane",
+  "releaseState": "candidate",
+  "deterministicClock": "2026-07-14T14:32:00Z",
+  "network": "disabled",
+  "initialState": "awaiting-approval",
+  "runId": "NAC-0421",
+  "stageOrder": ["request", "plan", "tools", "evidence", "approval", "promotion"],
+  "evidenceIds": ["EV-201", "EV-202", "EV-203", "EV-204", "EV-205"],
+  "requiredViewports": [320, 390, 768, 1024, 1440],
+  "requiredVariants": [
+    "original",
+    "hostile-copy",
+    "offline-stale",
+    "failed-retry",
+    "approved",
+    "reduced-motion",
+    "forced-colors",
+    "fallback-font"
+  ],
+  "sourceDigestPolicy": "generated-after-clean-consumer-build",
+  "screenshotDigestPolicy": "generated-per-viewport-and-state",
+  "sampleData": true
+}

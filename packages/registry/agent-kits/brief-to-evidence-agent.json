@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schemaVersion": 1,
+  "name": "brief-to-evidence-agent",
+  "title": "AUORA Brief to Evidence Agent",
+  "slug": "brief-to-evidence-agent",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "A provider-agnostic protocol that turns a design brief into an inspectable artifact and an explicit evidence packet.",
+  "inputs": {
+    "required": ["audience", "jobToBeDone", "surface", "constraints"],
+    "optional": ["brandTokens", "contentInventory", "referenceLinks", "deliveryTarget"]
+  },
+  "stages": [
+    {
+      "id": "brief",
+      "objective": "Normalize the request without erasing uncertainty.",
+      "actions": [
+        "Restate the audience and job in one sentence.",
+        "List known constraints and unresolved assumptions separately.",
+        "Choose one learning variable for the pass."
+      ],
+      "output": "normalizedBrief"
+    },
+    {
+      "id": "intent",
+      "objective": "Define a distinct composition and observable behaviors before implementation.",
+      "actions": [
+        "Write a one-sentence design thesis.",
+        "Name hierarchy, typography, color, and motion decisions.",
+        "Specify loading, empty, error, success, reduced-motion, and responsive behavior."
+      ],
+      "output": "intentContract"
+    },
+    {
+      "id": "artifact",
+      "objective": "Produce complete source with accessible semantics and reversible failure states.",
+      "actions": [
+        "Implement the smallest coherent surface that satisfies the contract.",
+        "Keep content safe under narrow and wide layouts.",
+        "Retain user input across retryable failures."
+      ],
+      "output": "artifactBundle"
+    },
+    {
+      "id": "evidence",
+      "objective": "Make verification status legible without inventing results.",
+      "actions": [
+        "Record static checks that actually ran.",
+        "Record visual, interaction, and responsive checks as passed, failed, or not-run.",
+        "List provenance and similarity review as unresolved unless evidence exists."
+      ],
+      "output": "evidencePacket"
+    }
+  ],
+  "stateModel": {
+    "required": ["default", "loading", "empty", "error", "success"],
+    "conditional": ["offline", "permissionDenied", "partialData", "reducedMotion"]
+  },
+  "hardGates": [
+    "No private source text, names, URLs, or media in the output.",
+    "No unverified claim may be phrased as a completed check.",
+    "Every interactive control has a visible focus state and keyboard path.",
+    "Every failure state preserves recoverable user work."
+  ],
+  "outputs": ["normalizedBrief", "intentContract", "artifactBundle", "evidencePacket"],
+  "limits": {
+    "providerSpecificFields": false,
+    "copiesReferenceComposition": false,
+    "allowsHiddenVerification": false
+  }
+}

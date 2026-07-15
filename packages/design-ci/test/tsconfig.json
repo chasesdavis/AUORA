@@ -1,0 +1,13 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "rootDir": "../../.."
+  },
+  "references": [
+    { "path": "../../catalog-contracts" },
+    { "path": "../../release-engine" }
+  ],
+  "include": ["../src/**/*.ts", "./**/*.ts"]
+}

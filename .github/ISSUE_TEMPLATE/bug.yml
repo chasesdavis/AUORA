@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible contract, runtime, documentation, or accessibility defect.
+title: "bug: "
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What did AUORA do, and what should it have done?
+    validations:
+      required: true
+  - type: input
+    id: surface
+    attributes:
+      label: Surface
+      placeholder: package, CLI command, API route, MCP tool, or store route
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include public inputs and commands only. Never attach private corpus material or credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Observed evidence
+      description: Errors, viewport, input method, reduced-motion setting, and relevant versions.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: This report contains no credentials, private prompts, private media, or private corpus paths.
+          required: true

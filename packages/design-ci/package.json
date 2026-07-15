@@ -1,0 +1,39 @@
+{
+  "name": "@auora/design-ci",
+  "version": "0.1.0",
+  "description": "Unsupported implementation dependency for the AUORA CLI Design CI workflow.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false && tsc -p test/tsconfig.json --pretty false",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@auora/catalog-contracts": "workspace:*",
+    "@auora/release-engine": "workspace:*",
+    "@playwright/test": "^1.61.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

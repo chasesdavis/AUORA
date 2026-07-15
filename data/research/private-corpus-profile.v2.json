@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 2,
+  "privacy": "aggregate-only",
+  "vocabulary": "fixed-auora-pattern-lexicon",
+  "collections": {
+    "prompts": {
+      "files": 268,
+      "bytes": 2394025,
+      "groups": {
+        "text": 266,
+        "media": 0,
+        "other": 2
+      },
+      "text": {
+        "filesRead": 266,
+        "unreadableFiles": 0,
+        "lines": 46309,
+        "words": 309174,
+        "markdownHeadings": 1516,
+        "validJsonFiles": 0,
+        "structure": {
+          "wordCountBuckets": {
+            "under250": 18,
+            "from250To749": 78,
+            "from750To1999": 141,
+            "atLeast2000": 29
+          },
+          "headingCountBuckets": {
+            "none": 0,
+            "from1To3": 178,
+            "from4To8": 17,
+            "atLeast9": 71
+          },
+          "filesWithCodeFences": 103,
+          "filesWithLists": 264,
+          "filesWithTables": 23,
+          "filesWithFrontmatter": 0
+        },
+        "techniques": {
+          "composition": {
+            "framedField": {
+              "documents": 200,
+              "mentions": 728
+            },
+            "offsetSpine": {
+              "documents": 60,
+              "mentions": 137
+            },
+            "splitTempo": {
+              "documents": 29,
+              "mentions": 52
+            },
+            "editorialCascade": {
+              "documents": 127,
+              "mentions": 341
+            },
+            "modularRunway": {
+              "documents": 10,
+              "mentions": 10
+            },
+            "centeredMonolith": {
+              "documents": 173,
+              "mentions": 422
+            },
+            "edgeReveal": {
+              "documents": 205,
+              "mentions": 601
+            }
+          },
+          "visual": {
+            "typographyLed": {
+              "documents": 246,
+              "mentions": 2918
+            },
+            "contrastField": {
+              "documents": 12,
+              "mentions": 13
+            },
+            "gridSystem": {
+              "documents": 165,
+              "mentions": 1167
+            },
+            "glowAndLight": {
+              "documents": 34,
+              "mentions": 75
+            },
+            "glassAndTransparency": {
+              "documents": 186,
+              "mentions": 1187
+            },
+            "textureAndNoise": {
+              "documents": 17,
+              "mentions": 50
+            },
+            "threeDimensional": {
+              "documents": 42,
+              "mentions": 133
+            }
+          },
+          "interaction": {
+            "stateFeedback": {
+              "documents": 86,
+              "mentions": 196
+            },
+            "pointerReactive": {
+              "documents": 224,
+              "mentions": 1762
+            },
+            "scrollNarrative": {
+              "documents": 115,
+              "mentions": 618
+            },
+            "dragAndGesture": {
+              "documents": 7,
+              "mentions": 18
+            },
+            "progressAndContinuity": {
+              "documents": 188,
+              "mentions": 1030
+            }
+          },
+          "motion": {
+            "orient": {
+              "documents": 43,
+              "mentions": 110
+            },
+            "explain": {
+              "documents": 52,
+              "mentions": 181
+            },
+            "pace": {
+              "documents": 59,
+              "mentions": 185
+            },
+            "respond": {
+              "documents": 205,
+              "mentions": 1043
+            },
+            "ambient": {
+              "documents": 179,
+              "mentions": 425
+            },
+            "reducedMotion": {
+              "documents": 12,
+              "mentions": 30
+            }
+          },
+          "engineering": {
+            "responsive": {
+              "documents": 212,
+              "mentions": 1072
+            },
+            "accessibility": {
+              "documents": 31,
+              "mentions": 115
+            },
+            "performance": {
+              "documents": 30,
+              "mentions": 52
+            },
+            "rendererFallback": {
+              "documents": 164,
+              "mentions": 834
+            },
+            "deterministic": {
+              "documents": 8,
+              "mentions": 12
+            },
+            "exactSource": {
+              "documents": 264,
+              "mentions": 370
+            }
+          }
+        }
+      }
+    },
+    "sections": {
+      "files": 126,
+      "bytes": 138796412,
+      "groups": {
+        "text": 101,
+        "media": 25,
+        "other": 0
+      },
+      "text": {
+        "filesRead": 101,
+        "unreadableFiles": 0,
+        "lines": 18076,
+        "words": 203056,
+        "markdownHeadings": 696,
+        "validJsonFiles": 16,
+        "structure": {
+          "wordCountBuckets": {
+            "under250": 15,
+            "from250To749": 21,
+            "from750To1999": 61,
+            "atLeast2000": 4
+          },
+          "headingCountBuckets": {
+            "none": 16,
+            "from1To3": 38,
+            "from4To8": 9,
+            "atLeast9": 38
+          },
+          "filesWithCodeFences": 53,
+          "filesWithLists": 84,
+          "filesWithTables": 16,
+          "filesWithFrontmatter": 0
+        },
+        "techniques": {
+          "composition": {
+            "framedField": {
+              "documents": 60,
+              "mentions": 377
+            },
+            "offsetSpine": {
+              "documents": 22,
+              "mentions": 129
+            },
+            "splitTempo": {
+              "documents": 7,
+              "mentions": 12
+            },
+            "editorialCascade": {
+              "documents": 33,
+              "mentions": 113
+            },
+            "modularRunway": {
+              "documents": 4,
+              "mentions": 6
+            },
+            "centeredMonolith": {
+              "documents": 40,
+              "mentions": 179
+            },
+            "edgeReveal": {
+              "documents": 76,
+              "mentions": 347
+            }
+          },
+          "visual": {
+            "typographyLed": {
+              "documents": 85,
+              "mentions": 1933
+            },
+            "contrastField": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "gridSystem": {
+              "documents": 71,
+              "mentions": 1521
+            },
+            "glowAndLight": {
+              "documents": 17,
+              "mentions": 67
+            },
+            "glassAndTransparency": {
+              "documents": 47,
+              "mentions": 512
+            },
+            "textureAndNoise": {
+              "documents": 9,
+              "mentions": 40
+            },
+            "threeDimensional": {
+              "documents": 14,
+              "mentions": 145
+            }
+          },
+          "interaction": {
+            "stateFeedback": {
+              "documents": 35,
+              "mentions": 145
+            },
+            "pointerReactive": {
+              "documents": 74,
+              "mentions": 783
+            },
+            "scrollNarrative": {
+              "documents": 39,
+              "mentions": 216
+            },
+            "dragAndGesture": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "progressAndContinuity": {
+              "documents": 67,
+              "mentions": 423
+            }
+          },
+          "motion": {
+            "orient": {
+              "documents": 15,
+              "mentions": 37
+            },
+            "explain": {
+              "documents": 17,
+              "mentions": 65
+            },
+            "pace": {
+              "documents": 15,
+              "mentions": 36
+            },
+            "respond": {
+              "documents": 63,
+              "mentions": 472
+            },
+            "ambient": {
+              "documents": 52,
+              "mentions": 230
+            },
+            "reducedMotion": {
+              "documents": 5,
+              "mentions": 22
+            }
+          },
+          "engineering": {
+            "responsive": {
+              "documents": 65,
+              "mentions": 519
+            },
+            "accessibility": {
+              "documents": 19,
+              "mentions": 98
+            },
+            "performance": {
+              "documents": 8,
+              "mentions": 20
+            },
+            "rendererFallback": {
+              "documents": 43,
+              "mentions": 379
+            },
+            "deterministic": {
+              "documents": 3,
+              "mentions": 8
+            },
+            "exactSource": {
+              "documents": 85,
+              "mentions": 161
+            }
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "files": 404,
+      "bytes": 463744491,
+      "groups": {
+        "text": 172,
+        "media": 230,
+        "other": 2
+      },
+      "text": {
+        "filesRead": 172,
+        "unreadableFiles": 0,
+        "lines": 4645,
+        "words": 20690,
+        "markdownHeadings": 173,
+        "validJsonFiles": 2,
+        "structure": {
+          "wordCountBuckets": {
+            "under250": 169,
+            "from250To749": 0,
+            "from750To1999": 2,
+            "atLeast2000": 1
+          },
+          "headingCountBuckets": {
+            "none": 2,
+            "from1To3": 169,
+            "from4To8": 1,
+            "atLeast9": 0
+          },
+          "filesWithCodeFences": 0,
+          "filesWithLists": 170,
+          "filesWithTables": 1,
+          "filesWithFrontmatter": 0
+        },
+        "techniques": {
+          "composition": {
+            "framedField": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "offsetSpine": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "splitTempo": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "editorialCascade": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "modularRunway": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "centeredMonolith": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "edgeReveal": {
+              "documents": 0,
+              "mentions": 0
+            }
+          },
+          "visual": {
+            "typographyLed": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "contrastField": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "gridSystem": {
+              "documents": 3,
+              "mentions": 10
+            },
+            "glowAndLight": {
+              "documents": 7,
+              "mentions": 50
+            },
+            "glassAndTransparency": {
+              "documents": 4,
+              "mentions": 20
+            },
+            "textureAndNoise": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "threeDimensional": {
+              "documents": 4,
+              "mentions": 20
+            }
+          },
+          "interaction": {
+            "stateFeedback": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "pointerReactive": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "scrollNarrative": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "dragAndGesture": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "progressAndContinuity": {
+              "documents": 0,
+              "mentions": 0
+            }
+          },
+          "motion": {
+            "orient": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "explain": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "pace": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "respond": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "ambient": {
+              "documents": 7,
+              "mentions": 50
+            },
+            "reducedMotion": {
+              "documents": 0,
+              "mentions": 0
+            }
+          },
+          "engineering": {
+            "responsive": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "accessibility": {
+              "documents": 87,
+              "mentions": 87
+            },
+            "performance": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "rendererFallback": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "deterministic": {
+              "documents": 0,
+              "mentions": 0
+            },
+            "exactSource": {
+              "documents": 172,
+              "mentions": 399
+            }
+          }
+        }
+      }
+    }
+  },
+  "total": {
+    "files": 798,
+    "bytes": 604934928,
+    "groups": {
+      "text": 539,
+      "media": 255,
+      "other": 4
+    },
+    "text": {
+      "filesRead": 539,
+      "unreadableFiles": 0,
+      "lines": 69030,
+      "words": 532920,
+      "markdownHeadings": 2385,
+      "validJsonFiles": 18,
+      "structure": {
+        "wordCountBuckets": {
+          "under250": 202,
+          "from250To749": 99,
+          "from750To1999": 204,
+          "atLeast2000": 34
+        },
+        "headingCountBuckets": {
+          "none": 18,
+          "from1To3": 385,
+          "from4To8": 27,
+          "atLeast9": 109
+        },
+        "filesWithCodeFences": 156,
+        "filesWithLists": 518,
+        "filesWithTables": 40,
+        "filesWithFrontmatter": 0
+      },
+      "techniques": {
+        "composition": {
+          "framedField": {
+            "documents": 260,
+            "mentions": 1105
+          },
+          "offsetSpine": {
+            "documents": 82,
+            "mentions": 266
+          },
+          "splitTempo": {
+            "documents": 36,
+            "mentions": 64
+          },
+          "editorialCascade": {
+            "documents": 160,
+            "mentions": 454
+          },
+          "modularRunway": {
+            "documents": 14,
+            "mentions": 16
+          },
+          "centeredMonolith": {
+            "documents": 213,
+            "mentions": 601
+          },
+          "edgeReveal": {
+            "documents": 281,
+            "mentions": 948
+          }
+        },
+        "visual": {
+          "typographyLed": {
+            "documents": 331,
+            "mentions": 4851
+          },
+          "contrastField": {
+            "documents": 12,
+            "mentions": 13
+          },
+          "gridSystem": {
+            "documents": 239,
+            "mentions": 2698
+          },
+          "glowAndLight": {
+            "documents": 58,
+            "mentions": 192
+          },
+          "glassAndTransparency": {
+            "documents": 237,
+            "mentions": 1719
+          },
+          "textureAndNoise": {
+            "documents": 26,
+            "mentions": 90
+          },
+          "threeDimensional": {
+            "documents": 60,
+            "mentions": 298
+          }
+        },
+        "interaction": {
+          "stateFeedback": {
+            "documents": 121,
+            "mentions": 341
+          },
+          "pointerReactive": {
+            "documents": 298,
+            "mentions": 2545
+          },
+          "scrollNarrative": {
+            "documents": 154,
+            "mentions": 834
+          },
+          "dragAndGesture": {
+            "documents": 7,
+            "mentions": 18
+          },
+          "progressAndContinuity": {
+            "documents": 255,
+            "mentions": 1453
+          }
+        },
+        "motion": {
+          "orient": {
+            "documents": 58,
+            "mentions": 147
+          },
+          "explain": {
+            "documents": 69,
+            "mentions": 246
+          },
+          "pace": {
+            "documents": 74,
+            "mentions": 221
+          },
+          "respond": {
+            "documents": 268,
+            "mentions": 1515
+          },
+          "ambient": {
+            "documents": 238,
+            "mentions": 705
+          },
+          "reducedMotion": {
+            "documents": 17,
+            "mentions": 52
+          }
+        },
+        "engineering": {
+          "responsive": {
+            "documents": 277,
+            "mentions": 1591
+          },
+          "accessibility": {
+            "documents": 137,
+            "mentions": 300
+          },
+          "performance": {
+            "documents": 38,
+            "mentions": 72
+          },
+          "rendererFallback": {
+            "documents": 207,
+            "mentions": 1213
+          },
+          "deterministic": {
+            "documents": 11,
+            "mentions": 20
+          },
+          "exactSource": {
+            "documents": 521,
+            "mentions": 930
+          }
+        }
+      }
+    }
+  }
+}

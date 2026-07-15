@@ -1,0 +1,468 @@
+.auoraContinuityDock {
+  --auora-continuity-bg: #0b0b0c;
+  --auora-continuity-panel: #111113;
+  --auora-continuity-ink: #f6f6f3;
+  --auora-continuity-muted: #969698;
+  --auora-continuity-faint: #66666a;
+  --auora-continuity-rule: #2b2b2f;
+  --auora-continuity-soft: #1a1a1d;
+  position: relative;
+  isolation: isolate;
+  inline-size: min(100%, 70rem);
+  overflow: clip;
+  border: 1px solid var(--auora-continuity-rule);
+  border-radius: 1.125rem;
+  color: var(--auora-continuity-ink);
+  background: var(--auora-continuity-bg);
+  box-shadow: 0 1.5rem 5rem rgb(0 0 0 / 0.32), inset 0 1px rgb(255 255 255 / 0.035);
+  font-family: inherit;
+  text-rendering: geometricPrecision;
+}
+
+.auoraContinuityDock *,
+.auoraContinuityDock *::before,
+.auoraContinuityDock *::after {
+  box-sizing: border-box;
+}
+
+.auoraContinuityDock button {
+  color: inherit;
+  font: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.auoraContinuityDock__beam {
+  position: absolute;
+  z-index: 1;
+  inset: 0 auto auto 1.25rem;
+  inline-size: 6.5rem;
+  block-size: 1px;
+  background: var(--auora-continuity-ink);
+  box-shadow: 0 0 1rem rgb(255 255 255 / 0.42);
+  pointer-events: none;
+}
+
+.auoraContinuityDock__header {
+  min-block-size: 5.25rem;
+  padding: 0.875rem;
+  display: grid;
+  grid-template-columns: minmax(14rem, 1fr) auto auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.auoraContinuityDock__identity,
+.auoraContinuityDock__lead,
+.auoraContinuityDock__taskLine,
+.auoraContinuityDock__status,
+.auoraContinuityDock__actions {
+  display: flex;
+  align-items: center;
+}
+
+.auoraContinuityDock__identity {
+  min-inline-size: 0;
+  gap: 0.875rem;
+}
+
+.auoraContinuityDock__identity > span:last-child,
+.auoraContinuityDock__lead > span:nth-child(2) {
+  min-inline-size: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.auoraContinuityDock__identity strong,
+.auoraContinuityDock__lead strong {
+  overflow: hidden;
+  font-size: 0.875rem;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.auoraContinuityDock__signal {
+  position: relative;
+  flex: 0 0 auto;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border: 1px solid #38383c;
+  border-radius: 0.8125rem;
+  display: grid;
+  place-items: center;
+  background: #141416;
+}
+
+.auoraContinuityDock__signal span:first-child {
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  border: 1px solid var(--auora-continuity-ink);
+  border-radius: 50%;
+}
+
+.auoraContinuityDock__signal span:last-child {
+  position: absolute;
+  inline-size: 1.5rem;
+  block-size: 1px;
+  background: var(--auora-continuity-ink);
+  transform: rotate(-45deg);
+}
+
+.auoraContinuityDock__eyebrow,
+.auoraContinuityDock__index,
+.auoraContinuityDock__timing,
+.auoraContinuityDock__footer,
+.auoraContinuityDock__status {
+  color: var(--auora-continuity-muted);
+  font: 600 0.625rem/1.2 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.auoraContinuityDock__lead {
+  padding-inline: 1.125rem;
+  border-inline: 1px solid var(--auora-continuity-rule);
+  gap: 0.75rem;
+}
+
+.auoraContinuityDock__count {
+  color: var(--auora-continuity-ink);
+  font: 400 1.375rem/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: -0.08em;
+}
+
+.auoraContinuityDock__toggle,
+.auoraContinuityDock__action,
+.auoraContinuityDock__inspect,
+.auoraContinuityDock__footer button {
+  min-block-size: 2.75rem;
+  border: 1px solid var(--auora-continuity-rule);
+  border-radius: 0.75rem;
+  cursor: pointer;
+  background: #151517;
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.auoraContinuityDock__toggle {
+  padding-inline: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: #d5d5d2;
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+.auoraContinuityDock__chevron {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-inline-end: 1px solid currentColor;
+  border-block-end: 1px solid currentColor;
+  transform: rotate(45deg) translate(-0.125rem, -0.125rem);
+  transition: transform 180ms ease;
+}
+
+.auoraContinuityDock[data-expanded="true"] .auoraContinuityDock__chevron {
+  transform: rotate(225deg) translate(-0.0625rem, -0.0625rem);
+}
+
+.auoraContinuityDock__panel {
+  border-block-start: 1px solid var(--auora-continuity-rule);
+  background: var(--auora-continuity-panel);
+  animation: auora-continuity-reveal 220ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.auoraContinuityDock__panel[hidden] {
+  display: none;
+}
+
+.auoraContinuityDock__tasks {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.auoraContinuityDock__task {
+  min-block-size: 5.75rem;
+  padding: 0.875rem;
+  display: grid;
+  grid-template-columns: 2rem minmax(12rem, 1fr) auto auto;
+  align-items: center;
+  gap: 1rem;
+  border-block-end: 1px solid var(--auora-continuity-rule);
+  background: linear-gradient(90deg, rgb(255 255 255 / 0.018), transparent 40%);
+}
+
+.auoraContinuityDock__task[data-status="failed"] {
+  --auora-continuity-state: #f0b6a5;
+  background: linear-gradient(90deg, rgb(240 182 165 / 0.08), transparent 46%);
+}
+
+.auoraContinuityDock__task[data-status="running"] { --auora-continuity-state: #f6f6f3; }
+.auoraContinuityDock__task[data-status="paused"] { --auora-continuity-state: #d5c79e; }
+.auoraContinuityDock__task[data-status="queued"] { --auora-continuity-state: #77777b; }
+.auoraContinuityDock__task[data-status="complete"] { --auora-continuity-state: #9bc7ad; }
+
+.auoraContinuityDock__index {
+  align-self: start;
+  padding-block-start: 0.125rem;
+  color: var(--auora-continuity-faint);
+}
+
+.auoraContinuityDock__taskCopy {
+  min-inline-size: 0;
+  display: grid;
+  gap: 0.4375rem;
+}
+
+.auoraContinuityDock__taskLine {
+  min-inline-size: 0;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.auoraContinuityDock__taskLine strong {
+  overflow: hidden;
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.auoraContinuityDock__taskCopy p,
+.auoraContinuityDock__empty p,
+.auoraContinuityDock__footer p {
+  margin: 0;
+}
+
+.auoraContinuityDock__taskCopy p {
+  overflow: hidden;
+  color: var(--auora-continuity-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.auoraContinuityDock__status {
+  flex: 0 0 auto;
+  gap: 0.375rem;
+  color: var(--auora-continuity-state);
+  letter-spacing: 0.035em;
+}
+
+.auoraContinuityDock__status span {
+  inline-size: 0.375rem;
+  block-size: 0.375rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.auoraContinuityDock__task[data-status="running"] .auoraContinuityDock__status span {
+  box-shadow: 0 0 0 0.25rem rgb(255 255 255 / 0.08);
+  animation: auora-continuity-pulse 1.8s ease-in-out infinite;
+}
+
+.auoraContinuityDock__progress {
+  position: relative;
+  overflow: hidden;
+  block-size: 2px;
+  background: #2b2b2e;
+}
+
+.auoraContinuityDock__progress span {
+  display: block;
+  inline-size: var(--auora-continuity-progress);
+  block-size: 100%;
+  background: var(--auora-continuity-state);
+  transition: inline-size 280ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.auoraContinuityDock__progress[data-indeterminate="true"] span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  animation: auora-continuity-scan 1.4s ease-in-out infinite;
+}
+
+.auoraContinuityDock__timing {
+  max-inline-size: 10rem;
+  overflow: hidden;
+  text-align: end;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.auoraContinuityDock__actions {
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.auoraContinuityDock__action,
+.auoraContinuityDock__inspect {
+  padding-inline: 0.75rem;
+  white-space: nowrap;
+}
+
+.auoraContinuityDock__action {
+  min-inline-size: 6.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-color: #e7e7e3;
+  color: #0a0a0b;
+  background: #f3f3ef;
+  font-size: 0.6875rem;
+  font-weight: 750;
+}
+
+.auoraContinuityDock__inspect {
+  color: #b6b6b7;
+  font-size: 0.6875rem;
+  font-weight: 650;
+}
+
+.auoraContinuityDock__footer {
+  min-block-size: 3.75rem;
+  padding: 0.625rem 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--auora-continuity-faint);
+  letter-spacing: 0.035em;
+}
+
+.auoraContinuityDock__footer button {
+  min-block-size: 2.75rem;
+  padding-inline: 0.75rem;
+  color: var(--auora-continuity-muted);
+  font-size: 0.625rem;
+  font-weight: 650;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.auoraContinuityDock__empty {
+  min-block-size: 8rem;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border-block-end: 1px solid var(--auora-continuity-rule);
+}
+
+.auoraContinuityDock__empty > span:last-child {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.auoraContinuityDock__empty strong { font-size: 0.875rem; }
+.auoraContinuityDock__empty p { color: var(--auora-continuity-muted); font-size: 0.75rem; line-height: 1.4; }
+.auoraContinuityDock__emptyMark { inline-size: 0.75rem; block-size: 0.75rem; border: 1px solid var(--auora-continuity-faint); border-radius: 50%; }
+
+.auoraContinuityDock[data-density="compact"] .auoraContinuityDock__header { min-block-size: 4.5rem; }
+.auoraContinuityDock[data-density="compact"] .auoraContinuityDock__task { min-block-size: 4.875rem; padding-block: 0.625rem; }
+
+.auoraContinuityDock__srOnly {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.auoraContinuityDock button:focus-visible {
+  outline: 2px solid var(--auora-continuity-ink);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .auoraContinuityDock__toggle:hover,
+  .auoraContinuityDock__inspect:hover,
+  .auoraContinuityDock__footer button:hover {
+    border-color: #55555a;
+    color: var(--auora-continuity-ink);
+    background: #1c1c1f;
+  }
+
+  .auoraContinuityDock__action:hover {
+    border-color: #fff;
+    background: #fff;
+    transform: translateY(-1px);
+  }
+}
+
+@keyframes auora-continuity-reveal {
+  from { opacity: 0; transform: translateY(-0.375rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes auora-continuity-pulse {
+  50% { opacity: 0.45; box-shadow: 0 0 0 0.375rem rgb(255 255 255 / 0.025); }
+}
+
+@keyframes auora-continuity-scan {
+  0% { transform: translateX(-105%); }
+  60%, 100% { transform: translateX(300%); }
+}
+
+@media (max-width: 48rem) {
+  .auoraContinuityDock__header { grid-template-columns: minmax(0, 1fr) auto; }
+  .auoraContinuityDock__lead { display: none; }
+  .auoraContinuityDock__task { grid-template-columns: 1.5rem minmax(0, 1fr) auto; }
+  .auoraContinuityDock__timing { display: none; }
+}
+
+@media (max-width: 34rem) {
+  .auoraContinuityDock { border-radius: 0.875rem; }
+  .auoraContinuityDock__header { min-block-size: 4.5rem; gap: 0.5rem; }
+  .auoraContinuityDock__signal { inline-size: 2.5rem; block-size: 2.5rem; }
+  .auoraContinuityDock__toggle { min-inline-size: 2.75rem; padding-inline: 0; }
+  .auoraContinuityDock__toggle > span:first-child { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  .auoraContinuityDock__task { grid-template-columns: minmax(0, 1fr); gap: 0.75rem; padding: 1rem 0.875rem; }
+  .auoraContinuityDock__index { display: none; }
+  .auoraContinuityDock__taskLine { align-items: flex-start; }
+  .auoraContinuityDock__actions { justify-content: stretch; }
+  .auoraContinuityDock__actions button { flex: 1 1 0; }
+  .auoraContinuityDock__footer { align-items: flex-start; flex-direction: column; padding-block: 0.875rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auoraContinuityDock *,
+  .auoraContinuityDock *::before,
+  .auoraContinuityDock *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .auoraContinuityDock,
+  .auoraContinuityDock__signal,
+  .auoraContinuityDock__toggle,
+  .auoraContinuityDock__action,
+  .auoraContinuityDock__inspect,
+  .auoraContinuityDock__footer button {
+    border-color: CanvasText;
+    color: CanvasText;
+    background: Canvas;
+    box-shadow: none;
+  }
+
+  .auoraContinuityDock__panel,
+  .auoraContinuityDock__task { background: Canvas; }
+  .auoraContinuityDock__status span,
+  .auoraContinuityDock__progress span,
+  .auoraContinuityDock__beam { background: CanvasText; }
+  .auoraContinuityDock__task[data-status="failed"] .auoraContinuityDock__status { color: Mark; }
+}

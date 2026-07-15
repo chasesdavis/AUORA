@@ -1,0 +1,10 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "rootDir": "../../.."
+  },
+  "references": [{ "path": "../../catalog-contracts" }],
+  "include": ["../src/**/*.ts", "./**/*.ts", "../../../test-support/**/*.ts", "../../catalog-contracts/test/fixtures.ts"]
+}

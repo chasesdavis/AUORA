@@ -1,0 +1,77 @@
+import { ParameterSchema } from "@auora/catalog-contracts";
+
+export const continuityDockParameters = ParameterSchema.parse({
+  schemaVersion: "2.0",
+  controls: [
+    {
+      id: "expanded",
+      path: "expanded",
+      label: "Expanded",
+      description: "Shows or conceals the exact task continuity list.",
+      group: "State",
+      affects: ["state", "layout"],
+      control: "boolean",
+      defaultValue: true,
+    },
+    {
+      id: "density",
+      path: "density",
+      label: "Density",
+      description: "Adjusts vertical rhythm without removing task evidence or actions.",
+      group: "Layout",
+      affects: ["layout"],
+      control: "enum",
+      defaultValue: "comfortable",
+      options: [
+        { value: "comfortable", label: "Comfortable" },
+        { value: "compact", label: "Compact" },
+      ],
+    },
+    {
+      id: "heading",
+      path: "heading",
+      label: "Dock title",
+      description: "Names the continuity surface in concise, contextual language.",
+      group: "Content",
+      affects: ["content"],
+      control: "text",
+      defaultValue: "Work continues here",
+      minLength: 1,
+      maxLength: 48,
+      usage: "label",
+    },
+    {
+      id: "workspace-label",
+      path: "workspaceLabel",
+      label: "Workspace label",
+      description: "Identifies the context that owns the asynchronous work.",
+      group: "Content",
+      affects: ["content"],
+      control: "text",
+      defaultValue: "Atlas / launch system",
+      minLength: 1,
+      maxLength: 48,
+      usage: "label",
+    },
+  ],
+  presets: [
+    {
+      id: "active-work",
+      label: "Active work",
+      description: "An expanded continuity surface with comfortable task rhythm.",
+      values: { expanded: true, density: "comfortable", heading: "Work continues here", "workspace-label": "Atlas / launch system" },
+    },
+    {
+      id: "compact-return",
+      label: "Compact return",
+      description: "A condensed surface for a workspace with frequent context changes.",
+      values: { expanded: true, density: "compact", heading: "Return when you are ready", "workspace-label": "Field notes / session 14" },
+    },
+    {
+      id: "minimized",
+      label: "Minimized",
+      description: "A quiet summary row that preserves the task count and status.",
+      values: { expanded: false, density: "compact", heading: "Work continues here", "workspace-label": "Current workspace" },
+    },
+  ],
+});

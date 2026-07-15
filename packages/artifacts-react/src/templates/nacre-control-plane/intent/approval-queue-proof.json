@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "fixtureId": "approval-queue-proof",
+  "source": "docs/nacre/proof-fixtures.md",
+  "deterministicClock": "2026-07-14T14:32:00.000Z",
+  "sampleData": true,
+  "requestedBehaviorAssertions": [
+    {
+      "id": "request-approvals-nav-destination",
+      "sourceId": "request.approvals.nav-destination",
+      "description": "A keyboard-operable Approvals link targets the queue heading and moves focus without an unexpected history change."
+    },
+    {
+      "id": "request-approvals-multiple-runs",
+      "sourceId": "request.approvals.multiple-runs",
+      "description": "The expanded queue renders three deterministic items with distinct run identifiers and consequence summaries."
+    },
+    {
+      "id": "request-approvals-open-item",
+      "sourceId": "request.approvals.open-item",
+      "description": "Every row opens matching consequence and evidence detail and restores focus to its opener when closed."
+    },
+    {
+      "id": "request-approvals-current-run-preserved",
+      "sourceId": "request.approvals.current-run-preserved",
+      "description": "NAC-0421, its six trace stages, evidence controls, and inline consequence gate remain keyboard operable."
+    },
+    {
+      "id": "request-approvals-queue-recovery",
+      "sourceId": "request.approvals.queue-recovery",
+      "description": "Loading, empty, and error queue states preserve the current run and expose the documented next action."
+    },
+    {
+      "id": "request-approvals-sample-truth",
+      "sourceId": "request.approvals.sample-truth",
+      "description": "The queue is labeled Sample approvals and every item resolves from deterministic fixture data."
+    }
+  ],
+  "approvals": [
+    {
+      "id": "APQ-031",
+      "runId": "NAC-0510",
+      "task": "Rotate the sample tool credential",
+      "consequence": "Replace the fixture credential used by two sample tools",
+      "status": "awaiting-review"
+    },
+    {
+      "id": "APQ-030",
+      "runId": "NAC-0507",
+      "task": "Extend sample evidence retention",
+      "consequence": "Keep generated evaluation records for 30 additional sample days",
+      "status": "evidence-changed"
+    },
+    {
+      "id": "APQ-029",
+      "runId": "NAC-0498",
+      "task": "Enable the sample fallback route",
+      "consequence": "Send 5% of fixture traffic to the documented fallback path",
+      "status": "awaiting-review"
+    }
+  ],
+  "copy": {
+    "title": "Sample approvals",
+    "summary": "3 items require review across sample runs",
+    "empty": "No sample approvals require review.",
+    "loading": "Loading sample approvals…",
+    "error": "Sample approvals could not load. The current run is unchanged.",
+    "retryAction": "Retry queue"
+  }
+}
